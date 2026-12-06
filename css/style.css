@@ -77,6 +77,8 @@ code{overflow-wrap:anywhere}
 /* ---------- Sections ---------- */
 section{padding:1.8rem 0}
 .section-alt{background:#fff;border-top:3px solid #efe4c4;border-bottom:3px solid #efe4c4}
+/* Alerts now follows another banded section; keep one divider, not a double rule. */
+.section-alt + #signup{border-top:0}
 .section-intro{font-size:1.05rem;color:var(--muted);max-width:800px}
 .card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;border-top:6px solid var(--gold)}
 .card-img{width:calc(100% + 2.4rem);max-width:none;margin:-1.2rem -1.2rem 1rem;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0}
