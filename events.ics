@@ -23,17 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-06-christmas-potluck@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:🇵🇹 BJM - Christmas Potluck
-DESCRIPTION:Bring a dish to share and celebrate! Santa is coming to give pr
- esents to kids! Times to be announced. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-dinner-and-dance@bjmhall.org
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=America/Los_Angeles:20261231T180000
@@ -52,8 +41,8 @@ DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🇵🇹 BJM - Three Kings Day Potluck
-DESCRIPTION:Food\, singing and playing cards. Times to be announced. More i
- nfo: https://bjmhall.org
+DESCRIPTION:Food\, singing and playing cards. Times to be announced. Time T
+ BD / Hora a confirmar. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -64,7 +53,8 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:🇵🇹 BJM - Valentine's Day Dinner & Dance
 DESCRIPTION:$40 per adult\, $10 per kid 12 & under. Tri-Tip Dinner. Times t
- o be announced. More info: https://bjmhall.org
+ o be announced. Time TBD / Hora a confirmar. More info: https://bjmhall.or
+ g
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
