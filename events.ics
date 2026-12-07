@@ -23,17 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-06-christmas-potluck@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:🇵🇹 BJM - Christmas Potluck
-DESCRIPTION:Bring a dish to share and celebrate! Santa is coming to give pr
- esents to kids! Times to be announced. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-dinner-and-dance@bjmhall.org
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=America/Los_Angeles:20261231T180000
@@ -52,8 +41,8 @@ DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🇵🇹 BJM - Three Kings Day Potluck
-DESCRIPTION:Food\, singing and playing cards. Times to be announced. More i
- nfo: https://bjmhall.org
+DESCRIPTION:Food\, singing and playing cards. Times to be announced. Time T
+ BD / Hora a confirmar. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -64,56 +53,105 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:🇵🇹 BJM - Valentine's Day Dinner & Dance
 DESCRIPTION:$40 per adult\, $10 per kid 12 & under. Tri-Tip Dinner. Times t
- o be announced. More info: https://bjmhall.org
+ o be announced. Time TBD / Hora a confirmar. More info: https://bjmhall.or
+ g
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-festa-nossa-senhora-de-fátima@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270517
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270515T160000
+DTEND;TZID=America/Los_Angeles:20270515T230000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora de Fátima
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Candlelight proc
- ession in honor of Nossa Senhora. Times to be announced. More info: https:
- //bjmhall.org
+ ession in honor of Nossa Senhora. Saturday: Doors open 4:00 PM\, live musi
+ c 7:00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00
+  PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-festa-nossa-senhora-de-fátima@bjmhall.org
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270516T120000
+DTEND;TZID=America/Los_Angeles:20270516T210000
+SUMMARY:🇵🇹 BJM - Festa Nossa Senhora de Fátima
+DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Candlelight proc
+ ession in honor of Nossa Senhora. Saturday: Doors open 4:00 PM\, live musi
+ c 7:00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00
+  PM. More info: https://bjmhall.org
+LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-14-festa-nossa-senhora-do-monte@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270816
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270814T160000
+DTEND;TZID=America/Los_Angeles:20270814T230000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Monte
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Times to be announced. More info: https://b
- jmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, live music 7
+ :00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00 PM
+ . More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-15-festa-nossa-senhora-do-monte@bjmhall.org
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270815T120000
+DTEND;TZID=America/Los_Angeles:20270815T210000
+SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Monte
+DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
+ a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, live music 7
+ :00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00 PM
+ . More info: https://bjmhall.org
+LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-04-festa-do-senhor-bom-jesus@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270904
-DTEND;VALUE=DATE:20270906
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270904T160000
+DTEND;TZID=America/Los_Angeles:20270904T230000
 SUMMARY:🇵🇹 BJM - Festa do Senhor Bom Jesus
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Times to be announced. More info: https://b
- jmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, live music 7
+ :00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00 PM
+ . More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-05-festa-do-senhor-bom-jesus@bjmhall.org
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270905T120000
+DTEND;TZID=America/Los_Angeles:20270905T210000
+SUMMARY:🇵🇹 BJM - Festa do Senhor Bom Jesus
+DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
+ a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, live music 7
+ :00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00 PM
+ . More info: https://bjmhall.org
+LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-18-festa-nossa-senhora-do-loreto@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270920
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270918T160000
+DTEND;TZID=America/Los_Angeles:20270918T230000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Loreto
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Times to be announced. More info: https://b
- jmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, live music 7
+ :00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00 PM
+ . More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-19-festa-nossa-senhora-do-loreto@bjmhall.org
+DTSTAMP:20261207T180000Z
+DTSTART;TZID=America/Los_Angeles:20270919T120000
+DTEND;TZID=America/Los_Angeles:20270919T210000
+SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Loreto
+DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
+ a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, live music 7
+ :00-11:00 PM. Sunday: Doors open 12:00 PM (noon)\, live music 5:00-9:00 PM
+ . More info: https://bjmhall.org
+LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 END:VCALENDAR
