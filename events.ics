@@ -37,12 +37,14 @@ LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-three-kings-day-potluck@bjmhall.org
-DTSTAMP:20261115T000000Z
+DTSTAMP:20261209T203000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🇵🇹 BJM - Three Kings Day Potluck
-DESCRIPTION:Food\, singing and playing cards. Times to be announced. Time T
- BD / Hora a confirmar. More info: https://bjmhall.org
+DESCRIPTION:Food\, singing and playing cards. 1:00 PM / 13h00. Begins with 
+ mass at 1:00 PM with Father Hugo\, followed by the potluck. Começa com mi
+ ssa às 13h00 com o Padre Hugo\, seguida do potluck (almoço partilhado). 
+ More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
