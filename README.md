@@ -10,7 +10,7 @@ Plain HTML + CSS + a tiny bit of JavaScript. No build step: upload the folder an
 | `index.html` | Home: Portuguese community events (welcome, upcoming events, event-alert signup, hall history). Old rental anchors such as `#photos`, `#availability`, and `#request` open the rental page. |
 | `events.html` | Redirect to the home page so older event links keep working (`events.html` and `events.html#section`) |
 | `rent.html` | Rent the Hall (event types, photos, newly paved parking, ADA access, and fiber Wi-Fi, hall details, availability calendar, map, rental request form) |
-| `events.ics` | 2026–2027 events as all-day calendar entries ("Add all events to my calendar" button) |
+| `events.ics` | 2026–2027 events as all-day calendar entries ("Tap here to add all events to your calendar" button) |
 | `data/busy-dates.json` | Booked dates for the Rent page calendar (YYYY-MM-DD only; no event details) |
 | `js/availability-calendar.js` | Month-view availability calendar on the Rent page |
 | `scripts/sync-busy-dates.py` | Downloads the published Outlook calendar and updates `data/busy-dates.json` |
