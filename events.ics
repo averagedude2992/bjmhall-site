@@ -37,139 +37,131 @@ LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-three-kings-day-potluck@bjmhall.org
-DTSTAMP:20261209T203000Z
+DTSTAMP:20261228T235000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🇵🇹 BJM - Three Kings Day Potluck
-DESCRIPTION:Food\, singing and playing cards. 1:00 PM / 13h00. Begins with 
- mass at 1:00 PM with Father Hugo\, followed by the potluck. Começa com mi
- ssa às 13h00 com o Padre Hugo\, seguida do potluck (almoço partilhado). 
- More info: https://bjmhall.org
+DESCRIPTION:Food\, singing and playing cards. 🕒 1:00 PM. Begins with mas
+ s at 1:00 PM with Father Hugo\, followed by the potluck. Começa com missa
+  às 1:00 PM com o Padre Hugo\, seguida do potluck (almoço partilhado). M
+ ore info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-valentines-day-dinner-and-dance@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:🇵🇹 BJM - Valentine's Day Dinner & Dance
-DESCRIPTION:$40 per adult\, $10 per kid 12 & under. Tri-Tip Dinner. ❤️ 
- Time TBD / Hora a confirmar. 🎶 Music: Manuel Jacinto / Música: Manuel 
- Jacinto. More info: https://bjmhall.org
+DESCRIPTION:$40 per adult\, $10 per kid 12 & under. Tri-Tip Dinner. 🕒 Ti
+ me TBD / Hora a confirmar. 🎶 Music / Música: Manuel Jacinto. More info
+ : https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-festa-nossa-senhora-de-fátima@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270515T160000
 DTEND;TZID=America/Los_Angeles:20270515T220000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora de Fátima
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Candlelight proc
- ession in honor of Nossa Senhora. Saturday: Doors open 4:00 PM\, 🎶 Alci
- des Machado 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Emili
- o Lemos 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Alcides Macha
- do das 18h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Emilio Lemo
- s das 17h00 às 21h00. More info: https://bjmhall.org
+ ession in honor of Nossa Senhora. Saturday · Sábado: 🕒 Doors open / P
+ ortas abrem: 4:00 PM. 🎶 Alcides Machado · 6:00–10:00 PM. Sunday · D
+ omingo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Emilio Lemos · 5:0
+ 0–9:00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16-festa-nossa-senhora-de-fátima@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270516T120000
 DTEND;TZID=America/Los_Angeles:20270516T210000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora de Fátima
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Candlelight proc
- ession in honor of Nossa Senhora. Saturday: Doors open 4:00 PM\, 🎶 Alci
- des Machado 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Emili
- o Lemos 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Alcides Macha
- do das 18h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Emilio Lemo
- s das 17h00 às 21h00. More info: https://bjmhall.org
+ ession in honor of Nossa Senhora. Saturday · Sábado: 🕒 Doors open / P
+ ortas abrem: 4:00 PM. 🎶 Alcides Machado · 6:00–10:00 PM. Sunday · D
+ omingo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Emilio Lemos · 5:0
+ 0–9:00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-14-festa-nossa-senhora-do-monte@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270814T160000
 DTEND;TZID=America/Los_Angeles:20270814T220000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Monte
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, 🎶 Gilbert
- o Amaral 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Manuel J
- acinto 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Gilberto Amara
- l das 18h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Manuel Jacin
- to das 17h00 às 21h00. More info: https://bjmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday · Sábado: 🕒 Doors open / Port
+ as abrem: 4:00 PM. 🎶 Gilberto Amaral · 6:00–10:00 PM. Sunday · Domi
+ ngo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Manuel Jacinto · 5:00
+ –9:00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-15-festa-nossa-senhora-do-monte@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270815T120000
 DTEND;TZID=America/Los_Angeles:20270815T210000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Monte
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, 🎶 Gilbert
- o Amaral 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Manuel J
- acinto 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Gilberto Amara
- l das 18h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Manuel Jacin
- to das 17h00 às 21h00. More info: https://bjmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday · Sábado: 🕒 Doors open / Port
+ as abrem: 4:00 PM. 🎶 Gilberto Amaral · 6:00–10:00 PM. Sunday · Domi
+ ngo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Manuel Jacinto · 5:00
+ –9:00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-04-festa-do-senhor-bom-jesus@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270904T160000
 DTEND;TZID=America/Los_Angeles:20270904T220000
 SUMMARY:🇵🇹 BJM - Festa do Senhor Bom Jesus
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, 🎶 Chico A
- vila 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Gilberto Ama
- ral 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Chico Avila das 1
- 8h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Gilberto Amaral das
-  17h00 às 21h00. More info: https://bjmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday · Sábado: 🕒 Doors open / Port
+ as abrem: 4:00 PM. 🎶 Chico Avila · 6:00–10:00 PM. Sunday · Domingo:
+  🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Gilberto Amaral · 5:00–
+ 9:00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-05-festa-do-senhor-bom-jesus@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270905T120000
 DTEND;TZID=America/Los_Angeles:20270905T210000
 SUMMARY:🇵🇹 BJM - Festa do Senhor Bom Jesus
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, 🎶 Chico A
- vila 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Gilberto Ama
- ral 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Chico Avila das 1
- 8h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Gilberto Amaral das
-  17h00 às 21h00. More info: https://bjmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday · Sábado: 🕒 Doors open / Port
+ as abrem: 4:00 PM. 🎶 Chico Avila · 6:00–10:00 PM. Sunday · Domingo:
+  🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Gilberto Amaral · 5:00–
+ 9:00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-18-festa-nossa-senhora-do-loreto@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270918T160000
 DTEND;TZID=America/Los_Angeles:20270918T220000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Loreto
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, 🎶 Emilio 
- Lemos 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Victor Silv
- a 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Emilio Lemos das 18
- h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Victor Silva das 17h
- 00 às 21h00. More info: https://bjmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday · Sábado: 🕒 Doors open / Port
+ as abrem: 4:00 PM. 🎶 Emilio Lemos · 6:00–10:00 PM. Sunday · Domingo
+ : 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Victor Silva · 5:00–9:
+ 00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-19-festa-nossa-senhora-do-loreto@bjmhall.org
-DTSTAMP:20261228T230000Z
+DTSTAMP:20261228T235000Z
 DTSTART;TZID=America/Los_Angeles:20270919T120000
 DTEND;TZID=America/Los_Angeles:20270919T210000
 SUMMARY:🇵🇹 BJM - Festa Nossa Senhora do Loreto
 DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
- a\, Prego\, Tremoços\, Sumol. Saturday: Doors open 4:00 PM\, 🎶 Emilio 
- Lemos 6:00-10:00 PM. Sunday: Doors open 12:00 PM (noon)\, 🎶 Victor Silv
- a 5:00-9:00 PM. Sábado: portas abrem às 16h00\, 🎶 Emilio Lemos das 18
- h00 às 22h00. Domingo: portas abrem às 12h00\, 🎶 Victor Silva das 17h
- 00 às 21h00. More info: https://bjmhall.org
+ a\, Prego\, Tremoços\, Sumol. Saturday · Sábado: 🕒 Doors open / Port
+ as abrem: 4:00 PM. 🎶 Emilio Lemos · 6:00–10:00 PM. Sunday · Domingo
+ : 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Victor Silva · 5:00–9:
+ 00 PM. More info: https://bjmhall.org
 LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 END:VCALENDAR

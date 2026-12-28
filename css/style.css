@@ -110,12 +110,21 @@ section{padding:1.8rem 0}
 .event-body{padding:.8rem .9rem .8rem 0;min-width:0}
 .event-body h3{font-size:1.15rem;margin-bottom:.25em}
 .event-body p{margin:0;color:var(--muted);font-size:1rem}
-.event-hours{list-style:none;margin:.4rem 0 .15rem;padding:0;color:var(--ink);font-size:1rem;font-weight:700;line-height:1.35}
-.event-hours li+li{margin-top:.45rem}
-.event-hours [lang="pt"]{display:block;margin-top:.1rem;font-weight:600;color:var(--muted)}
-.event-hours + p{margin-top:.5rem}
+.event-hours{list-style:none;margin:.45rem 0 .2rem;padding:0;color:var(--ink);font-size:1.05rem;font-weight:700;line-height:1.4}
+.event-hours li+li{margin-top:.4rem}
+.event-hours [lang="pt"]{display:inline;margin:0;font-weight:700;color:var(--ink)}
+.event-hours + p{margin-top:.55rem}
+.event-schedule{display:grid;gap:.55rem;margin:.5rem 0 .2rem}
+.event-day{background:var(--cream);border:2px solid #e4d7b0;border-radius:10px;padding:.55rem .65rem .6rem}
+.event-body .event-day-title{margin:0 0 .28rem;font-size:1.08rem;font-weight:800;line-height:1.25;color:var(--green-dark)}
+.event-body .event-day-title [lang="pt"]{display:inline;margin:0;font-weight:700;color:var(--muted)}
+.event-body .event-slot{margin:0;color:var(--ink);font-size:1.02rem;font-weight:700;line-height:1.4}
+.event-body .event-slot + .event-slot{margin-top:.28rem}
+.event-body .event-slot [lang="pt"]{display:inline;margin:0;font-weight:700;color:var(--ink)}
+.event-schedule + p{margin-top:.55rem}
 .event-body p [lang="pt"]{display:block;margin-top:.35rem;font-weight:600}
-.event-clock,.event-musician{white-space:nowrap}
+.event-clock{white-space:nowrap;font-weight:800;color:var(--red-dark)}
+.event-musician{white-space:nowrap;font-weight:800;color:var(--green-dark)}
 
 .featured-event{background:#fff;border:4px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin:0 0 1.6rem}
 .featured-tag{background:var(--gold-light);color:#1a1a1a;font-weight:800;margin:0;padding:.5rem 1rem;font-size:1rem}
@@ -430,6 +439,10 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .event-date{flex-basis:100px}
   .event-date .day{font-size:2.2rem}
   .event-date .day-range{font-size:1.5rem}
+  .event-schedule{grid-template-columns:1fr 1fr;gap:.7rem}
+  .event-day{padding:.65rem .75rem .7rem}
+  .event-body .event-day-title{font-size:1.12rem}
+  .event-body .event-slot{font-size:1.05rem}
   .event-actions{display:flex;flex-wrap:wrap;gap:1rem}
   .roots{grid-template-columns:2fr 3fr;align-items:start;gap:2rem}
   .roots-history{grid-column:1 / -1}
