@@ -42,6 +42,7 @@ code{overflow-wrap:anywhere}
 .btn-label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.12rem;min-width:0;text-align:center}
 .btn-en{display:block}
 .btn-pt{display:block;font-size:.78em;font-weight:700;line-height:1.25}
+.btn-break{display:block}
 .btn-phone{white-space:nowrap}
 .btn-primary{background:var(--red);color:#fff;border-color:var(--red-dark)}
 .btn-secondary{background:#fff;color:var(--green-dark);border-color:var(--green)}
@@ -403,6 +404,7 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .lead-more{display:inline}
   .btn-stack{flex-direction:row;gap:.4rem;padding:.7rem 1.1rem}
   .btn-stack small{font-size:1rem}
+  .btn-break{display:inline}
   .hero-flags{display:flex;justify-content:center;gap:1rem;margin-bottom:1rem}
   .hero-flags img{width:96px;height:64px;object-fit:cover;border:3px solid #fff;border-radius:6px}
   .btn{width:auto}
