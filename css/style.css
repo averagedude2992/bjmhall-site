@@ -76,6 +76,9 @@ code{overflow-wrap:anywhere}
 .quick-actions-inline{grid-template-columns:1fr}
 .btn-stack{flex-direction:column;gap:0;padding:.5rem .4rem;line-height:1.15}
 .btn-stack small{font-size:.85rem;font-weight:700;opacity:.95}
+@media (max-width:359px){
+  .quick-actions .btn-stack{font-size:1rem;padding:.5rem .25rem}
+}
 .lead-more{display:none}
 .quick-actions-inline{padding:0;margin:0 0 1rem}
 
