@@ -107,7 +107,7 @@ section{padding:1.8rem 0}
 .event-hours [lang="pt"]{display:block;margin-top:.1rem;font-weight:600;color:var(--muted)}
 .event-hours + p{margin-top:.5rem}
 .event-body p [lang="pt"]{display:block;margin-top:.35rem;font-weight:600}
-.event-clock{white-space:nowrap}
+.event-clock,.event-musician{white-space:nowrap}
 
 .featured-event{background:#fff;border:4px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin:0 0 1.6rem}
 .featured-tag{background:var(--gold-light);color:#1a1a1a;font-weight:800;margin:0;padding:.5rem 1rem;font-size:1rem}
