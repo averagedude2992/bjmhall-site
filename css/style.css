@@ -124,10 +124,48 @@ section{padding:1.8rem 0}
 .event-doors,.event-music{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.35rem;row-gap:.08rem}
 .event-doors-label{min-width:0}
 .event-music-time{white-space:nowrap}
+.event-doors-pt{white-space:nowrap}
 .event-schedule + p{margin-top:.55rem}
 .event-body p [lang="pt"]{display:block;margin-top:.35rem;font-weight:600}
 .event-clock{white-space:nowrap;font-weight:800;color:var(--red-dark)}
 .event-musician{white-space:nowrap;font-weight:800;color:var(--green-dark)}
+/* Phones: give festa day boxes the full card width so each time stays
+   on the same line as its label. Portuguese stays on the day headings. */
+@media (max-width:767px){
+  .event-festa{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:.7rem;row-gap:.18rem;align-items:stretch}
+  .event-festa .event-date{grid-column:1;grid-row:1 / span 2}
+  .event-festa .event-body{display:contents}
+  .event-festa .event-body h3{grid-column:2;grid-row:1;margin:.75rem .8rem 0 0}
+  .event-festa .event-when{grid-column:2;grid-row:2;margin:0 .8rem .2rem 0!important}
+  .event-festa .event-schedule{grid-column:1 / -1;margin:.28rem .4rem 0}
+  .event-festa .event-body > p:not(.event-when){grid-column:1 / -1;padding:.15rem .8rem .8rem}
+  .event-festa .event-day{padding:.5rem .38rem .55rem}
+  .event-festa .event-day-title{font-size:1.04rem}
+  .event-festa .event-slot{font-size:.88rem}
+  .event-festa .event-doors,.event-festa .event-music{flex-wrap:nowrap;column-gap:.3rem}
+  .event-festa .event-doors-label{white-space:nowrap}
+  .event-doors-pt{display:none}
+}
+/* A little more type size once the phone is wide enough for the longest music line. */
+@media (min-width:390px) and (max-width:479px){
+  .event-festa .event-slot{font-size:.92rem}
+}
+/* Wider phones can keep the Portuguese doors label on one line. */
+@media (min-width:480px) and (max-width:767px){
+  .event-festa .event-slot{font-size:.95rem}
+  .event-doors-pt{display:inline}
+}
+@media (max-width:374px){
+  .event-festa .event-slot{font-size:.84rem}
+}
+/* Very narrow phones: keep the time intact even if the line wraps. */
+@media (max-width:339px){
+  .event-festa .event-schedule{margin-left:.35rem;margin-right:.35rem}
+  .event-festa .event-day{padding:.45rem .38rem .5rem}
+  .event-festa .event-slot{font-size:.84rem}
+  .event-festa .event-doors,.event-festa .event-music{flex-wrap:wrap}
+  .event-festa .event-doors-label{white-space:normal}
+}
 
 .featured-event{background:#fff;border:4px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin:0 0 1.6rem}
 .featured-tag{background:var(--gold-light);color:#1a1a1a;font-weight:800;margin:0;padding:.5rem 1rem;font-size:1rem}
@@ -491,9 +529,18 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .event-date{flex-basis:100px}
   .event-date .day{font-size:2.2rem}
   .event-date .day-range{font-size:1.5rem}
+  .event-festa{display:flex}
+  .event-festa .event-body{display:block}
+  .event-festa .event-body h3{margin:0 0 .25em}
+  .event-festa .event-when{margin:0 0 .2rem!important}
+  .event-festa .event-schedule{margin:.5rem 0 .2rem}
+  .event-festa .event-body > p:not(.event-when){padding:0}
   .event-day{padding:.65rem .8rem .7rem}
   .event-body .event-day-title{font-size:1.12rem}
   .event-body .event-slot{font-size:1.05rem}
+  .event-festa .event-doors,.event-festa .event-music{flex-wrap:wrap}
+  .event-festa .event-doors-label{white-space:normal}
+  .event-doors-pt{display:inline}
   .event-actions{display:flex;flex-wrap:wrap;gap:1rem}
   .roots{grid-template-columns:2fr 3fr;align-items:start;gap:2rem}
   .roots-history{grid-column:1 / -1}
