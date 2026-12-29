@@ -519,3 +519,50 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .muni-name{font-size:.72rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* 2022 Centennial photo and video gallery */
+.centennial-highlight{margin:.75rem 0 0;max-width:42rem}
+.centennial-thumbs{list-style:none;margin:.8rem 0 1rem;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
+.centennial-thumbs-highlight{margin-top:.7rem}
+.centennial-thumb{display:block;width:100%;margin:0;padding:0;border:3px solid #fff;border-radius:10px;overflow:hidden;background:#e9e2cf;cursor:pointer;aspect-ratio:1;box-shadow:var(--shadow);min-height:var(--tap)}
+.centennial-thumb img{width:100%;height:100%;object-fit:cover;background:#e9e2cf}
+.centennial-highlight .btn-huge{width:100%;max-width:100%;margin:.85rem 0 .55rem}
+.centennial-credit{margin:.35rem 0 0;font-size:.8rem;line-height:1.4;color:var(--muted);font-weight:400}
+.centennial-credit [lang="pt"]{display:block;margin-top:.2rem;font-weight:400}
+.centennial-page{padding-top:1.2rem}
+.centennial-page h1{margin-bottom:.45em}
+.centennial-page h1 .h2-alt,.centennial-page h2 .h2-alt{display:block;margin-left:0}
+.centennial-page .section-intro[lang="pt"]{margin-top:-.4rem}
+.centennial-back{margin:0 0 1rem}
+.centennial-back .btn-huge{width:100%;max-width:100%}
+.centennial-videos{display:grid;grid-template-columns:1fr;gap:1.1rem;margin:0 0 1.8rem}
+.centennial-video{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:2px solid #efe4c4}
+.centennial-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;vertical-align:middle}
+.centennial-video figcaption{padding:.7rem .9rem .85rem;font-weight:700;font-size:1.05rem;line-height:1.4}
+.centennial-video figcaption [lang="pt"]{display:block;margin-top:.25rem;font-weight:600;color:var(--muted)}
+.centennial-video-num{display:block;margin-bottom:.2rem;font-size:.95rem;font-weight:800;color:var(--red-dark)}
+.centennial-video-num [lang="pt"]{display:block;margin:.1rem 0 0;font-weight:700;color:var(--muted)}
+.centennial-hint{font-size:1.05rem;color:var(--muted);max-width:42rem}
+.centennial-hint [lang="pt"]{display:block;margin-top:.25rem;font-weight:600}
+.centennial-page .centennial-credit{margin:0 0 1.1rem}
+body.photo-viewer-open{overflow:hidden}
+.photo-viewer{position:fixed;inset:0;z-index:300;background:#000;display:flex;align-items:center;justify-content:center;touch-action:none}
+.photo-viewer[hidden]{display:none}
+.photo-viewer-dialog{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.photo-viewer-img{max-width:calc(100vw - 1rem);max-height:calc(100vh - 11.5rem);width:auto;height:auto;object-fit:contain;padding:0;background:transparent}
+.photo-viewer-close,.photo-viewer-prev,.photo-viewer-next{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;min-width:68px;min-height:68px;padding:0;border:3px solid #fff;border-radius:14px;background:#111;color:#fff;font-size:2.8rem;font-weight:800;line-height:1;cursor:pointer}
+.photo-viewer-close{top:.55rem;right:.55rem;font-size:2.8rem}
+.photo-viewer-prev{left:.7rem;bottom:.7rem;transform:none}
+.photo-viewer-next{right:.7rem;bottom:.7rem;transform:none}
+.photo-viewer-count{position:absolute;left:50%;bottom:1.15rem;transform:translateX(-50%);margin:0;padding:.35rem .8rem;border-radius:999px;background:#111;color:#fff;font-size:1.25rem;font-weight:800;letter-spacing:.02em}
+@media (min-width:768px){
+  .centennial-thumbs{grid-template-columns:repeat(4,1fr);gap:.55rem}
+  .centennial-videos{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .centennial-page h2 .h2-alt{display:inline;margin-left:.5rem}
+  .centennial-back .btn-huge,.centennial-highlight .btn-huge{width:auto;max-width:min(100%,38rem)}
+  .photo-viewer-img{max-width:calc(100vw - 11rem);max-height:calc(100vh - 7.5rem)}
+  .photo-viewer-close,.photo-viewer-prev,.photo-viewer-next{min-width:76px;min-height:76px}
+  .photo-viewer-prev{left:.7rem;top:50%;bottom:auto;transform:translateY(-50%)}
+  .photo-viewer-next{right:.7rem;top:50%;bottom:auto;transform:translateY(-50%)}
+  .photo-viewer-count{bottom:.7rem}
+}

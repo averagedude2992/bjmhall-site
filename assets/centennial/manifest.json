@@ -1,0 +1,816 @@
+{
+  "photos": [
+    {
+      "file": "photos/full/photo-01.jpg",
+      "thumb": "photos/thumb/photo-01.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 1,
+      "source_file": "bjm-100yr-photos/01_487390945_9581492185264303_6475565375884661900_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-02.jpg",
+      "thumb": "photos/thumb/photo-02.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 2,
+      "source_file": "bjm-100yr-photos/02_487745289_9581492075264314_4197075225721626039_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-03.jpg",
+      "thumb": "photos/thumb/photo-03.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 3,
+      "source_file": "bjm-100yr-photos/03_487945544_9581492218597633_561364007669385477_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-04.jpg",
+      "thumb": "photos/thumb/photo-04.jpg",
+      "width": 1600,
+      "height": 1056,
+      "album_position": 4,
+      "source_file": "bjm-100yr-photos/04_487463151_9581492281930960_2499804460813435445_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-05.jpg",
+      "thumb": "photos/thumb/photo-05.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 5,
+      "source_file": "bjm-100yr-photos/05_487296376_9581492288597626_3372462477649509575_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-06.jpg",
+      "thumb": "photos/thumb/photo-06.jpg",
+      "width": 1600,
+      "height": 1016,
+      "album_position": 6,
+      "source_file": "bjm-100yr-photos/06_487730107_9581491975264324_4043415628578183382_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-07.jpg",
+      "thumb": "photos/thumb/photo-07.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 7,
+      "source_file": "bjm-100yr-photos/07_487874229_9581492168597638_6134340709491265787_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-08.jpg",
+      "thumb": "photos/thumb/photo-08.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 8,
+      "source_file": "bjm-100yr-photos/08_487557303_9581492081930980_588137000480676378_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-09.jpg",
+      "thumb": "photos/thumb/photo-09.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 9,
+      "source_file": "bjm-100yr-photos/09_487461270_9581492191930969_6229324457493705275_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-10.jpg",
+      "thumb": "photos/thumb/photo-10.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 10,
+      "source_file": "bjm-100yr-photos/10_487424950_9581491965264325_8962870155522928836_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-11.jpg",
+      "thumb": "photos/thumb/photo-11.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 11,
+      "source_file": "bjm-100yr-photos/11_487309665_9581492401930948_9197008323758811918_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-12.jpg",
+      "thumb": "photos/thumb/photo-12.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 15,
+      "source_file": "bjm-100yr-photos/15_487482353_9581492221930966_320265812911670120_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-13.jpg",
+      "thumb": "photos/thumb/photo-13.jpg",
+      "width": 1200,
+      "height": 1600,
+      "album_position": 16,
+      "source_file": "bjm-100yr-photos/16_487509501_9581491978597657_4384788797484219844_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-14.jpg",
+      "thumb": "photos/thumb/photo-14.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 17,
+      "source_file": "bjm-100yr-photos/17_487730109_9581492088597646_659340147841889638_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-15.jpg",
+      "thumb": "photos/thumb/photo-15.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 18,
+      "source_file": "bjm-100yr-photos/18_487479778_9581491985264323_4211925100582166672_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-16.jpg",
+      "thumb": "photos/thumb/photo-16.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 19,
+      "source_file": "bjm-100yr-photos/19_487501253_9581492135264308_6575262473915572426_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-17.jpg",
+      "thumb": "photos/thumb/photo-17.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 20,
+      "source_file": "bjm-100yr-photos/20_487324222_9581492408597614_5907341615708128784_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-18.jpg",
+      "thumb": "photos/thumb/photo-18.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 21,
+      "source_file": "bjm-100yr-photos/21_487432482_9581492368597618_2009960586933045532_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-19.jpg",
+      "thumb": "photos/thumb/photo-19.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 22,
+      "source_file": "bjm-100yr-photos/22_857424403_28899071139746452_6921819705025784243_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-20.jpg",
+      "thumb": "photos/thumb/photo-20.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 23,
+      "source_file": "bjm-100yr-photos/23_487824361_9581492121930976_4957169923472106263_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-21.jpg",
+      "thumb": "photos/thumb/photo-21.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 24,
+      "source_file": "bjm-100yr-photos/24_856014822_28899070803079819_9060765376180120344_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-22.jpg",
+      "thumb": "photos/thumb/photo-22.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 25,
+      "source_file": "bjm-100yr-photos/25_487921314_9581492118597643_7336511658565144449_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-23.jpg",
+      "thumb": "photos/thumb/photo-23.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 26,
+      "source_file": "bjm-100yr-photos/26_487551323_9581492388597616_259200968080567857_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-24.jpg",
+      "thumb": "photos/thumb/photo-24.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 27,
+      "source_file": "bjm-100yr-photos/27_487533716_9581492111930977_7426841383731362812_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-25.jpg",
+      "thumb": "photos/thumb/photo-25.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 28,
+      "source_file": "bjm-100yr-photos/28_487817739_9581492371930951_222896967366272877_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-26.jpg",
+      "thumb": "photos/thumb/photo-26.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 29,
+      "source_file": "bjm-100yr-photos/29_487458109_9581492411930947_2582019396790829537_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-27.jpg",
+      "thumb": "photos/thumb/photo-27.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 30,
+      "source_file": "bjm-100yr-photos/30_857424360_28899071069746459_5058709740013736158_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-28.jpg",
+      "thumb": "photos/thumb/photo-28.jpg",
+      "width": 1200,
+      "height": 1600,
+      "album_position": 31,
+      "source_file": "bjm-100yr-photos/31_487740985_9581492418597613_3239634189546600099_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-29.jpg",
+      "thumb": "photos/thumb/photo-29.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 32,
+      "source_file": "bjm-100yr-photos/32_487387211_9581492188597636_3740050071432923865_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-30.jpg",
+      "thumb": "photos/thumb/photo-30.jpg",
+      "width": 1200,
+      "height": 1600,
+      "album_position": 33,
+      "source_file": "bjm-100yr-photos/33_487461062_9581492175264304_4772210494215085879_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-31.jpg",
+      "thumb": "photos/thumb/photo-31.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 37,
+      "source_file": "bjm-100yr-photos/37_487391527_9581492171930971_2842147981344293116_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-32.jpg",
+      "thumb": "photos/thumb/photo-32.jpg",
+      "width": 1200,
+      "height": 1600,
+      "album_position": 40,
+      "source_file": "bjm-100yr-photos/40_487643306_9581492198597635_3328806723473703179_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-33.jpg",
+      "thumb": "photos/thumb/photo-33.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 41,
+      "source_file": "bjm-100yr-photos/41_487386367_9581492101930978_977358898446105090_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-34.jpg",
+      "thumb": "photos/thumb/photo-34.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 42,
+      "source_file": "bjm-100yr-photos/42_487829425_9581492158597639_219069999051925863_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-35.jpg",
+      "thumb": "photos/thumb/photo-35.jpg",
+      "width": 1066,
+      "height": 1600,
+      "album_position": 43,
+      "source_file": "bjm-100yr-photos/43_487443421_9581492271930961_1580128400733749758_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-36.jpg",
+      "thumb": "photos/thumb/photo-36.jpg",
+      "width": 1066,
+      "height": 1600,
+      "album_position": 44,
+      "source_file": "bjm-100yr-photos/44_487310787_9581492295264292_8505987761853165381_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-37.jpg",
+      "thumb": "photos/thumb/photo-37.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 45,
+      "source_file": "bjm-100yr-photos/45_487479775_9581492215264300_8957665731418263068_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-38.jpg",
+      "thumb": "photos/thumb/photo-38.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 46,
+      "source_file": "bjm-100yr-photos/46_487533896_9581492311930957_3884119722536451091_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-39.jpg",
+      "thumb": "photos/thumb/photo-39.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 47,
+      "source_file": "bjm-100yr-photos/47_487561787_9581492241930964_8525871730908731_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-40.jpg",
+      "thumb": "photos/thumb/photo-40.jpg",
+      "width": 1112,
+      "height": 1600,
+      "album_position": 48,
+      "source_file": "bjm-100yr-photos/48_487401926_9581492431930945_6330878031577044353_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-41.jpg",
+      "thumb": "photos/thumb/photo-41.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 49,
+      "source_file": "bjm-100yr-photos/49_487555541_9581492285264293_3978877118688095536_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-42.jpg",
+      "thumb": "photos/thumb/photo-42.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 51,
+      "source_file": "bjm-100yr-photos/51_487443423_9581492305264291_1351421682911774374_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-43.jpg",
+      "thumb": "photos/thumb/photo-43.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 52,
+      "source_file": "bjm-100yr-photos/52_487798708_9581492275264294_1609455641092291050_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-44.jpg",
+      "thumb": "photos/thumb/photo-44.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 54,
+      "source_file": "bjm-100yr-photos/54_856382939_28899070783079821_5050968013949496863_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-45.jpg",
+      "thumb": "photos/thumb/photo-45.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 55,
+      "source_file": "bjm-100yr-photos/55_487468516_9581492165264305_4855832528462449739_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-46.jpg",
+      "thumb": "photos/thumb/photo-46.jpg",
+      "width": 1066,
+      "height": 1600,
+      "album_position": 56,
+      "source_file": "bjm-100yr-photos/56_487568504_9581492425264279_8026618358712058379_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-47.jpg",
+      "thumb": "photos/thumb/photo-47.jpg",
+      "width": 1066,
+      "height": 1600,
+      "album_position": 57,
+      "source_file": "bjm-100yr-photos/57_487308016_9581492318597623_1933126454306365288_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-48.jpg",
+      "thumb": "photos/thumb/photo-48.jpg",
+      "width": 1066,
+      "height": 1600,
+      "album_position": 58,
+      "source_file": "bjm-100yr-photos/58_855769876_28899071033079796_4345213857188104666_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-49.jpg",
+      "thumb": "photos/thumb/photo-49.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 59,
+      "source_file": "bjm-100yr-photos/59_858666870_28899071066413126_6455084682276153528_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-50.jpg",
+      "thumb": "photos/thumb/photo-50.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 60,
+      "source_file": "bjm-100yr-photos/60_487505968_9581492441930944_629190453403886455_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-51.jpg",
+      "thumb": "photos/thumb/photo-51.jpg",
+      "width": 1600,
+      "height": 1020,
+      "album_position": 61,
+      "source_file": "bjm-100yr-photos/61_487973290_9581492435264278_6129355281036992438_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-52.jpg",
+      "thumb": "photos/thumb/photo-52.jpg",
+      "width": 1600,
+      "height": 1130,
+      "album_position": 62,
+      "source_file": "bjm-100yr-photos/62_487832174_9581492278597627_1014257635605842131_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-53.jpg",
+      "thumb": "photos/thumb/photo-53.jpg",
+      "width": 1600,
+      "height": 1376,
+      "album_position": 63,
+      "source_file": "bjm-100yr-photos/63_487529997_9581492438597611_102791798178913736_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-54.jpg",
+      "thumb": "photos/thumb/photo-54.jpg",
+      "width": 1200,
+      "height": 1600,
+      "album_position": 64,
+      "source_file": "bjm-100yr-photos/64_857424410_28899070969746469_6085745558723755139_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-55.jpg",
+      "thumb": "photos/thumb/photo-55.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 65,
+      "source_file": "bjm-100yr-photos/65_487643386_9581492315264290_364184605287051322_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-56.jpg",
+      "thumb": "photos/thumb/photo-56.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 66,
+      "source_file": "bjm-100yr-photos/66_487382927_9581492251930963_7810933446482294956_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-57.jpg",
+      "thumb": "photos/thumb/photo-57.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 67,
+      "source_file": "bjm-100yr-photos/67_487440309_9581492298597625_1141117583028233986_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-58.jpg",
+      "thumb": "photos/thumb/photo-58.jpg",
+      "width": 1600,
+      "height": 985,
+      "album_position": 68,
+      "source_file": "bjm-100yr-photos/68_487455934_9581492258597629_6456629351730284058_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-59.jpg",
+      "thumb": "photos/thumb/photo-59.jpg",
+      "width": 1600,
+      "height": 963,
+      "album_position": 69,
+      "source_file": "bjm-100yr-photos/69_487826389_9581492421930946_2376770200913053716_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-60.jpg",
+      "thumb": "photos/thumb/photo-60.jpg",
+      "width": 1600,
+      "height": 970,
+      "album_position": 70,
+      "source_file": "bjm-100yr-photos/70_487543563_9581492095264312_4297259085676895073_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-61.jpg",
+      "thumb": "photos/thumb/photo-61.jpg",
+      "width": 1600,
+      "height": 1188,
+      "album_position": 71,
+      "source_file": "bjm-100yr-photos/71_487384477_9581492091930979_8767105341538432238_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-62.jpg",
+      "thumb": "photos/thumb/photo-62.jpg",
+      "width": 1600,
+      "height": 1295,
+      "album_position": 72,
+      "source_file": "bjm-100yr-photos/72_487803537_9581492105264311_8411087668919701587_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-63.jpg",
+      "thumb": "photos/thumb/photo-63.jpg",
+      "width": 1600,
+      "height": 1128,
+      "album_position": 73,
+      "source_file": "bjm-100yr-photos/73_487551106_9581492071930981_3592595858700706659_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-64.jpg",
+      "thumb": "photos/thumb/photo-64.jpg",
+      "width": 1600,
+      "height": 1052,
+      "album_position": 74,
+      "source_file": "bjm-100yr-photos/74_487677578_9581492085264313_75940932290846810_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-65.jpg",
+      "thumb": "photos/thumb/photo-65.jpg",
+      "width": 1066,
+      "height": 1600,
+      "album_position": 75,
+      "source_file": "bjm-100yr-photos/75_487410101_9581492445264277_2125066907009928560_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-66.jpg",
+      "thumb": "photos/thumb/photo-66.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 76,
+      "source_file": "bjm-100yr-photos/76_487680448_9581492381930950_8361275165054684250_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-67.jpg",
+      "thumb": "photos/thumb/photo-67.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 77,
+      "source_file": "bjm-100yr-photos/77_487793734_9581492301930958_7934069808597386807_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-68.jpg",
+      "thumb": "photos/thumb/photo-68.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 78,
+      "source_file": "bjm-100yr-photos/78_487564310_9581492378597617_8774206675922531285_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-69.jpg",
+      "thumb": "photos/thumb/photo-69.jpg",
+      "width": 1600,
+      "height": 1377,
+      "album_position": 79,
+      "source_file": "bjm-100yr-photos/79_487442902_9581492108597644_6890860897910457867_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-70.jpg",
+      "thumb": "photos/thumb/photo-70.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 80,
+      "source_file": "bjm-100yr-photos/80_858409522_28899070659746500_2755705089818985865_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-71.jpg",
+      "thumb": "photos/thumb/photo-71.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 81,
+      "source_file": "bjm-100yr-photos/81_487812853_9581492098597645_8290599084444628732_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-72.jpg",
+      "thumb": "photos/thumb/photo-72.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 82,
+      "source_file": "bjm-100yr-photos/82_487398808_9581492375264284_4619577582181103442_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-73.jpg",
+      "thumb": "photos/thumb/photo-73.jpg",
+      "width": 1600,
+      "height": 1173,
+      "album_position": 83,
+      "source_file": "bjm-100yr-photos/83_858013425_28899070739746492_2958543855545727322_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-74.jpg",
+      "thumb": "photos/thumb/photo-74.jpg",
+      "width": 1600,
+      "height": 1002,
+      "album_position": 84,
+      "source_file": "bjm-100yr-photos/84_487436149_9581492448597610_8974294098426172128_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-75.jpg",
+      "thumb": "photos/thumb/photo-75.jpg",
+      "width": 1600,
+      "height": 1066,
+      "album_position": 85,
+      "source_file": "bjm-100yr-photos/85_487395903_9581492391930949_2954937739324874842_n.jpg"
+    },
+    {
+      "file": "photos/full/photo-76.jpg",
+      "thumb": "photos/thumb/photo-76.jpg",
+      "width": 1600,
+      "height": 1200,
+      "album_position": 86,
+      "source_file": "bjm-100yr-photos/86_487431310_9581492131930975_6222771981431290110_n.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "file": "videos/video-01.mp4",
+      "poster": "videos/poster/video-01.jpg",
+      "duration_seconds": 22.08,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "Bar is stocked and loaded",
+      "source_label": "Bar is stocked and loaded",
+      "date": "2022-08-31",
+      "source_file": "bjm-100yr-videos/407159248225557.mp4"
+    },
+    {
+      "file": "videos/video-02.mp4",
+      "poster": "videos/poster/video-02.jpg",
+      "duration_seconds": 13.59,
+      "width": 960,
+      "height": 640,
+      "has_audio": true,
+      "source": "Preparations continue",
+      "source_label": "Preparations continue",
+      "date": "2022-09-01",
+      "source_file": "bjm-100yr-videos/793723158734384.mp4"
+    },
+    {
+      "file": "videos/video-03.mp4",
+      "poster": "videos/poster/video-03.jpg",
+      "duration_seconds": 23.92,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "Warm bread with garlic butter",
+      "source_label": "Warm bread with garlic butter",
+      "date": "2022-09-02",
+      "source_file": "bjm-100yr-videos/791782258735605.mp4"
+    },
+    {
+      "file": "videos/video-04.mp4",
+      "poster": "videos/poster/video-04.jpg",
+      "duration_seconds": 62.07,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "Night 1 of our next 100 years",
+      "source_label": "Night 1 of our next 100 years",
+      "date": "2022-09-02",
+      "source_file": "bjm-100yr-videos/1779342975734965.mp4"
+    },
+    {
+      "file": "videos/video-05.mp4",
+      "poster": "videos/poster/video-05.jpg",
+      "duration_seconds": 48.07,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "Day 2 of our next 100 years",
+      "source_label": "Day 2 of our next 100 years",
+      "date": "2022-09-04",
+      "source_file": "bjm-100yr-videos/1905257136346912.mp4"
+    },
+    {
+      "file": "videos/video-06.mp4",
+      "poster": "videos/poster/video-06.jpg",
+      "duration_seconds": 146.59,
+      "width": 568,
+      "height": 320,
+      "has_audio": true,
+      "source": "Day 3, conclusion",
+      "source_label": "Day 3, conclusion",
+      "date": "2022-09-05",
+      "source_file": "bjm-100yr-videos/1288717338626811.mp4"
+    },
+    {
+      "file": "videos/video-07.mp4",
+      "poster": "videos/poster/video-07.jpg",
+      "duration_seconds": 90.81,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-12.mp4",
+      "album_position": 12
+    },
+    {
+      "file": "videos/video-08.mp4",
+      "poster": "videos/poster/video-08.jpg",
+      "duration_seconds": 71.12,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-13.mp4",
+      "album_position": 13
+    },
+    {
+      "file": "videos/video-09.mp4",
+      "poster": "videos/poster/video-09.jpg",
+      "duration_seconds": 53.29,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-14.mp4",
+      "album_position": 14
+    },
+    {
+      "file": "videos/video-10.mp4",
+      "poster": "videos/poster/video-10.jpg",
+      "duration_seconds": 14.85,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-34.mp4",
+      "album_position": 34
+    },
+    {
+      "file": "videos/video-11.mp4",
+      "poster": "videos/poster/video-11.jpg",
+      "duration_seconds": 151.91,
+      "width": 960,
+      "height": 540,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-35.mp4",
+      "album_position": 35
+    },
+    {
+      "file": "videos/video-12.mp4",
+      "poster": "videos/poster/video-12.jpg",
+      "duration_seconds": 9.55,
+      "width": 426,
+      "height": 240,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-36.mp4",
+      "album_position": 36
+    },
+    {
+      "file": "videos/video-13.mp4",
+      "poster": "videos/poster/video-13.jpg",
+      "duration_seconds": 11.56,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-38.mp4",
+      "album_position": 38
+    },
+    {
+      "file": "videos/video-14.mp4",
+      "poster": "videos/poster/video-14.jpg",
+      "duration_seconds": 13.42,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-39.mp4",
+      "album_position": 39
+    },
+    {
+      "file": "videos/video-15.mp4",
+      "poster": "videos/poster/video-15.jpg",
+      "duration_seconds": 6.48,
+      "width": 1280,
+      "height": 720,
+      "has_audio": true,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-50.mp4",
+      "album_position": 50
+    },
+    {
+      "file": "videos/video-16.mp4",
+      "poster": "videos/poster/video-16.jpg",
+      "duration_seconds": 11.6,
+      "width": 1280,
+      "height": 720,
+      "has_audio": false,
+      "source": "From the 2022 album",
+      "source_label": "From the 2022 album",
+      "date": null,
+      "source_file": "bjm-100yr-videos/album/2022-centennial-album-video-53.mp4",
+      "album_position": 53
+    }
+  ]
+}
