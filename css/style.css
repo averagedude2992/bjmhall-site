@@ -150,6 +150,7 @@ section{padding:1.8rem 0}
 .timeline li::before{content:"";position:absolute;left:-12px;top:.35rem;width:19px;height:19px;border-radius:50%;background:var(--green);border:3px solid #fff;box-shadow:0 0 0 2px var(--green)}
 .tl-year{display:block;font-weight:800;font-size:1.25rem;color:var(--red-dark)}
 .tl-prose{margin:0;max-width:42rem}
+.tl-prose [lang="pt"]{display:block;margin-top:.35rem;font-weight:600;color:var(--muted)}
 .tl-split{display:grid;gap:.85rem}
 .roots-invite{background:#FFF3C4;border-left:6px solid var(--gold);border-radius:10px;padding:.9rem 1rem;max-width:42rem}
 .roots-history > .btn{max-width:42rem}
@@ -196,6 +197,38 @@ section{padding:1.8rem 0}
 .clip-pdf [lang="pt"],.history-key figcaption > a,.history-clip figcaption > a{display:block;margin-top:.35rem}
 .featured-clip .history-zoom [lang="pt"]{display:block;margin-top:.15rem}
 
+/* Founding milestone at the top of the Our Roots timeline. */
+.timeline-founding{margin:0 0 1.35rem;scroll-margin-top:1.5rem}
+#founding-1922,#journal-1922,#tribune-1922{scroll-margin-top:1.5rem}
+.founding-clip{border-width:5px;border-color:var(--gold);background:#FFF8E4;margin:0 0 1.15rem}
+.founding-clip .featured-tag{font-size:1.05rem;letter-spacing:.02em;text-transform:uppercase}
+.founding-date{margin:.35rem 1rem 0;font-family:Georgia,"Times New Roman",serif;font-size:2rem;font-weight:800;line-height:1.1;color:var(--red-dark)}
+.founding-date [lang="pt"],.founding-title [lang="pt"],.founding-source [lang="pt"],.tl-year [lang="pt"]{display:block;margin-top:.2rem;font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;font-weight:700;color:var(--muted)}
+.founding-title{margin:.45rem 1rem 0;font-size:1.55rem;line-height:1.2}
+.founding-source{margin:.35rem 1rem 0;font-weight:800;font-size:1.15rem;color:var(--green-dark)}
+.founding-split{display:grid;gap:1rem;padding:.85rem 1rem 1rem}
+.founding-copy p{margin:0 0 .75rem;font-size:1.08rem}
+.founding-copy p[lang="pt"]{color:var(--muted);font-weight:600}
+.founding-clip figure,.county-clip figure{margin:0;background:#fff;border:1px solid #efe4c4;border-radius:12px;overflow:hidden}
+.founding-clip .clip-open,.county-clip .clip-open,.history-clip .clip-open{display:block;width:100%;margin:0;padding:0;border:0;background:#f3eee0;cursor:pointer}
+.founding-clip img,.county-clip img{width:100%;height:auto;background:#f3eee0}
+.founding-clip figcaption,.county-clip figcaption{padding:.75rem .85rem .9rem}
+.county-clip{margin:0 0 1.15rem;border-width:4px}
+.county-clip .featured-tag{margin:0;padding:.8rem 1rem 0}
+.county-clip .founding-date{font-size:1.55rem}
+.county-clip .founding-title{font-size:1.3rem}
+.timeline-early{margin:0 0 0 0}
+.timeline-heading{margin:1.4rem 0 .7rem}
+.history-clip .clip-open img{width:100%;height:auto}
+.history-clip-wide{max-width:28rem}
+@media (min-width:768px){
+  .founding-date{font-size:2.45rem}
+  .founding-title{font-size:1.85rem}
+  .founding-split{grid-template-columns:minmax(0,1.05fr) minmax(16rem,.95fr);align-items:start}
+  .county-clip .founding-date{font-size:1.85rem}
+  .history-clip-wide{max-width:none}
+}
+
 /* Festival clippings. A swipeable row, or a paused loop when motion is allowed. */
 .clip-archive{min-width:0;max-width:100%;margin:0 0 1.5rem}
 .clip-archive h3{margin-bottom:.35rem}
@@ -213,7 +246,7 @@ section{padding:1.8rem 0}
 .clip-frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;background:transparent}
 .clip-card figcaption{font-size:.92rem}
 .clip-scroller.is-animated{overflow:hidden;scroll-snap-type:none;touch-action:pan-y}
-.clip-scroller.is-animated .clip-track{animation:clip-marquee 75s linear infinite}
+.clip-scroller.is-animated .clip-track{animation:clip-marquee 83s linear infinite}
 .clip-scroller.is-animated.is-paused .clip-track,
 .clip-scroller.is-animated:focus-within .clip-track{animation-play-state:paused}
 @keyframes clip-marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
@@ -224,7 +257,7 @@ section{padding:1.8rem 0}
 .clip-dialog-close{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:var(--tap);margin:0 0 .6rem;padding:.4rem 1rem;border-radius:12px;border:3px solid var(--green);background:#fff;color:var(--green-dark);font:inherit;font-weight:800;font-size:1rem;cursor:pointer}
 .clip-dialog-close [lang="pt"]{font-weight:600;color:var(--muted)}
 .clip-dialog figure{margin:0}
-.clip-dialog img{width:100%;height:auto;max-height:75vh;object-fit:contain;background:#f3eee0}
+.clip-dialog img{width:100%;height:auto;max-height:none;object-fit:contain;background:#f3eee0}
 .clip-dialog img.is-wide{width:1100px;max-width:none;max-height:none}
 .clip-dialog figcaption{padding:.75rem .15rem 0;font-weight:700;font-size:1rem;line-height:1.4}
 .clip-dialog figcaption [lang="pt"]{display:block;margin-top:.3rem;font-weight:600;color:var(--muted)}
