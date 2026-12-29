@@ -198,8 +198,10 @@ section{padding:1.8rem 0}
 .featured-clip .history-zoom [lang="pt"]{display:block;margin-top:.15rem}
 
 /* Founding milestone at the top of the Our Roots timeline. */
-.timeline-founding{margin:0 0 1.35rem;scroll-margin-top:1.5rem}
-#founding-1922,#journal-1922,#tribune-1922{scroll-margin-top:1.5rem}
+#hall-timeline,#founding-1922,#journal-1922,#tribune-1922{scroll-margin-top:1.5rem}
+.timeline-heading{margin:0 0 .7rem}
+.timeline .founding-clip,.timeline .county-clip{margin:.35rem 0 0}
+.timeline li.tl-founding::before{top:.85rem;width:22px;height:22px;left:-13.5px}
 .founding-clip{border-width:5px;border-color:var(--gold);background:#FFF8E4;margin:0 0 1.15rem}
 .founding-clip .featured-tag{font-size:1.05rem;letter-spacing:.02em;text-transform:uppercase}
 .founding-date{margin:.35rem 1rem 0;font-family:Georgia,"Times New Roman",serif;font-size:2rem;font-weight:800;line-height:1.1;color:var(--red-dark)}
@@ -215,17 +217,13 @@ section{padding:1.8rem 0}
 .founding-clip figcaption,.county-clip figcaption{padding:.75rem .85rem .9rem}
 .county-clip{margin:0 0 1.15rem;border-width:4px}
 .county-clip .featured-tag{margin:0;padding:.8rem 1rem 0}
-.county-clip .founding-date{font-size:1.55rem}
 .county-clip .founding-title{font-size:1.3rem}
-.timeline-early{margin:0 0 0 0}
-.timeline-heading{margin:1.4rem 0 .7rem}
 .history-clip .clip-open img{width:100%;height:auto}
 .history-clip-wide{max-width:28rem}
 @media (min-width:768px){
   .founding-date{font-size:2.45rem}
   .founding-title{font-size:1.85rem}
   .founding-split{grid-template-columns:minmax(0,1.05fr) minmax(16rem,.95fr);align-items:start}
-  .county-clip .founding-date{font-size:1.85rem}
   .history-clip-wide{max-width:none}
 }
 
