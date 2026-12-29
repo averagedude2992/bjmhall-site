@@ -213,7 +213,7 @@ section{padding:1.8rem 0}
 .clip-frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;background:transparent}
 .clip-card figcaption{font-size:.92rem}
 .clip-scroller.is-animated{overflow:hidden;scroll-snap-type:none;touch-action:pan-y}
-.clip-scroller.is-animated .clip-track{animation:clip-marquee 75s linear infinite}
+.clip-scroller.is-animated .clip-track{animation:clip-marquee 128s linear infinite}
 .clip-scroller.is-animated.is-paused .clip-track,
 .clip-scroller.is-animated:focus-within .clip-track{animation-play-state:paused}
 @keyframes clip-marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
@@ -224,7 +224,7 @@ section{padding:1.8rem 0}
 .clip-dialog-close{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:var(--tap);margin:0 0 .6rem;padding:.4rem 1rem;border-radius:12px;border:3px solid var(--green);background:#fff;color:var(--green-dark);font:inherit;font-weight:800;font-size:1rem;cursor:pointer}
 .clip-dialog-close [lang="pt"]{font-weight:600;color:var(--muted)}
 .clip-dialog figure{margin:0}
-.clip-dialog img{width:100%;height:auto;max-height:75vh;object-fit:contain;background:#f3eee0}
+.clip-dialog img{width:100%;height:auto;max-height:none;object-fit:contain;background:#f3eee0}
 .clip-dialog img.is-wide{width:1100px;max-width:none;max-height:none}
 .clip-dialog figcaption{padding:.75rem .15rem 0;font-weight:700;font-size:1rem;line-height:1.4}
 .clip-dialog figcaption [lang="pt"]{display:block;margin-top:.3rem;font-weight:600;color:var(--muted)}
