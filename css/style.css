@@ -198,10 +198,11 @@ section{padding:1.8rem 0}
 .featured-clip .history-zoom [lang="pt"]{display:block;margin-top:.15rem}
 
 /* Founding milestone at the top of the Our Roots timeline. */
-#hall-timeline,#founding-1922,#journal-1922,#tribune-1922{scroll-margin-top:1.5rem}
+#hall-timeline,#founding-1922,#journal-1922,#tribune-1922,#tribune-1955,#aerial-1939,#year-1939{scroll-margin-top:1.5rem}
 .timeline-heading{margin:0 0 .7rem}
-.timeline .founding-clip,.timeline .county-clip{margin:.35rem 0 0}
+.timeline .founding-clip,.timeline .county-clip,.timeline .featured-clip{margin:.35rem 0 0}
 .timeline li.tl-founding::before{top:.85rem;width:22px;height:22px;left:-13.5px}
+.timeline li.tl-archive::before{top:.7rem}
 .founding-clip{border-width:5px;border-color:var(--gold);background:#FFF8E4;margin:0 0 1.15rem}
 .founding-clip .featured-tag{font-size:1.05rem;letter-spacing:.02em;text-transform:uppercase}
 .founding-date{margin:.35rem 1rem 0;font-family:Georgia,"Times New Roman",serif;font-size:2rem;font-weight:800;line-height:1.1;color:var(--red-dark)}
@@ -211,20 +212,30 @@ section{padding:1.8rem 0}
 .founding-split{display:grid;gap:1rem;padding:.85rem 1rem 1rem}
 .founding-copy p{margin:0 0 .75rem;font-size:1.08rem}
 .founding-copy p[lang="pt"]{color:var(--muted);font-weight:600}
-.founding-clip figure,.county-clip figure{margin:0;background:#fff;border:1px solid #efe4c4;border-radius:12px;overflow:hidden}
+.founding-clip figure{margin:0;background:#fff;border:1px solid #efe4c4;border-radius:12px;overflow:hidden}
 .founding-clip .clip-open,.county-clip .clip-open,.history-clip .clip-open{display:block;width:100%;margin:0;padding:0;border:0;background:#f3eee0;cursor:pointer}
-.founding-clip img,.county-clip img{width:100%;height:auto;background:#f3eee0}
-.founding-clip figcaption,.county-clip figcaption{padding:.75rem .85rem .9rem}
-.county-clip{margin:0 0 1.15rem;border-width:4px}
-.county-clip .featured-tag{margin:0;padding:.8rem 1rem 0}
-.county-clip .founding-title{font-size:1.3rem}
+.founding-clip img{width:100%;height:auto;background:#f3eee0}
+.founding-clip figcaption{padding:.75rem .85rem .9rem}
+.county-clip{margin:.2rem 0 0;max-width:36rem;background:#fff;border:1px solid #efe4c4;border-radius:12px;padding:.5rem .65rem .6rem}
+.county-clip .featured-tag{display:inline-block;margin:0 0 .3rem;padding:.15rem .5rem;font-size:.78rem;border-radius:999px}
+.county-clip .featured-tag [lang="pt"]{display:inline;margin-left:.3rem;font-weight:600}
+.county-copy p{margin:0 0 .35rem;font-size:.95rem;line-height:1.35}
+.county-copy p:last-child{margin-bottom:0}
+.county-copy p[lang="pt"]{color:var(--muted);font-weight:600}
+.county-clip .tl-split{grid-template-columns:1fr;gap:.55rem;align-items:start;margin-top:.1rem}
+.county-clip .history-clip{max-width:10.5rem;margin-top:.15rem}
+.county-clip .history-clip figcaption{padding:.4rem .5rem .5rem;font-size:.82rem}
 .history-clip .clip-open img{width:100%;height:auto}
 .history-clip-wide{max-width:28rem}
+.timeline .history-key{margin-top:.7rem}
 @media (min-width:768px){
   .founding-date{font-size:2.45rem}
   .founding-title{font-size:1.85rem}
   .founding-split{grid-template-columns:minmax(0,1.05fr) minmax(16rem,.95fr);align-items:start}
   .history-clip-wide{max-width:none}
+  .county-clip{max-width:40rem}
+  .county-clip .tl-split{grid-template-columns:minmax(0,1fr) 10.5rem}
+  .county-clip .history-clip{max-width:none;margin-top:0}
 }
 
 /* Festival clippings. A swipeable row, or a paused loop when motion is allowed. */
@@ -480,8 +491,9 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .roots{grid-template-columns:2fr 3fr;align-items:start;gap:2rem}
   .roots-history{grid-column:1 / -1}
   .tl-split{grid-template-columns:minmax(0,42rem) min(16.5rem,32%);gap:0 1.1rem;align-items:start}
-  .tl-split .tl-prose{max-width:none}
+  .tl-split .tl-prose,.tl-split .county-copy{max-width:none}
   .tl-split .history-clip{max-width:none;margin-top:0}
+  .county-clip .tl-split{grid-template-columns:minmax(0,1fr) 10.5rem}
   .muni-flags{padding:.9rem .7rem 2.6rem}
   .muni-flag-list{gap:.8rem .4rem}
   .muni-flag-list li{flex-basis:calc(16.666% - .45rem);max-width:none}
