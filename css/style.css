@@ -151,6 +151,12 @@ section{padding:1.8rem 0}
 .tl-year{display:block;font-weight:800;font-size:1.25rem;color:var(--red-dark)}
 .tl-prose{margin:0;max-width:42rem}
 .tl-prose [lang="pt"]{display:block;margin-top:.35rem;font-weight:600;color:var(--muted)}
+/* Inline Portuguese words and names stay in the English sentence. */
+.tl-prose em[lang="pt"],
+.tl-prose i[lang="pt"],
+.timeline li:has(.history-map) .tl-prose [lang="pt"]{display:inline;margin-top:0;font-weight:inherit;color:inherit}
+.tl-prose em[lang="pt"],
+.tl-prose i[lang="pt"]{font-style:italic}
 .tl-split{display:grid;gap:.85rem}
 .roots-invite{background:#FFF3C4;border-left:6px solid var(--gold);border-radius:10px;padding:.9rem 1rem;max-width:42rem}
 .roots-history > .btn{max-width:42rem}
@@ -175,6 +181,7 @@ section{padding:1.8rem 0}
 .history-clip{max-width:16.5rem}
 .history-figure figcaption{padding:.6rem .85rem .7rem;font-weight:700;font-size:.98rem;line-height:1.4}
 .history-figure figcaption [lang="pt"]{display:block;margin-top:.3rem;font-weight:600;color:var(--muted)}
+.history-figure.history-map figcaption [lang="pt"]{display:inline;margin-top:0;font-weight:inherit;color:inherit}
 .history-zoom{display:block;margin-top:.2rem;font-weight:600;font-size:.85rem;color:var(--muted)}
 .history-credit{margin:1.15rem 0 0;max-width:42rem;font-size:.9rem;line-height:1.45;color:var(--muted)}
 .history-credit a{color:var(--green-dark);font-weight:700}
