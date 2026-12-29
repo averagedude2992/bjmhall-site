@@ -527,8 +527,8 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
 .centennial-thumb{display:block;width:100%;margin:0;padding:0;border:3px solid #fff;border-radius:10px;overflow:hidden;background:#e9e2cf;cursor:pointer;aspect-ratio:1;box-shadow:var(--shadow);min-height:var(--tap)}
 .centennial-thumb img{width:100%;height:100%;object-fit:cover;background:#e9e2cf}
 .centennial-highlight .btn-huge{width:100%;max-width:100%;margin:.85rem 0 .55rem}
-.centennial-credit{margin:.35rem 0 0;font-size:.82rem;line-height:1.4;color:var(--muted);font-weight:600}
-.centennial-credit [lang="pt"]{display:block;margin-top:.2rem;font-weight:600}
+.centennial-credit{margin:.35rem 0 0;font-size:.8rem;line-height:1.4;color:var(--muted);font-weight:400}
+.centennial-credit [lang="pt"]{display:block;margin-top:.2rem;font-weight:400}
 .centennial-page{padding-top:1.2rem}
 .centennial-page h1{margin-bottom:.45em}
 .centennial-page h1 .h2-alt,.centennial-page h2 .h2-alt{display:block;margin-left:0}
