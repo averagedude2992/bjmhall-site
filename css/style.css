@@ -198,7 +198,8 @@ section{padding:1.8rem 0}
 .featured-clip .history-zoom [lang="pt"]{display:block;margin-top:.15rem}
 
 /* Founding milestone at the top of the Our Roots timeline. */
-.timeline-founding{margin:0 0 1.35rem}
+.timeline-founding{margin:0 0 1.35rem;scroll-margin-top:1.5rem}
+#founding-1922,#journal-1922,#tribune-1922{scroll-margin-top:1.5rem}
 .founding-clip{border-width:5px;border-color:var(--gold);background:#FFF8E4;margin:0 0 1.15rem}
 .founding-clip .featured-tag{font-size:1.05rem;letter-spacing:.02em;text-transform:uppercase}
 .founding-date{margin:.35rem 1rem 0;font-family:Georgia,"Times New Roman",serif;font-size:2rem;font-weight:800;line-height:1.1;color:var(--red-dark)}
