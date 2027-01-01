@@ -90,7 +90,10 @@
   function render(list) {
     var stories = ordered(list);
     if (!stories.length) return;
-    track.innerHTML = stories.map(storyCard).join("") + addCardHtml();
+    var addCount = stories.length >= 4 ? 1 : 4 - stories.length;
+    var html = stories.map(storyCard).join("");
+    for (var i = 0; i < addCount; i++) html += addCardHtml();
+    track.innerHTML = html;
     viewport.scrollLeft = 0;
     updateButtons();
     window.requestAnimationFrame(updateButtons);
