@@ -34,6 +34,11 @@ code{overflow-wrap:anywhere}
 .brand-title{display:flex;flex-direction:column}
 .brand-line{white-space:nowrap}
 .brand-name small{display:block;font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:.68rem;font-weight:400;color:var(--muted);line-height:1.2}
+/* Phones: center the brand lines in the space between the flags and Call. */
+@media (max-width:767px){
+  .brand-name{flex:1 1 auto;text-align:center}
+  .brand-title{align-items:center}
+}
 .header-call{display:inline-flex;align-items:center;justify-content:center;gap:.3rem;min-height:48px;min-width:48px;padding:0 .9rem;border-radius:12px;background:var(--green);color:#fff;font-weight:800;font-size:1rem;text-decoration:none;flex-shrink:0}
 .main-nav ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:.95fr 1.55fr .75fr;gap:.35rem}
 .main-nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:.3rem .3rem;border-radius:12px;font-weight:800;font-size:.95rem;line-height:1.15;text-decoration:none;color:var(--green-dark);border:3px solid var(--green);background:#fff}
