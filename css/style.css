@@ -23,7 +23,7 @@ code{overflow-wrap:anywhere}
 .skip-link:focus{left:.5rem;top:.5rem}
 .flag-stripe{height:8px;background:linear-gradient(90deg,var(--green) 0 40%,var(--red) 40% 85%,var(--gold) 85% 100%)}
 
-/* ---------- Header: sticky, compact, 3 big labeled nav buttons (no JS) ---------- */
+/* ---------- Header: sticky, compact, labeled nav buttons (no JS) ---------- */
 .site-header{position:sticky;top:0;z-index:50;background:#fff;border-top:6px solid var(--green);border-bottom:3px solid var(--gold);box-shadow:var(--shadow)}
 .header-inner{max-width:1100px;margin:0 auto;padding:.4rem .6rem .5rem}
 .header-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.4rem}
@@ -40,8 +40,8 @@ code{overflow-wrap:anywhere}
   .brand-title{align-items:center}
 }
 .header-call{display:inline-flex;align-items:center;justify-content:center;gap:.3rem;min-height:48px;min-width:48px;padding:0 .9rem;border-radius:12px;background:var(--green);color:#fff;font-weight:800;font-size:1rem;text-decoration:none;flex-shrink:0}
-.main-nav ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:.95fr 1.55fr .75fr;gap:.35rem}
-.main-nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:.3rem .3rem;border-radius:12px;font-weight:800;font-size:.95rem;line-height:1.15;text-decoration:none;color:var(--green-dark);border:3px solid var(--green);background:#fff}
+.main-nav ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem}
+.main-nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:.3rem .2rem;border-radius:12px;font-weight:800;font-size:.82rem;line-height:1.15;text-decoration:none;color:var(--green-dark);border:3px solid var(--green);background:#fff}
 .main-nav a[aria-current="page"]{background:var(--green);color:#fff}
 
 /* ---------- Buttons ---------- */
@@ -189,7 +189,14 @@ section{padding:1.8rem 0}
   .muni-flags > h3,
   .madeira-roots > h3,
   .timeline-heading,
-  .clip-archive > h3{text-align:center}
+  .clip-archive > h3,
+  .roots-lead,
+  .imm-chart > h3,
+  .imm-chart-caption,
+  .village-invite > h3,
+  .elder-stories > h3,
+  .families-welcome > h3,
+  .elder-invite{text-align:center}
   /* Balance the card's right inset so the title and date sit in the middle. */
   .event:not(.event-festa) .event-body > h3,
   .event:not(.event-festa) .event-body > .event-when{text-align:center;padding-left:.9rem}
@@ -514,7 +521,7 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
 @media (min-width:480px){
   .gallery{grid-template-columns:1fr 1fr}
   .hero-extra{display:inline-flex}
-  .main-nav a{font-size:1.05rem}
+  .main-nav a{font-size:.95rem}
   .muni-flag-list li{flex-basis:calc(25% - .4rem);max-width:8.2rem}
 }
 
@@ -527,7 +534,7 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .brand-flags img{width:36px;height:24px}
   .brand-name{font-size:1.2rem}
   .brand-name small{font-size:.7rem}
-  .main-nav a{font-size:1.1rem}
+  .main-nav a{font-size:1.05rem;padding:.4rem .85rem;white-space:nowrap}
   .hero{padding:2.4rem 0 2.6rem}
   .hero h1{font-size:2.5rem}
   .hero .welcome{font-size:1.3rem}
@@ -597,7 +604,7 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   .brand-name{font-size:1.35rem}
   .brand-title{flex-direction:row;flex-wrap:nowrap;gap:.3em}
   .main-nav ul{display:flex;gap:.5rem}
-  .main-nav a{padding:.4rem 1.1rem}
+  .main-nav a{padding:.4rem 1rem}
   .two-col{grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
   .gallery{grid-template-columns:repeat(3,1fr);gap:1rem}
   .hero{padding:3rem 0 3.4rem}
@@ -727,4 +734,64 @@ body.photo-viewer-open{overflow:hidden}
   .madeira-flag img{width:40px}
   .madeira-flag-wide img{width:54px}
   .madeira-keys{grid-template-columns:repeat(4,1fr)}
+}
+
+/* Find Your Roots, village invite, elder stories, and families welcome. */
+.roots-lead{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;line-height:1.25;color:var(--green-dark);font-weight:700;margin:0 0 .7rem}
+.roots-lead[lang="pt"]{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.05rem;font-weight:700;color:var(--muted);margin-top:-.35rem}
+#find-roots .section-intro[lang="pt"]{margin-top:-.35rem}
+.imm-chart{margin:1.1rem 0 0;padding:1rem .75rem 1rem;background:#fff;border-radius:var(--radius);border-top:6px solid var(--gold);box-shadow:var(--shadow)}
+.imm-chart h3{margin-bottom:.45rem}
+.imm-chart-caption{font-size:1rem;color:var(--muted);margin:0 0 .8rem}
+.imm-chart-caption [lang="pt"]{display:block;margin-top:.35rem;font-weight:600}
+.imm-rows{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.imm-row{display:grid;grid-template-columns:4.7rem minmax(0,1fr) 4.3rem;gap:.4rem;align-items:center}
+.imm-decade{font-weight:800;font-size:.82rem;line-height:1.15;color:var(--green-dark)}
+.imm-partial{display:block;font-weight:700;font-size:.68rem;color:var(--muted)}
+.imm-track{display:block;height:1.05rem;background:#f3eee0;border-radius:999px;overflow:hidden}
+.imm-fill{display:block;height:100%;width:var(--w);background:#3d7a52;border-radius:999px}
+.imm-row.is-wave .imm-fill{background:var(--green)}
+.imm-row.is-founded .imm-fill{background:var(--gold)}
+.imm-count{font-weight:800;font-size:.82rem;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.imm-founded-note{margin:.05rem 0 .15rem;padding:.35rem .55rem;background:#FFF3C4;border-radius:8px;font-size:.88rem;font-weight:800;color:var(--red-dark);line-height:1.3}
+.imm-founded-note [lang="pt"]{font-weight:700;color:var(--muted)}
+.imm-numbers{margin:.85rem 0 .4rem}
+.imm-numbers summary{cursor:pointer;font-weight:800;color:var(--green-dark);min-height:44px;display:flex;align-items:center}
+.imm-numbers summary [lang="pt"]{margin-left:.35rem;font-weight:700;color:var(--muted)}
+.imm-numbers table{width:100%;border-collapse:collapse;margin:.4rem 0 0;font-size:.92rem}
+.imm-numbers caption{text-align:left;font-size:.85rem;color:var(--muted);margin:0 0 .4rem}
+.imm-numbers caption [lang="pt"]{display:block;margin-top:.2rem}
+.imm-numbers th,.imm-numbers td{padding:.35rem .4rem;border-bottom:1px solid #efe4c4;text-align:left}
+.imm-numbers th:last-child,.imm-numbers td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.imm-source{margin:.55rem 0 0;font-size:.75rem;line-height:1.4;color:var(--muted);font-weight:400}
+.imm-source a{font-weight:700}
+.imm-source [lang="pt"]{display:block;margin-top:.15rem}
+.village-invite,.elder-stories,.families-welcome{margin:0 0 1.5rem;padding:1rem .85rem 1.1rem;background:#fff;border-radius:var(--radius);border-top:6px solid var(--gold);box-shadow:var(--shadow)}
+.village-invite h3,.elder-stories h3,.families-welcome h3{margin-bottom:.45rem}
+.village-invite p[lang="pt"],.elder-stories p[lang="pt"],.families-welcome p[lang="pt"]{color:var(--muted);font-weight:600}
+.roots-actions{display:grid;gap:.7rem;margin-top:.4rem}
+.elder-grid{display:grid;grid-template-columns:1fr;gap:.8rem;margin:.4rem 0 1rem}
+.elder-card{background:var(--cream);border:2px solid #efe4c4;border-radius:12px;padding:.9rem .85rem 1rem;min-width:0}
+.elder-card-soon{text-align:center}
+.elder-photo,.elder-photo-soon{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#efe4c4}
+.elder-photo-soon{display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#f7f1e2,#efe4c4)}
+.elder-photo-soon::after{content:"";width:3.2rem;height:3.2rem;border-radius:50%;border:3px solid var(--gold);background:#fff}
+.elder-soon{margin:.7rem 0 0;font-weight:800;color:var(--green-dark)}
+.elder-soon [lang="pt"]{display:block;margin-top:.15rem;font-weight:700;color:var(--muted)}
+.elder-name{margin:.7rem 0 .15rem;font-size:1.2rem}
+.elder-village,.elder-year{margin:0 0 .25rem;font-weight:700;color:var(--muted)}
+.elder-story{margin:.45rem 0 0}
+.elder-invite{font-weight:700;margin:0 0 .8rem}
+.elder-invite [lang="pt"]{display:block;margin-top:.2rem;font-weight:600;color:var(--muted)}
+.elder-stories .btn-huge,.families-welcome .btn-huge,.village-invite .btn-huge{width:100%;max-width:100%}
+@media (min-width:700px){
+  .elder-grid{grid-template-columns:repeat(3,1fr)}
+  .roots-actions{grid-template-columns:1fr 1fr}
+}
+@media (min-width:768px){
+  .imm-chart{padding:1.15rem 1.1rem 1.15rem}
+  .imm-row{grid-template-columns:6.2rem minmax(0,1fr) 5rem;gap:.7rem}
+  .imm-decade,.imm-count{font-size:.95rem}
+  .imm-track{height:1.2rem}
+  .roots-lead{font-size:1.55rem}
 }
