@@ -685,8 +685,6 @@ body.photo-viewer-open{overflow:hidden}
 .madeira-map{margin:.4rem 0 .8rem}
 .madeira-island,.madeira-inset{position:relative;background:#E7F3FA;border:2px solid #023F21;border-radius:12px;overflow:hidden}
 .madeira-island-stage{position:relative;width:100%}
-.madeira-pan-hint{display:none;margin:.35rem 0 0;font-size:1rem;font-weight:700}
-.madeira-pan-hint [lang="pt"]{display:block;margin-top:.15rem;font-weight:600;color:var(--muted)}
 .madeira-insets{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-top:.55rem}
 .madeira-inset{background:#F7FBFE}
 .madeira-svg{display:block;width:100%;height:auto}
@@ -716,13 +714,15 @@ body.photo-viewer-open{overflow:hidden}
 .madeira-popup-note{margin:0 0 .35rem;font-size:1.15rem;font-weight:700;line-height:1.35;text-align:center}
 .madeira-popup-note[lang="pt"]{color:var(--muted);font-weight:600}
 @media (max-width:599px){
-  .madeira-island{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .madeira-island-stage{width:680px}
-  .madeira-pan-hint{display:block}
-  .madeira-flag{width:32px}
-  .madeira-flag img{width:32px}
-  .madeira-flag-wide img{width:44px}
-  .madeira-star-btn{width:48px;height:48px;background-size:34px 34px}
+  /* Fit the whole island in the container. Marker sizes follow the old 680px stage. */
+  .madeira-island{overflow:hidden}
+  .madeira-island .madeira-flag{width:4.7059%}
+  .madeira-island .madeira-flag img{width:100%}
+  .madeira-island .madeira-flag-wide{width:6.4706%}
+  .madeira-island .madeira-flag-wide img{width:100%}
+  .madeira-island .madeira-star-btn{width:7.0588%;height:auto;aspect-ratio:1;background-size:70.833% 70.833%}
+  .madeira-inset .madeira-flag{width:32px}
+  .madeira-inset .madeira-flag img{width:32px}
 }
 @media (min-width:600px){
   .madeira-flag{width:34px}
