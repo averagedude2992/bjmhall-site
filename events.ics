@@ -23,19 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-new-years-eve-dinner-and-dance@bjmhall.org
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=America/Los_Angeles:20261231T180000
-DTEND;TZID=America/Los_Angeles:20270101T010000
-SUMMARY:🇵🇹 BJM - New Year's Eve Dinner & Dance
-DESCRIPTION:$70 per person. 6:00 PM hors d'oeuvres\, 7:00 PM dinner\, 9:00 
- PM-1:00 AM music by Manuel Jacinto.\nMenu: signature charcuterie table\, v
- egetable soup\, steak & shrimp with sides\, dessert\, wine\, champagne toa
- st at midnight\, chicken soup (canja).\nTo reserve call Elizabeth Smith 51
- 0-566-2313. https://bjmhall.org
-LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-10-three-kings-day-potluck@bjmhall.org
 DTSTAMP:20261228T235000Z
 DTSTART;VALUE=DATE:20270110
