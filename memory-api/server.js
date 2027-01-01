@@ -4,7 +4,9 @@ import sharp from "sharp";
 
 const PORT = Number(process.env.PORT || 8787);
 const REPO = process.env.GITHUB_REPO || "averagedude2992/bjmhall-site";
+const PRIVATE_REPO = process.env.GITHUB_PRIVATE_REPO || "averagedude2992/bjmhall-memories-private";
 const BASE_BRANCH = process.env.GITHUB_BASE_BRANCH || "main";
+const GITHUB_API = process.env.GITHUB_API_URL || "https://api.github.com";
 const MAX_PHOTO_BYTES = 10 * 1024 * 1024;
 const MAX_PHOTOS = 3;
 const RATE_WINDOW_MS = 60 * 60 * 1000;
@@ -147,7 +149,7 @@ async function github(path, options = {}) {
     err.status = 503;
     throw err;
   }
-  const res = await fetch("https://api.github.com" + path, {
+  const res = await fetch(GITHUB_API + path, {
     ...options,
     headers: {
       Accept: "application/vnd.github+json",
@@ -163,6 +165,7 @@ async function github(path, options = {}) {
   if (!res.ok) {
     const err = new Error("github_error");
     err.status = 502;
+    err.httpStatus = res.status;
     err.detail = data && data.message;
     throw err;
   }
@@ -180,7 +183,56 @@ async function readRepoJson(path) {
   }
 }
 
-async function openMemoryPr(entry, photos, privateContact) {
+async function assertPrivateContactStore() {
+  let repo;
+  try {
+    repo = await github(`/repos/${PRIVATE_REPO}`);
+  } catch (err) {
+    const missing = new Error("private_store_unavailable");
+    missing.status = 503;
+    throw missing;
+  }
+  if (!repo || repo.private !== true) {
+    const exposed = new Error("private_store_unavailable");
+    exposed.status = 503;
+    throw exposed;
+  }
+}
+
+async function openContactIssue(entry, prUrl, contact, submitter) {
+  return github(`/repos/${PRIVATE_REPO}/issues`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      title: "Memory contact " + entry.id,
+      body: [
+        "Private contact for a Family Memories submission. Do not copy this into the public site repository or its pull requests.",
+        "",
+        "- Submission ID: " + entry.id,
+        "- Review pull request: " + prUrl,
+        "- Submitter: " + submitter,
+        "- Contact: " + contact,
+      ].join("\n"),
+    }),
+  });
+}
+
+async function discardPublicSubmission(pr, branch) {
+  if (pr && pr.number) {
+    try {
+      await github(`/repos/${REPO}/pulls/${pr.number}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ state: "closed" }),
+      });
+    } catch {}
+  }
+  try {
+    await github(`/repos/${REPO}/git/refs/heads/${branch}`, { method: "DELETE" });
+  } catch {}
+}
+
+async function openMemoryPr(entry, photos) {
   const branch = "memory/" + entry.id;
   const base = await github(`/repos/${REPO}/git/ref/heads/${BASE_BRANCH}`);
   await github(`/repos/${REPO}/git/refs`, {
@@ -230,11 +282,13 @@ async function openMemoryPr(entry, photos, privateContact) {
       body: [
         "A family memory was submitted for review. It will appear on the memory wall only after this pull request is merged.",
         "",
+        "- Submission ID: " + entry.id,
         "- Names: " + (entry.names || "(none)"),
         "- Year: " + (entry.year || "(none)"),
         "- Occasion: " + (entry.occasion || "(none)"),
         "- Shared by: " + entry.sharedBy,
-        "- Private contact (do not publish): " + privateContact,
+        "",
+        "Contact details are stored privately under this submission ID. They are not in this pull request.",
         "",
         entry.memory ? "Memory:\n" + entry.memory : "No written memory; photo only.",
       ].join("\n"),
@@ -310,8 +364,17 @@ async function handleSubmit(req, res, origin) {
     submittedAt: new Date().toISOString(),
   };
 
-  const pr = await openMemoryPr(entry, photos, contact);
-  send(res, 200, { ok: true, pullRequest: pr.html_url }, origin);
+  await assertPrivateContactStore();
+  const branch = "memory/" + entry.id;
+  let pr = null;
+  try {
+    pr = await openMemoryPr(entry, photos);
+    await openContactIssue(entry, pr.html_url, contact, submitter);
+  } catch (err) {
+    await discardPublicSubmission(pr, branch);
+    throw err;
+  }
+  send(res, 200, { ok: true }, origin);
 }
 
 const server = http.createServer(async (req, res) => {
