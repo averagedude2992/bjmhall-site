@@ -62,6 +62,8 @@ code{overflow-wrap:anywhere}
 .hero-photo{background-color:var(--green-dark);background-position:center;background-size:cover;background-repeat:no-repeat}
 .hero h1{color:#fff;font-size:1.65rem;margin-bottom:.35em;text-shadow:0 2px 6px rgba(0,0,0,.45)}
 .hero .welcome{font-size:.95rem;font-weight:800;color:var(--gold-light);margin:0 0 .3rem}
+.hero-motto{display:flex;flex-direction:column;align-items:center;gap:.12rem;margin:.05rem auto .7rem;max-width:34rem;padding:.38rem .85rem .42rem;font-size:.95rem;font-weight:700;letter-spacing:.045em;line-height:1.35;text-align:center;color:var(--red-dark);background:rgba(253,248,236,.94);border-top:1px solid rgba(201,151,28,.7);border-bottom:1px solid rgba(201,151,28,.7);border-radius:8px}
+.hero-motto [lang="pt"]{font-weight:600;letter-spacing:.03em;color:var(--green-dark)}
 .hero .lead{font-size:1.05rem;margin:0 auto .8rem;max-width:760px;text-shadow:0 2px 6px rgba(0,0,0,.45)}
 .hero-flags{display:none}
 .hero-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.5rem;max-width:520px;margin:0 auto}
