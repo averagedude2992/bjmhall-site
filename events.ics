@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//BJM Hall//Events 2026-2027//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BJM Hall Events 2026-2027
+X-WR-CALNAME:BJM Portuguese Hall Events 2026-2027
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VTIMEZONE
 TZID:America/Los_Angeles
@@ -33,7 +33,7 @@ DESCRIPTION:$70 per person. 6:00 PM hors d'oeuvres\, 7:00 PM dinner\, 9:00
  egetable soup\, steak & shrimp with sides\, dessert\, wine\, champagne toa
  st at midnight\, chicken soup (canja).\nTo reserve call Elizabeth Smith 51
  0-566-2313. https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-three-kings-day-potluck@bjmhall.org
@@ -45,7 +45,7 @@ DESCRIPTION:Food\, singing and playing cards. 🕒 1:00 PM. Begins with mas
  s at 1:00 PM with Father Hugo\, followed by the potluck. Começa com missa
   às 1:00 PM com o Padre Hugo\, seguida do potluck (almoço partilhado). M
  ore info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -57,7 +57,7 @@ SUMMARY:🇵🇹 BJM - Valentine's Day Dinner & Dance
 DESCRIPTION:$40 per adult\, $10 per kid 12 & under. Tri-Tip Dinner. 🕒 Ti
  me TBD / Hora a confirmar. 🎶 Music / Música: Manuel Jacinto. More info
  : https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -71,7 +71,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Candlelight proc
  ortas abrem: 4:00 PM. 🎶 Alcides Machado · 6:00–10:00 PM. Sunday · D
  omingo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Emilio Lemos · 5:0
  0–9:00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16-festa-nossa-senhora-de-fátima@bjmhall.org
@@ -84,7 +84,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Candlelight proc
  ortas abrem: 4:00 PM. 🎶 Alcides Machado · 6:00–10:00 PM. Sunday · D
  omingo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Emilio Lemos · 5:0
  0–9:00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-14-festa-nossa-senhora-do-monte@bjmhall.org
@@ -97,7 +97,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
  as abrem: 4:00 PM. 🎶 Gilberto Amaral · 6:00–10:00 PM. Sunday · Domi
  ngo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Manuel Jacinto · 5:00
  –9:00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-15-festa-nossa-senhora-do-monte@bjmhall.org
@@ -110,7 +110,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
  as abrem: 4:00 PM. 🎶 Gilberto Amaral · 6:00–10:00 PM. Sunday · Domi
  ngo: 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Manuel Jacinto · 5:00
  –9:00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-04-festa-do-senhor-bom-jesus@bjmhall.org
@@ -123,7 +123,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
  as abrem: 4:00 PM. 🎶 Chico Avila · 6:00–10:00 PM. Sunday · Domingo:
   🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Gilberto Amaral · 5:00–
  9:00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-05-festa-do-senhor-bom-jesus@bjmhall.org
@@ -136,7 +136,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
  as abrem: 4:00 PM. 🎶 Chico Avila · 6:00–10:00 PM. Sunday · Domingo:
   🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Gilberto Amaral · 5:00–
  9:00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-18-festa-nossa-senhora-do-loreto@bjmhall.org
@@ -149,7 +149,7 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
  as abrem: 4:00 PM. 🎶 Emilio Lemos · 6:00–10:00 PM. Sunday · Domingo
  : 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Victor Silva · 5:00–9:
  00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-19-festa-nossa-senhora-do-loreto@bjmhall.org
@@ -162,6 +162,6 @@ DESCRIPTION:Music\, food\, drinks\, dancing and Kids Zone! Espetada\, Bifan
  as abrem: 4:00 PM. 🎶 Emilio Lemos · 6:00–10:00 PM. Sunday · Domingo
  : 🕒 Doors open / Portas abrem: 12:00 PM. 🎶 Victor Silva · 5:00–9:
  00 PM. More info: https://bjmhall.org
-LOCATION:BJM Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
+LOCATION:BJM Portuguese Hall\, 21160 Ocean View Dr\, Hayward\, CA 94541
 END:VEVENT
 END:VCALENDAR

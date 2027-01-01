@@ -1,4 +1,4 @@
-/* BJM Hall – MOBILE-FIRST styles.
+/* BJM Portuguese Hall – MOBILE-FIRST styles.
    Base = phones (~320-480px). min-width queries enhance for tablet (640px+) and desktop (960px+).
    Elderly-friendly: large text, high contrast, tap targets >= 52px. */
 :root{
@@ -27,11 +27,13 @@ code{overflow-wrap:anywhere}
 .site-header{position:sticky;top:0;z-index:50;background:#fff;border-top:6px solid var(--green);border-bottom:3px solid var(--gold);box-shadow:var(--shadow)}
 .header-inner{max-width:1100px;margin:0 auto;padding:.4rem .6rem .5rem}
 .header-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.4rem}
-.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:var(--green-dark);min-height:48px;min-width:0}
-.brand-flags{display:flex;gap:.2rem;flex-shrink:0}
-.brand-flags img{width:30px;height:20px;border:1px solid #bbb;border-radius:2px;object-fit:cover}
-.brand-name{font-family:Georgia,serif;font-size:1.25rem;font-weight:700;line-height:1.05;white-space:nowrap}
-.brand-name small{display:block;font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:.7rem;font-weight:400;color:var(--muted)}
+.brand{display:flex;align-items:center;gap:.45rem;text-decoration:none;color:var(--green-dark);min-height:48px;min-width:0;flex:1 1 auto}
+.brand-flags{display:flex;gap:.18rem;flex-shrink:0}
+.brand-flags img{width:28px;height:19px;border:1px solid #bbb;border-radius:2px;object-fit:cover}
+.brand-name{font-family:Georgia,serif;font-size:1.02rem;font-weight:700;line-height:1.08;min-width:0}
+.brand-title{display:flex;flex-direction:column}
+.brand-line{white-space:nowrap}
+.brand-name small{display:block;font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:.68rem;font-weight:400;color:var(--muted);line-height:1.2}
 .header-call{display:inline-flex;align-items:center;justify-content:center;gap:.3rem;min-height:48px;min-width:48px;padding:0 .9rem;border-radius:12px;background:var(--green);color:#fff;font-weight:800;font-size:1rem;text-decoration:none;flex-shrink:0}
 .main-nav ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:.95fr 1.55fr .75fr;gap:.35rem}
 .main-nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:.3rem .3rem;border-radius:12px;font-weight:800;font-size:.95rem;line-height:1.15;text-decoration:none;color:var(--green-dark);border:3px solid var(--green);background:#fff}
@@ -495,12 +497,11 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
   html{font-size:20px;scroll-padding-top:110px}
   h1{font-size:2.2rem} h2{font-size:1.8rem}
   .container{padding:0 1.4rem}
-  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 1.4rem}
-  .header-top{margin:0;gap:1rem}
-  .brand-flags img{width:40px;height:27px}
-  .brand-name{font-size:1.45rem}
-  .main-nav ul{display:flex;gap:.5rem}
-  .main-nav a{padding:.4rem 1.1rem}
+  .header-inner{padding:.5rem 1.4rem .6rem}
+  .brand-flags img{width:36px;height:24px}
+  .brand-name{font-size:1.2rem}
+  .brand-name small{font-size:.7rem}
+  .main-nav a{font-size:1.1rem}
   .hero{padding:2.4rem 0 2.6rem}
   .hero h1{font-size:2.5rem}
   .hero .welcome{font-size:1.3rem}
@@ -564,6 +565,13 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
 
 /* =========== Desktop =========== */
 @media (min-width:960px){
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 1.4rem}
+  .header-top{margin:0;gap:1rem}
+  .brand-flags img{width:40px;height:27px}
+  .brand-name{font-size:1.35rem}
+  .brand-title{flex-direction:row;flex-wrap:nowrap;gap:.3em}
+  .main-nav ul{display:flex;gap:.5rem}
+  .main-nav a{padding:.4rem 1.1rem}
   .two-col{grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
   .gallery{grid-template-columns:repeat(3,1fr);gap:1rem}
   .hero{padding:3rem 0 3.4rem}
