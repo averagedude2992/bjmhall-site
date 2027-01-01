@@ -224,6 +224,12 @@ section{padding:1.8rem 0}
 .featured-schedule li,.featured-menu li{margin:.2rem 0}
 .featured-schedule{list-style:none;padding:0}
 .featured-reserve{margin:1rem 0 .8rem;font-size:1.1rem}
+.featured-event .featured-tag [lang="pt"]{display:block;font-weight:700}
+.featured-thanks{font-size:1.15rem;font-weight:600;line-height:1.45;margin:0 0 .85rem}
+.featured-thanks > [lang="pt"]{display:block;margin-top:.2rem;font-weight:600;color:var(--muted)}
+.featured-thanks a{font-weight:800}
+.featured-thanks-close{margin-bottom:0;font-size:1.22rem;color:var(--green-dark)}
+.featured-thanks-close > [lang="pt"]{color:var(--green-dark)}
 
 /* Our Roots + timeline */
 .roots{display:grid;gap:1.2rem}

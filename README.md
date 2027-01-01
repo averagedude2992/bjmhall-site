@@ -98,8 +98,7 @@ Texting subscribers needs a separate tool later (e.g. a group-text service or Sq
 ## Updating events
 
 Events are listed by hand in `index.html` (section `id="events"`: one `<article class="featured-event">` for the next big event, then one `<li class="event">` per event) and in `events.ics`.
-The featured New Year's Eve card has a commented-out flyer image slot: save the flyer as `images/nye-2026-flyer.jpg` (about 800-1200px wide) and uncomment the `<img>`.
-When an event passes, delete its `<li>`. When a new season's flyer comes out, update both. Times are not shown until announced.
+When an event passes, delete its `<li>` and its `events.ics` entry. When a new season's flyer comes out, update both. Times are not shown until announced.
 
 ## QR code
 
