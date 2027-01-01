@@ -537,13 +537,18 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
 
 /* =========== Tablet =========== */
 @media (min-width:768px){
-  html{font-size:20px;scroll-padding-top:110px}
+  html{font-size:20px;scroll-padding-top:150px}
   h1{font-size:2.2rem} h2{font-size:1.8rem}
   .container{padding:0 1.4rem}
-  .header-inner{padding:.5rem 1.4rem .6rem}
+  .header-inner{display:grid;grid-template-columns:repeat(5,auto);justify-content:center;align-items:center;column-gap:.55rem;row-gap:.55rem;padding:.55rem 1.4rem .7rem}
+  .header-top{display:contents}
+  .brand{grid-column:1 / -1;justify-content:center;flex:none}
   .brand-flags img{width:36px;height:24px}
-  .brand-name{font-size:1.2rem}
-  .brand-name small{font-size:.7rem}
+  .brand-name{font-size:1.35rem;text-align:center}
+  .brand-title{flex-direction:row;flex-wrap:nowrap;justify-content:center;gap:.3em}
+  .brand-name small{font-size:.75rem;text-align:center}
+  .header-call{min-height:52px;padding:0 1rem}
+  .main-nav, .main-nav ul{display:contents}
   .main-nav a{font-size:1.05rem;padding:.4rem .85rem;white-space:nowrap}
   .hero{padding:2.4rem 0 2.6rem}
   .hero h1{font-size:2.5rem}
@@ -608,12 +613,9 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
 
 /* =========== Desktop =========== */
 @media (min-width:960px){
-  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 1.4rem}
-  .header-top{margin:0;gap:1rem}
+  .header-inner{column-gap:.7rem;padding:.65rem 1.4rem .75rem}
   .brand-flags img{width:40px;height:27px}
-  .brand-name{font-size:1.35rem}
-  .brand-title{flex-direction:row;flex-wrap:nowrap;gap:.3em}
-  .main-nav ul{display:flex;gap:.5rem}
+  .brand-name{font-size:1.5rem}
   .main-nav a{padding:.4rem 1rem}
   .two-col{grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
   .gallery{grid-template-columns:repeat(3,1fr);gap:1rem}
@@ -748,6 +750,7 @@ body.photo-viewer-open{overflow:hidden}
 
 /* Find Your Roots, village invite, elder stories, and families welcome. */
 .roots-lead{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;line-height:1.25;color:var(--green-dark);font-weight:700;margin:0 0 .7rem}
+.roots-lead a{color:inherit;text-decoration:underline;text-underline-offset:.12em}
 .roots-lead[lang="pt"]{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.05rem;font-weight:700;color:var(--muted);margin-top:-.35rem}
 #find-roots .section-intro[lang="pt"]{margin-top:-.35rem}
 .imm-chart{margin:1.1rem 0 0;padding:1rem .75rem 1rem;background:#fff;border-radius:var(--radius);border-top:6px solid var(--gold);box-shadow:var(--shadow)}
