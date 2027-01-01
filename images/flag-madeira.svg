@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Flag of Madeira">
+  <rect width="600" height="400" fill="#0033A0"/>
+  <rect x="200" width="200" height="400" fill="#FFCC00"/>
+  <path fill="#DA291C" d="M300 160l40-40H260m0 160h80l-40-40m40-40
+40 40V160m-160 0v80l40-40m-20 20h120V180H240m40-40v120h40V140"/>
+  <path stroke="#FFF" stroke-width="13.333" d="M300 140v120m60-60H240"/>
+</svg>
