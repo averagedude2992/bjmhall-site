@@ -786,7 +786,7 @@ body.photo-viewer-open{overflow:hidden}
 .elder-card{background:var(--cream);border:2px solid #efe4c4;border-radius:12px;padding:.9rem .85rem 1rem;min-width:0}
 .elder-card-soon{text-align:center}
 .elder-photo,.elder-photo-soon{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#efe4c4}
-.elder-photo-henry{object-position:center 18%}
+.elder-photo-henry{aspect-ratio:3/4;object-fit:cover;object-position:center 22%}
 .elder-card-link,.elder-card-add{display:block;text-decoration:none;color:inherit}
 .elder-card-link:hover,.elder-card-add:hover{border-color:var(--green)}
 .elder-card-add{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:100%;border-style:dashed;border-color:var(--green);background:#fff}
