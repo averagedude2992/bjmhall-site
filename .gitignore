@@ -9,3 +9,4 @@ screenshots/
 # Local tooling
 __pycache__/
 *.zip
+memory-api/node_modules/
