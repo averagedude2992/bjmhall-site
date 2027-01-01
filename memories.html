@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Memories – BJM Portuguese Hall</title>
+<meta name="description" content="Share a family photo or a fond memory of the BJM Portuguese Hall in Hayward. Every memory is reviewed before it appears.">
+<link rel="canonical" href="https://bjmhall.org/memories.html">
+<link rel="icon" href="images/flag-pt.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-top">
+      <a class="brand" href="index.html" aria-label="BJM Portuguese Hall home">
+        <span class="brand-flags"><img src="images/flag-pt.svg" alt="" width="36" height="24"><img src="images/flag-madeira.svg" alt="" width="36" height="24"><img src="images/flag-us.svg" alt="" width="36" height="24"></span>
+        <span class="brand-name"><span class="brand-title"><span class="brand-line">BJM Portuguese</span> <span class="brand-line">Hall</span></span><small>Hayward, California</small></span>
+      </a>
+      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> Call</a>
+    </div>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Events</a></li>
+        <li><a href="index.html#find-roots">Roots</a></li>
+        <li><a href="rent.html">Rent the Hall</a></li>
+        <li><a href="join/">Join</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="memories-page">
+  <section>
+    <div class="container">
+      <p class="memories-kicker">Our digital Madeiran home <span lang="pt">A nossa casa madeirense digital</span></p>
+      <h1>Family Memories <span class="h2-alt" lang="pt">Memórias de Família</span></h1>
+      <p class="section-intro">A photo of mom and dad, grandpa, a cousin, a friend, or a festa from years ago. A few lines about a day you still carry with you. This wall is for the people who love the hall.</p>
+      <p class="section-intro" lang="pt">Uma fotografia da mãe e do pai, do avô, de um primo, de um amigo, ou de uma festa de há muitos anos. Umas linhas sobre um dia que ainda guarda consigo. Este mural é para quem ama o salão.</p>
+
+      <div class="memory-filters" id="memory-filters" hidden></div>
+      <div class="memory-empty" id="memory-empty">
+        <h2>Be the first to share a memory <span class="h2-alt" lang="pt">Seja a primeira pessoa a partilhar uma memória</span></h2>
+        <p>The wall is ready, and it is waiting for your family's stories. A photo, a few sentences, or both are welcome.</p>
+        <p lang="pt">O mural está pronto e à espera das histórias da sua família. Uma fotografia, umas frases, ou as duas coisas, são bem-vindas.</p>
+        <p><a class="btn btn-primary btn-huge" href="#share-memory"><span class="btn-label"><span class="btn-en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></a></p>
+      </div>
+      <div class="memory-wall" id="memory-wall"></div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="share-memory">
+    <div class="container">
+      <h2>Share a memory <span class="h2-alt" lang="pt">Partilhe uma memória</span></h2>
+      <p class="section-intro">Every memory is read before it appears. Your email or phone stays private and is never shown on the wall.</p>
+      <p class="section-intro" lang="pt">Cada memória é lida antes de aparecer. O seu email ou telefone fica privado e nunca aparece no mural.</p>
+
+      <div class="memory-thanks" id="memory-thanks" hidden tabindex="-1">
+        <h3>Thank you <span class="h2-alt" lang="pt">Obrigado</span></h3>
+        <p>We received your memory. It will appear on this wall after someone at the hall reviews it.</p>
+        <p lang="pt">Recebemos a sua memória. Ela aparecerá neste mural depois de alguém do salão a rever.</p>
+      </div>
+
+      <form class="memory-form" id="memory-form" novalidate>
+        <p class="memory-honey" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </p>
+        <label class="memory-field">Photos <span class="memory-optional">optional if you write a memory</span> <span lang="pt">Fotografias, opcional se escrever uma memória</span>
+          <input type="file" name="photos" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" multiple>
+        </label>
+        <p class="memory-hint">Up to 3 photos, 10 MB each. <span lang="pt">Até 3 fotografias, 10 MB cada.</span></p>
+        <label class="memory-field">Who is in the photo <span lang="pt">Quem está na fotografia</span>
+          <input type="text" name="names" maxlength="120" autocomplete="off">
+        </label>
+        <label class="memory-field">About what year or decade <span lang="pt">Mais ou menos o ano ou a década</span>
+          <input type="text" name="year" maxlength="40" placeholder="1978 or 1970s" autocomplete="off">
+        </label>
+        <label class="memory-field">The occasion <span class="memory-optional">optional</span> <span lang="pt">A ocasião, opcional</span>
+          <input type="text" name="occasion" maxlength="120" placeholder="Festa, wedding, dance…" autocomplete="off">
+        </label>
+        <label class="memory-field">The memory <span lang="pt">A memória</span>
+          <textarea name="memory" maxlength="2000" rows="6"></textarea>
+        </label>
+        <label class="memory-field">Your name <span lang="pt">O seu nome</span>
+          <input type="text" name="submitter" maxlength="80" autocomplete="name" required>
+        </label>
+        <label class="memory-field">Your email or phone <span class="memory-optional">private, never shown</span> <span lang="pt">O seu email ou telefone, privado, nunca aparece</span>
+          <input type="text" name="contact" maxlength="120" autocomplete="email" required>
+        </label>
+        <label class="memory-check"><input type="checkbox" name="rights" value="yes" required> I have the right to share this photo. <span lang="pt">Tenho o direito de partilhar esta fotografia.</span></label>
+        <label class="memory-check"><input type="checkbox" name="happy" value="yes" required> The people pictured, or their families, would be happy to see it here. <span lang="pt">As pessoas fotografadas, ou as suas famílias, ficariam felizes por a ver aqui.</span></label>
+        <p class="memory-form-status" id="memory-form-status" hidden></p>
+        <button class="btn btn-primary btn-huge" type="submit"><span class="btn-label"><span class="btn-en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></button>
+      </form>
+
+      <p class="memory-privacy">Submissions are reviewed before posting. Contact information is never shown. To have a photo removed, email <a href="mailto:bjmhall@outlook.com">bjmhall@outlook.com</a>. <span lang="pt">As memórias são revistas antes de serem publicadas. Os contactos nunca aparecem. Para retirar uma fotografia, envie um email para bjmhall@outlook.com.</span></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <p>&copy; BJM Portuguese Hall &middot; Hayward, CA &middot; <a href="index.html">bjmhall.org</a></p>
+      <p class="footer-attrib"><a href="index.html#find-roots">Back to Roots</a> · <a href="index.html">Events</a></p>
+    </div>
+  </div>
+</footer>
+<div class="photo-viewer" id="photo-viewer" hidden>
+  <div class="photo-viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="photo-viewer-count">
+    <button type="button" class="photo-viewer-close" aria-label="Close photo viewer. Fechar o visualizador de fotos.">
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <button type="button" class="photo-viewer-prev" aria-label="Previous photo. Foto anterior.">
+      <span aria-hidden="true">&#8249;</span>
+    </button>
+    <img class="photo-viewer-img" id="photo-viewer-img" alt="">
+    <button type="button" class="photo-viewer-next" aria-label="Next photo. Foto seguinte.">
+      <span aria-hidden="true">&#8250;</span>
+    </button>
+    <p class="photo-viewer-count" id="photo-viewer-count">1 / 1</p>
+  </div>
+</div>
+<script src="js/memories-config.js"></script>
+<script src="js/memories.js"></script>
+</body>
+</html>
