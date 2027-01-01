@@ -53,10 +53,12 @@
       card.innerHTML = photoHtml +
         (item.names ? '<h3 class="memory-names">' + escapeHtml(item.names) + "</h3>" : "") +
         (item.year ? '<p class="memory-year">' + escapeHtml(item.year) + "</p>" : "") +
-        (item.occasion ? '<p class="memory-occasion">' + escapeHtml(item.occasion) + "</p>" : "") +
+        (item.occasion ? '<p class="memory-occasion">' + escapeHtml(item.occasion) +
+          (item.occasionPt ? ' <span lang="pt">' + escapeHtml(item.occasionPt) + "</span>" : "") + "</p>" : "") +
         (item.memory ? '<p class="memory-text">' + escapeHtml(item.memory) + "</p>" : "") +
+        (item.memoryPt ? '<p class="memory-text" lang="pt">' + escapeHtml(item.memoryPt) + "</p>" : "") +
         '<p class="memory-by">Shared by ' + escapeHtml(item.sharedBy || "a friend") +
-        ' <span lang="pt">Partilhado por ' + escapeHtml(item.sharedBy || "um amigo") + "</span></p>";
+        ' <span lang="pt">Partilhado por ' + escapeHtml(item.sharedByPt || item.sharedBy || "um amigo") + "</span></p>";
       wall.appendChild(card);
     });
     if (!list.length) {

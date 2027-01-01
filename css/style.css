@@ -204,7 +204,9 @@ section{padding:1.8rem 0}
   .memory-empty h2,
   .memory-thanks h3,
   .memory-privacy,
-  .memory-teaser h2{text-align:center}
+  .memory-teaser h2,
+  .memory-teaser-feature{text-align:center}
+  .memory-teaser-feature{flex-direction:column}
   /* Balance the card's right inset so the title and date sit in the middle. */
   .event:not(.event-festa) .event-body > h3,
   .event:not(.event-festa) .event-body > .event-when{text-align:center;padding-left:.9rem}
@@ -812,12 +814,18 @@ body.photo-viewer-open{overflow:hidden}
 .memory-teaser{margin:0 0 1.5rem;padding:1rem .85rem 1.1rem;background:#fff;border-radius:var(--radius);border-top:6px solid var(--gold);box-shadow:var(--shadow)}
 .memory-teaser p[lang="pt"]{color:var(--muted);font-weight:600}
 .memory-teaser .btn-huge{width:100%;max-width:100%}
+.memory-teaser-feature{display:flex;gap:.8rem;align-items:center;margin:.75rem 0 1rem}
+.memory-teaser-feature img{width:6.4rem;height:8.4rem;object-fit:cover;object-position:center 18%;border-radius:10px;flex:0 0 auto;background:#efe4c4}
+.memory-teaser-line{margin:0;font-weight:800;font-size:1.15rem}
+.memory-teaser-feature p[lang="pt"]{margin:.2rem 0 0}
 .memory-empty,.memory-thanks{background:#fff;border-radius:var(--radius);border-top:6px solid var(--gold);box-shadow:var(--shadow);padding:1rem .9rem 1.1rem;margin:0 0 1.2rem}
 .memory-empty p[lang="pt"],.memory-thanks p[lang="pt"]{color:var(--muted);font-weight:600}
 .memory-wall{display:grid;grid-template-columns:1fr;gap:.9rem;margin:0 0 1.2rem}
 .memory-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:.8rem;border-top:6px solid var(--gold)}
 .memory-photo{display:block;width:100%;margin:0 0 .6rem;padding:0;border:0;background:transparent;cursor:pointer}
-.memory-photo img{width:100%;height:auto;border-radius:10px;background:#efe4c4}
+.memory-photo img{width:100%;height:auto;max-height:26rem;object-fit:cover;object-position:center top;border-radius:10px;background:#efe4c4}
+.memory-text[lang="pt"]{color:var(--muted);font-weight:600}
+.memory-occasion [lang="pt"]{display:block;font-weight:700}
 .memory-names{margin:.2rem 0 .15rem}
 .memory-year,.memory-occasion{margin:0 0 .2rem;font-weight:800;color:var(--red-dark)}
 .memory-text{margin:.4rem 0}
