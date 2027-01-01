@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bjmhall.org/sitemap.xml
