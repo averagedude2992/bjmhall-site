@@ -1,0 +1,37 @@
+Madeira map and municipal flags used on the BJM Hall site.
+
+MAP
+- Municipal boundaries: geoBoundaries gbOpen PRT ADM2, simplified GeoJSON.
+  Source: Direção-Geral do Território (DGT), Carta Administrativa Oficial de Portugal, CAOP 2025.
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+  https://www.geoboundaries.org/
+  https://www.dgterritorio.gov.pt/atividades/cartografia/cartografia-tematica/caop
+  The SVG in this folder is a simplified drawing of those boundaries (Madeira island, Ilhas Desertas inset, Porto Santo inset). Selvagens Islands, which belong to Funchal, are omitted so the island map stays readable.
+
+FLAGS
+All municipal flag drawings below are by Sérgio Horta, via Wikimedia Commons.
+License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) and GNU Free Documentation License 1.2 or later.
+The author asked to be quoted as the source.
+
+- Calheta: File:Pt-clt1.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-clt1.png
+- Câmara de Lobos: File:Pt-cmt3.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-cmt3.png
+- Funchal: File:Flag of Funchal.svg — coat of arms by Sérgio Horta; SVG by Hurfer — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Flag_of_Funchal.svg
+- Machico: File:Pt-mch3.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-mch3.png
+- Ponta do Sol: File:Pt-pts1.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-pts1.png
+- Porto Moniz: File:Pt-pmz1.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-pmz1.png
+- Porto Santo: File:Pt-pst3.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-pst3.png
+- Ribeira Brava: File:Pt-rbr1.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-rbr1.png
+- Santa Cruz: File:Pt-scr1.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-scr1.png
+- Santana: File:Pt-stn3.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-stn3.png
+- São Vicente: File:Pt-svc1.png — Sérgio Horta — CC BY-SA 3.0 / GFDL
+  https://commons.wikimedia.org/wiki/File:Pt-svc1.png
