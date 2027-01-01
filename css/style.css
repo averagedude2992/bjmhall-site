@@ -748,6 +748,7 @@ body.photo-viewer-open{overflow:hidden}
 
 /* Find Your Roots, village invite, elder stories, and families welcome. */
 .roots-lead{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;line-height:1.25;color:var(--green-dark);font-weight:700;margin:0 0 .7rem}
+.roots-lead a{color:inherit;text-decoration:underline;text-underline-offset:.12em}
 .roots-lead[lang="pt"]{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.05rem;font-weight:700;color:var(--muted);margin-top:-.35rem}
 #find-roots .section-intro[lang="pt"]{margin-top:-.35rem}
 .imm-chart{margin:1.1rem 0 0;padding:1rem .75rem 1rem;background:#fff;border-radius:var(--radius);border-top:6px solid var(--gold);box-shadow:var(--shadow)}
