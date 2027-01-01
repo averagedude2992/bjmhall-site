@@ -479,24 +479,29 @@
             <p class="elder-story" lang="pt">[Algumas linhas.]</p>
           </article>
         -->
-        <div class="elder-grid">
-          <a class="elder-card elder-card-link" href="memories.html#memory-wall">
-            <img class="elder-photo elder-photo-henry" src="images/memories/henry-santos-sr.jpg" alt="Henry Santos Sr." width="1067" height="1600">
-            <h4 class="elder-name">Henry Santos Sr.</h4>
-            <p class="elder-story">Volunteer and auctioneer who loved to sing and dance with his wife, Mary.</p>
-            <p class="elder-story" lang="pt">Voluntário e leiloeiro, que adorava cantar e dançar com a sua mulher, a Mary.</p>
-            <p class="elder-shared">Shared by his son, Briano <span lang="pt">Partilhado pelo seu filho, Briano</span></p>
-          </a>
-          <a class="elder-card elder-card-add" href="memories.html#share-memory">
-            <span class="elder-add-icon" aria-hidden="true">+</span>
-            <p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>
-            <p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
-          </a>
-          <a class="elder-card elder-card-add" href="memories.html#share-memory">
-            <span class="elder-add-icon" aria-hidden="true">+</span>
-            <p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>
-            <p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
-          </a>
+        <div class="elder-slider" id="elder-slider">
+          <button type="button" class="elder-slider-btn elder-slider-prev" aria-controls="elder-slider-viewport" aria-label="Previous stories. Histórias anteriores." disabled>
+            <span aria-hidden="true">&#8249;</span>
+          </button>
+          <div class="elder-slider-viewport" id="elder-slider-viewport" tabindex="0" role="region" aria-label="Stories from Our Elders. Histórias dos Nossos Mais Velhos.">
+            <div class="elder-grid" id="elder-track">
+              <a class="elder-card elder-card-link" href="memories.html#memory-wall">
+                <img class="elder-photo elder-photo-henry" src="images/memories/henry-santos-sr.jpg" alt="Henry Santos Sr." width="1067" height="1600">
+                <h4 class="elder-name">Henry Santos Sr.</h4>
+                <p class="elder-story">Volunteer and auctioneer who loved to sing and dance with his wife, Mary.</p>
+                <p class="elder-story" lang="pt">Voluntário e leiloeiro, que adorava cantar e dançar com a sua mulher, a Mary.</p>
+                <p class="elder-shared">Shared by his son, Briano <span lang="pt">Partilhado pelo seu filho, Briano</span></p>
+              </a>
+              <a class="elder-card elder-card-add" href="memories.html#share-memory">
+                <span class="elder-add-icon" aria-hidden="true">+</span>
+                <p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>
+                <p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
+              </a>
+            </div>
+          </div>
+          <button type="button" class="elder-slider-btn elder-slider-next" aria-controls="elder-slider-viewport" aria-label="Next stories. Histórias seguintes." disabled>
+            <span aria-hidden="true">&#8250;</span>
+          </button>
         </div>
         <p class="elder-invite">Are you a longtime member? We'd love to record your story. <span lang="pt">É sócio de longa data? Gostaríamos muito de gravar a sua história.</span></p>
         <div class="roots-actions">
@@ -927,5 +932,6 @@
 <script src="js/compare-slider.js"></script>
 <script src="js/clip-scroller.js"></script>
 <script src="js/madeira-map.js"></script>
+<script src="js/elder-stories.js"></script>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
