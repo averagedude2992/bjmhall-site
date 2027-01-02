@@ -19,13 +19,15 @@ html.lang-pt .hero-motto [lang="pt"]{font-weight:700;letter-spacing:.045em;color
 .lang-switch{display:none}
 html.lang-en .lang-switch,html.lang-pt .lang-switch{display:inline-flex;align-items:center;justify-content:center;gap:.28rem;min-height:44px;margin:0;padding:.2rem .15rem;border:0;background:transparent;color:var(--green-dark);font:inherit;cursor:pointer;flex-shrink:0}
 .lang-switch-label{font-size:.78rem;font-weight:600;letter-spacing:.02em;line-height:1;color:var(--muted)}
-html.lang-en .lang-switch-en,html.lang-pt .lang-switch-pt{font-weight:800;color:var(--green-dark)}
-.lang-switch-track{position:relative;display:block;width:46px;height:28px;border-radius:999px;background:var(--green);box-shadow:inset 0 0 0 2px var(--green-dark)}
+html.lang-en .lang-switch-en{font-weight:800;color:var(--green-dark)}
+html.lang-pt .lang-switch-pt{font-weight:800;color:var(--red-dark)}
+.lang-switch-track{position:relative;display:block;width:46px;height:28px;border-radius:999px;background:var(--green);box-shadow:inset 0 0 0 2px var(--green-dark);transition:background-color .2s ease,box-shadow .2s ease}
 .lang-switch-knob{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.28);transition:transform .2s ease}
+html.lang-pt .lang-switch-track{background:var(--red);box-shadow:inset 0 0 0 2px var(--red-dark)}
 html.lang-pt .lang-switch-knob{transform:translateX(18px)}
-.lang-switch:focus-visible{outline:4px solid var(--gold);outline-offset:2px;border-radius:12px}
+.lang-switch:focus-visible{outline:4px solid var(--gold);outline-offset:2px;border-radius:12px;box-shadow:0 0 0 2px var(--ink)}
 .join-page .lang-switch{margin:.7rem auto .2rem}
-@media (prefers-reduced-motion:reduce){.lang-switch-knob{transition:none}}
+@media (prefers-reduced-motion:reduce){.lang-switch-knob,.lang-switch-track{transition:none}}
 body{margin:0;font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;color:var(--ink);background:var(--cream);overflow-wrap:break-word}
 img,iframe{max-width:100%}
 img{height:auto;display:block}
