@@ -24,6 +24,14 @@ Plain HTML + CSS + a tiny bit of JavaScript. No build step: upload the folder an
 
 Preview locally: `python3 -m http.server 8000` in this folder, then open http://localhost:8000
 
+## Cache-busting version
+
+GitHub Pages can keep serving a cached `css/style.css` or JS file for about 10 minutes after a deploy. A phone may then load the new HTML with the old stylesheet, which shows both languages and an unstyled language toggle.
+
+Every local CSS and JS include uses the same version query, currently `?v=20270102a`. Example: `css/style.css?v=20270102a` and `js/language.js?v=20270102a`. The join page uses the same string with `../css/` and `../js/`. Leave the GoatCounter script unchanged.
+
+When a change touches CSS or JS, bump that one string on every page before opening the pull request. Use the date plus a letter, for example `20270102a` then `20270102b`. Update the matching comment at the top of `css/style.css`. If the new stylesheet has not loaded, `js/language.js` leaves both languages visible and hides the toggle, which is the same fallback as a visit with JavaScript turned off.
+
 ## Placeholders to fill in
 
 Search the files for `[` and `PLACEHOLDER` / `PASTE_` / `EXAMPLE` / `TO CONFIRM`:
