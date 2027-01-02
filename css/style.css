@@ -7,7 +7,7 @@
   --radius:14px; --shadow:0 3px 10px rgba(0,0,0,.12); --tap:56px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{font-size:19px;-webkit-text-size-adjust:100%;scroll-padding-top:190px}
+html{font-size:19px;-webkit-text-size-adjust:100%;scroll-padding-top:140px}
 /* One language at a time after the head script sets html.lang-en or html.lang-pt.
    With no JavaScript, neither class is set and both languages stay visible. */
 html.lang-en [lang="pt"]:not(.pt-keep){display:none!important}
@@ -17,11 +17,15 @@ html.lang-pt .btn-pt{font-size:1em;font-weight:800}
 html.lang-en .grounds-pt,html.lang-pt .grounds-pt,html.lang-en .alt,html.lang-pt .alt{display:none!important}
 html.lang-pt .hero-motto [lang="pt"]{font-weight:700;letter-spacing:.045em;color:var(--red-dark)}
 .lang-switch{display:none}
-html.lang-en .lang-switch,html.lang-pt .lang-switch{display:flex;align-items:stretch;justify-content:center;gap:.35rem;margin:.15rem 0 .45rem}
-.lang-switch button{flex:1 1 0;min-height:52px;padding:.35rem .6rem;border-radius:12px;border:3px solid var(--green-dark);background:#fff;color:var(--green-dark);font:inherit;font-size:1.05rem;font-weight:800;cursor:pointer}
-.lang-switch button[aria-pressed="true"]{background:var(--green-dark);color:#fff}
-.lang-switch-sep{display:flex;align-items:center;font-weight:800;color:var(--green-dark);padding:0 .1rem}
-.join-page .lang-switch{margin:.7rem auto .2rem;max-width:28rem;padding:0 1rem}
+html.lang-en .lang-switch,html.lang-pt .lang-switch{display:inline-flex;align-items:center;justify-content:center;gap:.28rem;min-height:44px;margin:0;padding:.2rem .15rem;border:0;background:transparent;color:var(--green-dark);font:inherit;cursor:pointer;flex-shrink:0}
+.lang-switch-label{font-size:.78rem;font-weight:600;letter-spacing:.02em;line-height:1;color:var(--muted)}
+html.lang-en .lang-switch-en,html.lang-pt .lang-switch-pt{font-weight:800;color:var(--green-dark)}
+.lang-switch-track{position:relative;display:block;width:46px;height:28px;border-radius:999px;background:var(--green);box-shadow:inset 0 0 0 2px var(--green-dark)}
+.lang-switch-knob{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.28);transition:transform .2s ease}
+html.lang-pt .lang-switch-knob{transform:translateX(18px)}
+.lang-switch:focus-visible{outline:4px solid var(--gold);outline-offset:2px;border-radius:12px}
+.join-page .lang-switch{margin:.7rem auto .2rem}
+@media (prefers-reduced-motion:reduce){.lang-switch-knob{transition:none}}
 body{margin:0;font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;color:var(--ink);background:var(--cream);overflow-wrap:break-word}
 img,iframe{max-width:100%}
 img{height:auto;display:block}
@@ -41,6 +45,12 @@ code{overflow-wrap:anywhere}
 .site-header{position:sticky;top:0;z-index:50;background:#fff;border-top:6px solid var(--green);border-bottom:3px solid var(--gold);box-shadow:var(--shadow)}
 .header-inner{max-width:1100px;margin:0 auto;padding:.4rem .6rem .5rem}
 .header-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.4rem}
+@media (max-width:767px){
+  .header-top{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand call" "switch switch";align-items:center;column-gap:.45rem;row-gap:.15rem}
+  .header-top .brand{grid-area:brand}
+  .header-top .header-call{grid-area:call}
+  .header-top .lang-switch{grid-area:switch;justify-self:center}
+}
 .brand{display:flex;align-items:center;gap:.45rem;text-decoration:none;color:var(--green-dark);min-height:48px;min-width:0;flex:1 1 auto}
 .brand-flags{display:flex;gap:.18rem;flex-shrink:0}
 .brand-flags img{width:28px;height:19px;border:1px solid #bbb;border-radius:2px;object-fit:cover}
@@ -553,14 +563,14 @@ h3 .h2-alt{display:block;margin-left:0;margin-top:.15rem}
 
 /* =========== Tablet =========== */
 @media (min-width:768px){
-  html{font-size:20px;scroll-padding-top:210px}
-  .lang-switch{grid-column:1 / -1;width:min(100%,28rem);justify-self:center;margin:.1rem 0}
+  html{font-size:20px;scroll-padding-top:160px}
+  .lang-switch{margin:0}
   h1{font-size:2.2rem} h2{font-size:1.8rem}
   .container{padding:0 1.4rem}
-  .header-inner{display:grid;grid-template-columns:repeat(5,auto);justify-content:center;align-items:center;column-gap:.55rem;row-gap:.55rem;padding:.55rem 1.4rem .7rem}
+  .header-inner{display:grid;grid-template-columns:repeat(6,auto);justify-content:center;align-items:center;column-gap:.55rem;row-gap:.55rem;padding:.55rem 1.4rem .7rem}
   .header-top{display:contents}
   .brand{grid-column:1 / -1;justify-content:center;flex:none;order:1}
-  .lang-switch{order:2}
+  .lang-switch{order:3}
   .header-call{order:3}
   .main-nav li{order:4}
   .brand-flags img{width:36px;height:24px}

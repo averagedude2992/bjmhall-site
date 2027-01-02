@@ -18,18 +18,17 @@
         window.history.replaceState(null, "", url.pathname + url.search + url.hash);
       } catch (e) {}
     }
-    var buttons = document.querySelectorAll("[data-set-lang]");
-    for (var i = 0; i < buttons.length; i++) {
-      var on = buttons[i].getAttribute("data-set-lang") === lang;
-      buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
+    var switches = document.querySelectorAll(".lang-switch");
+    for (var i = 0; i < switches.length; i++) {
+      switches[i].setAttribute("aria-checked", lang === "pt" ? "true" : "false");
     }
     document.dispatchEvent(new CustomEvent("bjm:lang", { detail: { lang: lang } }));
   }
 
   document.addEventListener("click", function (event) {
-    var button = event.target.closest("[data-set-lang]");
-    if (!button) return;
-    apply(button.getAttribute("data-set-lang"), true);
+    var control = event.target.closest(".lang-switch");
+    if (!control) return;
+    apply(currentLang() === "pt" ? "en" : "pt", true);
   });
 
   apply(currentLang(), false);
