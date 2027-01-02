@@ -29,10 +29,28 @@
   })();
 </script>
 <link rel="icon" href="images/flag-pt.svg" type="image/svg+xml">
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("bjm-lang"); } catch (e) {}
+    if (q === "pt" || q === "en") lang = q;
+    else if (saved === "pt" || saved === "en") lang = saved;
+    else if (String(navigator.language || "").toLowerCase().indexOf("pt") === 0) lang = "pt";
+    if (q === "pt" || q === "en") {
+      try { localStorage.setItem("bjm-lang", lang); } catch (e) {}
+    }
+  } catch (e) {}
+  document.documentElement.classList.add("lang-" + lang);
+  document.documentElement.lang = lang;
+})();
+</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main"><span lang="en">Skip to main content</span><span lang="pt">Saltar para o conteúdo</span></a>
 <header class="site-header">
   <div class="header-inner">
     <div class="header-top">
@@ -40,14 +58,19 @@
         <span class="brand-flags"><img src="images/flag-pt.svg" alt="" width="36" height="24"><img src="images/flag-madeira.svg" alt="" width="36" height="24"><img src="images/flag-us.svg" alt="" width="36" height="24"></span>
         <span class="brand-name"><span class="brand-title"><span class="brand-line">BJM Portuguese</span> <span class="brand-line">Hall</span></span><small>Hayward, California</small></span>
       </a>
-      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> Call</a>
+    <button type="button" class="lang-switch" role="switch" aria-checked="false" aria-label="Language / Idioma">
+      <span class="lang-switch-label lang-switch-en">EN</span>
+      <span class="lang-switch-track" aria-hidden="true"><span class="lang-switch-knob"></span></span>
+      <span class="lang-switch-label lang-switch-pt">PT</span>
+    </button>
+      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> <span lang="en">Call</span><span lang="pt">Ligar</span></a>
     </div>
     <nav class="main-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html" aria-current="page">Events</a></li>
-        <li><a href="#find-roots">Roots</a></li>
-        <li><a href="rent.html">Rent the Hall</a></li>
-        <li><a href="join/">Join</a></li>
+        <li><a href="index.html" aria-current="page"><span lang="en">Events</span><span lang="pt">Eventos</span></a></li>
+        <li><a href="#find-roots"><span lang="en">Roots</span><span lang="pt">Raízes</span></a></li>
+        <li><a href="rent.html"><span lang="en">Rent the Hall</span><span lang="pt">Alugar</span></a></li>
+        <li><a href="join/"><span lang="en">Join</span><span lang="pt">Sócios</span></a></li>
       </ul>
     </nav>
   </div>
@@ -59,30 +82,30 @@
         <img src="images/flag-pt.svg" alt="Flag of Portugal">
         <img src="images/flag-us.svg" alt="Flag of the United States">
       </div>
-      <p class="welcome"><span lang="pt">Bem-vindos</span> &middot; Welcome</p>
-      <h1>Welcome to the BJM Portuguese Hall</h1>
+      <p class="welcome"><span lang="en">Welcome</span><span lang="pt">Bem-vindos</span></p>
+      <h1><span lang="en">Welcome to the BJM Portuguese Hall</span><span lang="pt">Bem-vindo ao Salão Português BJM</span></h1>
       <p class="hero-motto">
-        <span>The last Madeiran hall on the West Coast</span>
+        <span lang="en">The last Madeiran hall on the West Coast</span>
         <span lang="pt">O último salão madeirense da Costa Oeste</span>
       </p>
-      <p class="lead">A Madeiran Portuguese American community hall in Hayward.<span class="lead-more"> Come for the traditions, the food, and the friends, and bring the family.</span></p>
+      <p class="lead"><span lang="en">A Madeiran Portuguese American hall in Hayward.</span><span lang="pt">Um salão português madeirense em Hayward.</span></p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#events">See upcoming events</a>
-        <a class="btn btn-secondary" href="rent.html">Rent the Hall</a>
-        <a class="btn btn-secondary hero-extra" href="join/">Join &amp; volunteer</a>
+        <a class="btn btn-gold" href="#events"><span lang="en">See upcoming events</span><span lang="pt">Ver próximos eventos</span></a>
+        <a class="btn btn-secondary" href="rent.html"><span lang="en">Rent the Hall</span><span lang="pt">Alugar o salão</span></a>
+        <a class="btn btn-secondary hero-extra" href="join/"><span lang="en">Join &amp; volunteer</span><span lang="pt">Tornar-se sócio</span></a>
       </div>
-      <p class="hero-access"><a href="rent.html#grounds">Newly paved, ADA accessible &amp; fiber Wi-Fi</a> <span lang="pt">· Pavimento novo, acessível (ADA) e Wi-Fi de fibra</span></p>
+      <p class="hero-access"><a href="rent.html#grounds"><span lang="en">Newly paved, ADA accessible &amp; fiber Wi-Fi</span><span lang="pt">Pavimento novo, acessível (ADA) e Wi-Fi de fibra</span></a></p>
     </div>
   </section>
   <div class="quick-actions container" aria-label="Call or get directions">
-    <a class="btn btn-call btn-stack" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Tap here <span class="btn-break">to call</span></span><span class="btn-pt" lang="pt">Toque aqui <span class="btn-break">para ligar</span></span></span><small class="btn-phone">(510) 581-4034</small></a>
-    <a class="btn btn-secondary btn-stack" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span><span aria-hidden="true">📍</span> Directions</span><small>Ocean View Dr</small></a>
+    <a class="btn btn-call btn-stack" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Tap here <span class="btn-break">to call</span></span><span class="btn-pt" lang="pt">Toque aqui <span class="btn-break">para ligar</span></span></span><small class="btn-phone">(510) 581-4034</small></a>
+    <a class="btn btn-secondary btn-stack" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span><span aria-hidden="true">📍</span> <span lang="en">Directions</span><span lang="pt">Direções</span></span><small>Ocean View Dr</small></a>
   </div>
 
   <section id="events">
     <div class="container">
-      <h2>Upcoming Events <span class="h2-alt" lang="pt">Próximos Eventos</span></h2>
-      <p class="section-intro">Everyone is welcome! <span lang="pt"><em>Todos são bem-vindos.</em></span></p>
+      <h2><span lang="en">Upcoming Events </span><span class="h2-alt" lang="pt">Próximos Eventos</span></h2>
+      <p class="section-intro"><span lang="en">Everyone is welcome.</span><span lang="pt">Todos são bem-vindos.</span></p>
 
       <article class="featured-event" aria-labelledby="nye-title">
         <p class="featured-tag">Thank you</p>
@@ -95,115 +118,115 @@
         </div>
       </article>
 
-      <h3>Coming up next <span class="h2-alt">2026–2027 season</span></h3>
+      <h3><span lang="en">Coming up next</span><span lang="pt">A seguir</span> <span class="h2-alt"><span lang="en">2026–2027 season</span><span lang="pt">época 2026–2027</span></span></h3>
       <ul class="event-list">
         <li class="event">
-          <div class="event-date"><span class="month">JAN</span><span class="day">10</span><span class="year">2027</span></div>
+          <div class="event-date"><span class="month"><span lang="en">JAN</span><span lang="pt">JAN</span></span><span class="day">10</span><span class="year">2027</span></div>
           <div class="event-body">
             <h3><span aria-hidden="true">👑</span> Three Kings Day Potluck</h3>
-            <p class="event-when"><span aria-hidden="true">📅</span> Sunday, January 10, 2027</p>
+            <p class="event-when"><span aria-hidden="true">📅</span> <span lang="en">Sunday, January 10, 2027</span><span lang="pt">Domingo, 10 de janeiro de 2027</span></p>
             <ul class="event-hours">
               <li><span aria-hidden="true">🕒</span> <strong class="event-clock">1:00 PM</strong></li>
             </ul>
-            <p>Food, singing and playing cards.<br>Begins with mass at 1:00 PM with Father Hugo, followed by the potluck. <span lang="pt">Começa com missa às 1:00 PM com o Padre Hugo, seguida do potluck (almoço partilhado).</span></p>
+            <p><span lang="en">Mass at 1:00 PM with Father Hugo, then the potluck.</span><span lang="pt">Missa às 1:00 PM com o Padre Hugo, seguida do potluck.</span></p>
           </div>
         </li>
         <li class="event">
-          <div class="event-date"><span class="month">FEB</span><span class="day">13</span><span class="year">2027</span></div>
+          <div class="event-date"><span class="month"><span lang="en">FEB</span><span lang="pt">FEV</span></span><span class="day">13</span><span class="year">2027</span></div>
           <div class="event-body">
             <h3><span aria-hidden="true">❤️</span> Valentine&#x27;s Day Dinner &amp; Dance</h3>
-            <p class="event-when"><span aria-hidden="true">📅</span> Saturday, February 13, 2027</p>
+            <p class="event-when"><span aria-hidden="true">📅</span> <span lang="en">Saturday, February 13, 2027</span><span lang="pt">Sábado, 13 de fevereiro de 2027</span></p>
             <ul class="event-hours">
-              <li><span aria-hidden="true">🕒</span> Time TBD / <span lang="pt">Hora a confirmar</span></li>
-              <li><span aria-hidden="true">🎶</span> Music / <span lang="pt">Música</span>: <strong class="event-musician">Manuel Jacinto</strong></li>
+              <li><span aria-hidden="true">🕒</span> <span lang="en">Time TBD</span><span lang="pt">Hora a confirmar</span></li>
+              <li><span aria-hidden="true">🎶</span> <span lang="en">Music</span><span lang="pt">Música</span>: <strong class="event-musician">Manuel Jacinto</strong></li>
             </ul>
-            <p>$40 per adult, $10 per kid 12 &amp; under. Tri-Tip Dinner.</p>
+            <p><span lang="en">$40 per adult, $10 per kid 12 &amp; under. Tri-Tip Dinner.</span><span lang="pt">$40 por adulto, $10 por criança até 12 anos. Jantar de tri-tip.</span></p>
           </div>
         </li>
         <li class="event event-festa">
-          <div class="event-date"><span class="month">MAY</span><span class="day day-range">15–16</span><span class="year">2027</span></div>
+          <div class="event-date"><span class="month"><span lang="en">MAY</span><span lang="pt">MAI</span></span><span class="day day-range">15–16</span><span class="year">2027</span></div>
           <div class="event-body">
             <h3><span aria-hidden="true">🕯️</span> Festa Nossa Senhora de Fátima</h3>
-            <p class="event-when"><span aria-hidden="true">📅</span> Saturday–Sunday, May 15–16, 2027</p>
+            <p class="event-when"><span aria-hidden="true">📅</span> <span lang="en">Saturday–Sunday, May 15–16, 2027</span><span lang="pt">Sábado–domingo, 15–16 de maio de 2027</span></p>
             <div class="event-schedule">
               <div class="event-day">
-                <p class="event-day-title">Saturday · <span lang="pt">Sábado</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">4:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Saturday · </span><span lang="pt">Sábado</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">4:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Alcides Machado</strong> <span class="event-music-time">· <span class="event-clock">6:00–10:00 PM</span></span></p>
               </div>
               <div class="event-day">
-                <p class="event-day-title">Sunday · <span lang="pt">Domingo</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">12:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Sunday · </span><span lang="pt">Domingo</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">12:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Emilio Lemos</strong> <span class="event-music-time">· <span class="event-clock">5:00–9:00 PM</span></span></p>
               </div>
             </div>
-            <p>Music, food, drinks, dancing and Kids Zone! Candlelight procession in honor of Nossa Senhora.</p>
+            <p><span lang="en">Music, food, dancing, and a candlelight procession.</span><span lang="pt">Música, comida, baile e procissão das velas.</span></p>
           </div>
         </li>
         <li class="event event-festa">
-          <div class="event-date"><span class="month">AUG</span><span class="day day-range">14–15</span><span class="year">2027</span></div>
+          <div class="event-date"><span class="month"><span lang="en">AUG</span><span lang="pt">AGO</span></span><span class="day day-range">14–15</span><span class="year">2027</span></div>
           <div class="event-body">
             <h3><span aria-hidden="true">🎉</span> Festa Nossa Senhora do Monte</h3>
-            <p class="event-when"><span aria-hidden="true">📅</span> Saturday–Sunday, August 14–15, 2027</p>
+            <p class="event-when"><span aria-hidden="true">📅</span> <span lang="en">Saturday–Sunday, August 14–15, 2027</span><span lang="pt">Sábado–domingo, 14–15 de agosto de 2027</span></p>
             <div class="event-schedule">
               <div class="event-day">
-                <p class="event-day-title">Saturday · <span lang="pt">Sábado</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">4:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Saturday · </span><span lang="pt">Sábado</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">4:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Gilberto Amaral</strong> <span class="event-music-time">· <span class="event-clock">6:00–10:00 PM</span></span></p>
               </div>
               <div class="event-day">
-                <p class="event-day-title">Sunday · <span lang="pt">Domingo</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">12:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Sunday · </span><span lang="pt">Domingo</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">12:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Manuel Jacinto</strong> <span class="event-music-time">· <span class="event-clock">5:00–9:00 PM</span></span></p>
               </div>
             </div>
-            <p>Music, food, drinks, dancing and Kids Zone! Espetada, Bifana, Prego, Tremoços, Sumol.</p>
+            <p><span lang="en">Music, food, dancing, and Kids Zone. Espetada, bifana, prego.</span><span lang="pt">Música, comida, baile e espaço para crianças. Espetada, bifana, prego.</span></p>
           </div>
         </li>
         <li class="event event-festa">
-          <div class="event-date"><span class="month">SEP</span><span class="day day-range">4–5</span><span class="year">2027</span></div>
+          <div class="event-date"><span class="month"><span lang="en">SEP</span><span lang="pt">SET</span></span><span class="day day-range">4–5</span><span class="year">2027</span></div>
           <div class="event-body">
             <h3><span aria-hidden="true">🎉</span> Festa do Senhor Bom Jesus</h3>
-            <p class="event-when"><span aria-hidden="true">📅</span> Saturday–Sunday, September 4–5, 2027</p>
+            <p class="event-when"><span aria-hidden="true">📅</span> <span lang="en">Saturday–Sunday, September 4–5, 2027</span><span lang="pt">Sábado–domingo, 4–5 de setembro de 2027</span></p>
             <div class="event-schedule">
               <div class="event-day">
-                <p class="event-day-title">Saturday · <span lang="pt">Sábado</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">4:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Saturday · </span><span lang="pt">Sábado</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">4:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Chico Avila</strong> <span class="event-music-time">· <span class="event-clock">6:00–10:00 PM</span></span></p>
               </div>
               <div class="event-day">
-                <p class="event-day-title">Sunday · <span lang="pt">Domingo</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">12:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Sunday · </span><span lang="pt">Domingo</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">12:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Gilberto Amaral</strong> <span class="event-music-time">· <span class="event-clock">5:00–9:00 PM</span></span></p>
               </div>
             </div>
-            <p>Music, food, drinks, dancing and Kids Zone! Espetada, Bifana, Prego, Tremoços, Sumol.</p>
+            <p><span lang="en">Music, food, dancing, and Kids Zone. Espetada, bifana, prego.</span><span lang="pt">Música, comida, baile e espaço para crianças. Espetada, bifana, prego.</span></p>
           </div>
         </li>
         <li class="event event-festa">
-          <div class="event-date"><span class="month">SEP</span><span class="day day-range">18–19</span><span class="year">2027</span></div>
+          <div class="event-date"><span class="month"><span lang="en">SEP</span><span lang="pt">SET</span></span><span class="day day-range">18–19</span><span class="year">2027</span></div>
           <div class="event-body">
             <h3><span aria-hidden="true">🎉</span> Festa Nossa Senhora do Loreto</h3>
-            <p class="event-when"><span aria-hidden="true">📅</span> Saturday–Sunday, September 18–19, 2027</p>
+            <p class="event-when"><span aria-hidden="true">📅</span> <span lang="en">Saturday–Sunday, September 18–19, 2027</span><span lang="pt">Sábado–domingo, 18–19 de setembro de 2027</span></p>
             <div class="event-schedule">
               <div class="event-day">
-                <p class="event-day-title">Saturday · <span lang="pt">Sábado</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">4:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Saturday · </span><span lang="pt">Sábado</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">4:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Emilio Lemos</strong> <span class="event-music-time">· <span class="event-clock">6:00–10:00 PM</span></span></p>
               </div>
               <div class="event-day">
-                <p class="event-day-title">Sunday · <span lang="pt">Domingo</span></p>
-                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> Doors open<span class="event-doors-pt"> / <span lang="pt">Portas abrem</span></span>:</span> <strong class="event-clock">12:00 PM</strong></p>
+                <p class="event-day-title"><span lang="en">Sunday · </span><span lang="pt">Domingo</span></p>
+                <p class="event-slot event-doors"><span class="event-doors-label"><span aria-hidden="true">🕒</span> <span lang="en">Doors open</span><span lang="pt">Portas abrem</span>:</span> <strong class="event-clock">12:00 PM</strong></p>
                 <p class="event-slot event-music"><span aria-hidden="true">🎶</span> <strong class="event-musician">Victor Silva</strong> <span class="event-music-time">· <span class="event-clock">5:00–9:00 PM</span></span></p>
               </div>
             </div>
-            <p>Music, food, drinks, dancing and Kids Zone! Espetada, Bifana, Prego, Tremoços, Sumol.</p>
+            <p><span lang="en">Music, food, dancing, and Kids Zone. Espetada, bifana, prego.</span><span lang="pt">Música, comida, baile e espaço para crianças. Espetada, bifana, prego.</span></p>
           </div>
         </li>
       </ul>
-      <p class="small-print">Times for other events will be announced closer to each event. Questions? Call <a href="tel:+15105814034">(510) 581-4034</a>.</p>
+      <p class="small-print"><span lang="en">Other times will be announced closer to each event. Call <a href="tel:+15105814034">(510) 581-4034</a>.</span><span lang="pt">As outras horas serão anunciadas mais perto de cada evento. Ligue <a href="tel:+15105814034">(510) 581-4034</a>.</span></p>
       <div class="event-actions">
-        <a class="btn btn-call btn-huge" href="events.ics" download="bjmhall-events-2026-2027.ics"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📅</span> Tap here to add all events to your calendar</span><span class="btn-pt" lang="pt">Toque aqui para adicionar todos os eventos ao seu calendário</span></span></a>
+        <a class="btn btn-call btn-huge" href="events.ics" download="bjmhall-events-2026-2027.ics"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📅</span> Tap here to add all events to your calendar</span><span class="btn-pt" lang="pt">Toque aqui para adicionar todos os eventos ao seu calendário</span></span></a>
         <!-- FLYER: add images/bjm-events-flyer-2026-2027.jpg, then uncomment this button.
         <a class="btn btn-secondary btn-huge" href="images/bjm-events-flyer-2026-2027.jpg"><span aria-hidden="true">🖼️</span> See the full flyer</a>
         -->
@@ -213,15 +236,15 @@
 
   <section id="find-roots">
     <div class="container">
-      <h2>Find Your Roots <span class="h2-alt" lang="pt">Encontre as Suas Raízes</span></h2>
-      <p class="roots-lead">Is your family from Madeira, the Azores or mainland Portugal? <a href="join/">Become a member!</a></p>
+      <h2><span lang="en">Find Your Roots </span><span class="h2-alt" lang="pt">Encontre as Suas Raízes</span></h2>
+      <p class="roots-lead" lang="en">Is your family from Madeira, the Azores, or mainland Portugal? <a href="join/">Become a member.</a></p>
       <p class="roots-lead" lang="pt">A sua família é da Madeira, dos Açores ou de Portugal continental? <a href="join/">Torne-se sócio!</a></p>
-      <p class="section-intro">Most Portuguese families in the Bay Area came in two big waves, in the early 1900s and in the 1960s and 70s. If your grandparents or great-grandparents were part of that story, this hall is where that heritage lives on: the festas, the food, the music, and the language.</p>
-      <p class="section-intro" lang="pt">A maior parte das famílias portuguesas da Área da Baía chegou em duas grandes vagas, no início do século XX e nos anos 60 e 70. Se os seus avós ou bisavós fizeram parte dessa história, este salão é onde essa herança continua viva: as festas, a comida, a música e a língua.</p>
+      <p class="section-intro" lang="en">Most Portuguese families in the Bay Area came in the early 1900s and in the 1960s and 70s. This hall keeps that heritage alive.</p>
+      <p class="section-intro" lang="pt">A maior parte das famílias portuguesas da Área da Baía chegou no início do século XX e nos anos 60 e 70. Este salão mantém viva essa herança.</p>
 
       <figure class="imm-chart">
-        <h3 id="imm-chart-title">Portuguese immigration to the United States, by decade <span class="h2-alt" lang="pt">Imigração portuguesa para os Estados Unidos, por década</span></h3>
-        <p class="imm-chart-caption" id="imm-chart-summary">Two high points stand out: the early 1900s and the 1960s–70s. BJM Portuguese Hall was founded in 1922, during the first of those waves. The chart begins in the 1870s so those two waves are easy to compare. Earlier decades were smaller and are listed with the numbers below. <span lang="pt">Destacam-se dois pontos altos: o início do século XX e os anos 60–70. O Salão Português BJM foi fundado em 1922, durante a primeira dessas vagas. O gráfico começa nos anos 1870 para essas duas vagas se compararem com facilidade. As décadas anteriores foram mais pequenas e estão na lista de números abaixo.</span></p>
+        <h3 id="imm-chart-title"><span lang="en">Portuguese immigration to the United States, by decade </span><span class="h2-alt" lang="pt">Imigração portuguesa para os Estados Unidos, por década</span></h3>
+        <p class="imm-chart-caption" id="imm-chart-summary"><span lang="en">The chart shows two high points: the early 1900s and the 1960s–70s. The hall was founded in 1922.</span><span lang="pt">O gráfico mostra dois pontos altos: o início do século XX e os anos 60–70. O salão foi fundado em 1922.</span></p>
         <ol class="imm-rows" aria-labelledby="imm-chart-title" aria-describedby="imm-chart-summary">
           <li class="imm-row" style="--w:13.4%"><span class="imm-decade">1870s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">13,990</span></li>
           <li class="imm-row" style="--w:14.5%"><span class="imm-decade">1880s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">15,189</span></li>
@@ -229,7 +252,7 @@
           <li class="imm-row is-wave" style="--w:62.2%"><span class="imm-decade">1900s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">65,154</span></li>
           <li class="imm-row is-wave" style="--w:78.7%"><span class="imm-decade">1910s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">82,489</span></li>
           <li class="imm-row is-founded" style="--w:42.8%"><span class="imm-decade">1920s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">44,829</span></li>
-          <li class="imm-founded-note">★ 1922 · BJM Portuguese Hall founded <span lang="pt">Fundação do salão</span></li>
+          <li class="imm-founded-note"><span lang="en">★ 1922 · BJM Portuguese Hall founded </span><span lang="pt">Fundação do salão</span></li>
           <li class="imm-row" style="--w:3.4%"><span class="imm-decade">1930s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">3,518</span></li>
           <li class="imm-row" style="--w:6.5%"><span class="imm-decade">1940s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">6,765</span></li>
           <li class="imm-row" style="--w:13.3%"><span class="imm-decade">1950s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">13,928</span></li>
@@ -239,14 +262,14 @@
           <li class="imm-row" style="--w:24.3%"><span class="imm-decade">1990s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">25,497</span></li>
           <li class="imm-row" style="--w:11.0%"><span class="imm-decade">2000s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">11,479</span></li>
           <li class="imm-row" style="--w:8.6%"><span class="imm-decade">2010s</span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">8,980</span></li>
-          <li class="imm-row" style="--w:3.5%"><span class="imm-decade">2020–24 <span class="imm-partial">partial <span lang="pt">parcial</span></span></span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">3,640</span></li>
+          <li class="imm-row" style="--w:3.5%"><span class="imm-decade">2020–24 <span class="imm-partial"><span lang="en">partial </span><span lang="pt">parcial</span></span></span><span class="imm-track" aria-hidden="true"><span class="imm-fill"></span></span><span class="imm-count">3,640</span></li>
         </ol>
         <details class="imm-numbers">
-          <summary>See the numbers <span lang="pt">Ver os números</span></summary>
+          <summary><span lang="en">See the numbers </span><span lang="pt">Ver os números</span></summary>
           <table>
             <caption>Portuguese immigration to the United States by decade, including the earlier decades not shown on the chart. <span lang="pt">Imigração portuguesa para os Estados Unidos por década, incluindo as décadas anteriores que não aparecem no gráfico.</span></caption>
             <thead>
-              <tr><th scope="col">Decade <span lang="pt">Década</span></th><th scope="col">People <span lang="pt">Pessoas</span></th></tr>
+              <tr><th scope="col"><span lang="en">Decade </span><span lang="pt">Década</span></th><th scope="col"><span lang="en">People </span><span lang="pt">Pessoas</span></th></tr>
             </thead>
             <tbody>
               <tr><td>1820s</td><td>252</td></tr>
@@ -269,7 +292,7 @@
               <tr><td>1990s</td><td>25,497</td></tr>
               <tr><td>2000s</td><td>11,479</td></tr>
               <tr><td>2010s</td><td>8,980</td></tr>
-              <tr><td>2020–2024 <span class="imm-partial">5 years, partial decade <span lang="pt">5 anos, década parcial</span></span></td><td>3,640</td></tr>
+              <tr><td>2020–2024 <span class="imm-partial"><span lang="en">5 years, partial decade </span><span lang="pt">5 anos, década parcial</span></span></td><td>3,640</td></tr>
             </tbody>
           </table>
         </details>
@@ -280,7 +303,7 @@
 
   <section>
     <div class="container">
-      <h2 id="roots">Our Roots <span class="h2-alt" lang="pt">As Nossas Raízes</span></h2>
+      <h2 id="roots"><span lang="en">Our Roots </span><span class="h2-alt" lang="pt">As Nossas Raízes</span></h2>
       <!--
         The 11 municipal flags of Madeira, optimized for the web from Wikimedia Commons (CC BY-SA 3.0).
         Square flags are the flag field of Sérgio Horta's ceremonial drawings. Funchal is rasterized from
@@ -299,70 +322,70 @@
         São Vicente (Madeira): https://commons.wikimedia.org/wiki/File:Pt-svc1.png
       -->
       <div class="muni-flags">
-        <h3 id="muni-flags-title">The 11 municipalities of Madeira <span class="h2-alt" lang="pt">Os 11 concelhos da Madeira</span></h3>
+        <h3 id="muni-flags-title"><span lang="en">The 11 municipalities of Madeira </span><span class="h2-alt" lang="pt">Os 11 concelhos da Madeira</span></h3>
         <ul class="muni-flag-list">
           <li tabindex="0">
             <img src="images/flags/calheta.webp" width="128" height="128" alt="Flag of Calheta, Madeira: white with a red shield and a gold Holy Spirit dove" loading="lazy">
-            <span class="muni-name" lang="pt">Calheta</span>
+            <span class="muni-name pt-keep" lang="pt">Calheta</span>
             <span class="muni-note" role="tooltip">White with a red shield and a gold Holy Spirit dove.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/camara-de-lobos.webp" width="128" height="128" alt="Flag of Câmara de Lobos, Madeira: an anchor between two monk seals, the lobos the town is named for" loading="lazy">
-            <span class="muni-name" lang="pt">Câmara de Lobos</span>
+            <span class="muni-name pt-keep" lang="pt">Câmara de Lobos</span>
             <span class="muni-note" role="tooltip">Anchor between two monk seals, the 'lobos' the town is named for.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/funchal.webp" width="192" height="128" alt="Flag of Funchal, Madeira: five sugar loaves and grape clusters" loading="lazy">
-            <span class="muni-name" lang="pt">Funchal</span>
+            <span class="muni-name pt-keep" lang="pt">Funchal</span>
             <span class="muni-note" role="tooltip">Five sugar loaves and grape clusters.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/machico.webp" width="128" height="128" alt="Flag of Machico, Madeira: green sugar canes on a blue shield" loading="lazy">
-            <span class="muni-name" lang="pt">Machico</span>
+            <span class="muni-name pt-keep" lang="pt">Machico</span>
             <span class="muni-note" role="tooltip">Green sugar canes on a blue shield.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/ponta-do-sol.webp" width="128" height="128" alt="Flag of Ponta do Sol, Madeira: a gold sun" loading="lazy">
-            <span class="muni-name" lang="pt">Ponta do Sol</span>
+            <span class="muni-name pt-keep" lang="pt">Ponta do Sol</span>
             <span class="muni-note" role="tooltip">A gold sun.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/porto-moniz.webp" width="128" height="128" alt="Flag of Porto Moniz, Madeira: a tower with sugar canes and grapes" loading="lazy">
-            <span class="muni-name" lang="pt">Porto Moniz</span>
+            <span class="muni-name pt-keep" lang="pt">Porto Moniz</span>
             <span class="muni-note" role="tooltip">A tower with sugar canes and grapes.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/porto-santo.webp" width="128" height="128" alt="Flag of Porto Santo, Madeira: a dragon tree" loading="lazy">
-            <span class="muni-name" lang="pt">Porto Santo</span>
+            <span class="muni-name pt-keep" lang="pt">Porto Santo</span>
             <span class="muni-note" role="tooltip">A dragon tree.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/ribeira-brava.webp" width="128" height="128" alt="Flag of Ribeira Brava, Madeira: a tower above the waves" loading="lazy">
-            <span class="muni-name" lang="pt">Ribeira Brava</span>
+            <span class="muni-name pt-keep" lang="pt">Ribeira Brava</span>
             <span class="muni-note" role="tooltip">A tower above the waves.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/santa-cruz.webp" width="128" height="128" alt="Flag of Santa Cruz, Madeira: a green cross with grapes" loading="lazy">
-            <span class="muni-name" lang="pt">Santa Cruz</span>
+            <span class="muni-name pt-keep" lang="pt">Santa Cruz</span>
             <span class="muni-note" role="tooltip">A green cross with grapes.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/santana.webp" width="128" height="128" alt="Flag of Santana, Madeira: a hydrangea with ears of corn" loading="lazy">
-            <span class="muni-name" lang="pt">Santana</span>
+            <span class="muni-name pt-keep" lang="pt">Santana</span>
             <span class="muni-note" role="tooltip">A hydrangea with ears of corn.</span>
           </li>
           <li tabindex="0">
             <img src="images/flags/sao-vicente.webp" width="128" height="128" alt="Flag of São Vicente, Madeira: St. Vincent holding a palm" loading="lazy">
-            <span class="muni-name" lang="pt">São Vicente</span>
+            <span class="muni-name pt-keep" lang="pt">São Vicente</span>
             <span class="muni-note" role="tooltip">St. Vincent holding a palm.</span>
           </li>
         </ul>
       </div>
       <div class="madeira-roots" id="madeiran-roots">
-        <h3 id="madeiran-roots-title">Our Madeiran Roots <span class="h2-alt" lang="pt">As Nossas Raízes Madeirenses</span></h3>
-        <p class="madeira-intro">In 1922, the <strong lang="pt">Irmandade do Bom Jesus Milagroso</strong> was incorporated in Hayward to celebrate the feast of Bom Jesus Milagroso as it is celebrated on the Island of Madeira. For more than 100 years this hall has been a home for Madeiran Portuguese families. Our festas still keep those Madeiran traditions alive in Hayward.</p>
-        <p class="madeira-intro" lang="pt">Em 1922, a Irmandade do Bom Jesus Milagroso foi incorporada em Hayward para celebrar a festa do Bom Jesus Milagroso como se celebra na Ilha da Madeira. Há mais de 100 anos este salão é uma casa para as famílias portuguesas madeirenses. As nossas festas mantêm vivas essas tradições madeirenses em Hayward.</p>
-        <p class="madeira-hint">Tap a municipality, a flag, or a gold star. The names are listed in large type under the map. <span lang="pt">Toque num concelho, numa bandeira ou numa estrela dourada. Os nomes estão em letra grande por baixo do mapa.</span></p>
+        <h3 id="madeiran-roots-title"><span lang="en">Our Madeiran Roots </span><span class="h2-alt" lang="pt">As Nossas Raízes Madeirenses</span></h3>
+        <p class="madeira-intro" lang="en">Since 1922, this hall has been a home for Madeiran Portuguese families, and our festas keep those traditions alive in Hayward.</p>
+        <p class="madeira-intro" lang="pt">Desde 1922, este salão é uma casa para as famílias portuguesas madeirenses, e as nossas festas mantêm vivas essas tradições em Hayward.</p>
+        <p class="madeira-hint"><span lang="en">Tap a flag or a gold star.</span><span lang="pt">Toque numa bandeira ou numa estrela dourada.</span></p>
         <div class="madeira-map" id="madeira-map">
           <div class="madeira-island">
             <div class="madeira-island-stage">
@@ -427,26 +450,26 @@
             </div>
           </div>
         </div>
-        <p class="madeira-legend">Gold stars mark Monte, Ponta Delgada, and Loreto, the Madeiran homes of three festas at our hall. The Fátima festa is a devotion from mainland Portugal, so it is not marked on this map. <span lang="pt">As estrelas douradas marcam o Monte, a Ponta Delgada e o Loreto, terras madeirenses de três festas do nosso salão. A festa de Fátima é uma devoção de Portugal continental, por isso não está marcada neste mapa.</span></p>
+        <p class="madeira-legend"><span lang="en">Gold stars mark Monte, Ponta Delgada, and Loreto. Fátima is from mainland Portugal, so it is not on this map.</span><span lang="pt">As estrelas douradas marcam o Monte, a Ponta Delgada e o Loreto. Fátima é de Portugal continental, por isso não está neste mapa.</span></p>
         <ul class="madeira-keys" aria-label="Municipalities of Madeira. Concelhos da Madeira.">
-          <li><button type="button" class="" data-muni="calheta"><img src="images/madeira/calheta.png" alt="" width="36" height="48"><span lang="pt">Calheta</span></button></li>
-          <li><button type="button" class="" data-muni="camara-de-lobos"><img src="images/madeira/camara-de-lobos.png" alt="" width="36" height="48"><span lang="pt">Câmara de Lobos</span></button></li>
-          <li><button type="button" class="madeira-key-wide" data-muni="funchal"><img src="images/madeira/funchal.svg" alt="" width="36" height="48"><span lang="pt">Funchal</span></button></li>
-          <li><button type="button" class="" data-muni="machico"><img src="images/madeira/machico.png" alt="" width="36" height="48"><span lang="pt">Machico</span></button></li>
-          <li><button type="button" class="" data-muni="ponta-do-sol"><img src="images/madeira/ponta-do-sol.png" alt="" width="36" height="48"><span lang="pt">Ponta do Sol</span></button></li>
-          <li><button type="button" class="" data-muni="porto-moniz"><img src="images/madeira/porto-moniz.png" alt="" width="36" height="48"><span lang="pt">Porto Moniz</span></button></li>
-          <li><button type="button" class="" data-muni="porto-santo"><img src="images/madeira/porto-santo.png" alt="" width="36" height="48"><span lang="pt">Porto Santo</span></button></li>
-          <li><button type="button" class="" data-muni="ribeira-brava"><img src="images/madeira/ribeira-brava.png" alt="" width="36" height="48"><span lang="pt">Ribeira Brava</span></button></li>
-          <li><button type="button" class="" data-muni="santa-cruz"><img src="images/madeira/santa-cruz.png" alt="" width="36" height="48"><span lang="pt">Santa Cruz</span></button></li>
-          <li><button type="button" class="" data-muni="santana"><img src="images/madeira/santana.png" alt="" width="36" height="48"><span lang="pt">Santana</span></button></li>
-          <li><button type="button" class="" data-muni="sao-vicente"><img src="images/madeira/sao-vicente.png" alt="" width="36" height="48"><span lang="pt">São Vicente</span></button></li>
+          <li><button type="button" class="" data-muni="calheta"><img src="images/madeira/calheta.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Calheta</span></button></li>
+          <li><button type="button" class="" data-muni="camara-de-lobos"><img src="images/madeira/camara-de-lobos.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Câmara de Lobos</span></button></li>
+          <li><button type="button" class="madeira-key-wide" data-muni="funchal"><img src="images/madeira/funchal.svg" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Funchal</span></button></li>
+          <li><button type="button" class="" data-muni="machico"><img src="images/madeira/machico.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Machico</span></button></li>
+          <li><button type="button" class="" data-muni="ponta-do-sol"><img src="images/madeira/ponta-do-sol.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Ponta do Sol</span></button></li>
+          <li><button type="button" class="" data-muni="porto-moniz"><img src="images/madeira/porto-moniz.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Porto Moniz</span></button></li>
+          <li><button type="button" class="" data-muni="porto-santo"><img src="images/madeira/porto-santo.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Porto Santo</span></button></li>
+          <li><button type="button" class="" data-muni="ribeira-brava"><img src="images/madeira/ribeira-brava.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Ribeira Brava</span></button></li>
+          <li><button type="button" class="" data-muni="santa-cruz"><img src="images/madeira/santa-cruz.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Santa Cruz</span></button></li>
+          <li><button type="button" class="" data-muni="santana"><img src="images/madeira/santana.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">Santana</span></button></li>
+          <li><button type="button" class="" data-muni="sao-vicente"><img src="images/madeira/sao-vicente.png" alt="" width="36" height="48"><span class="pt-keep" lang="pt">São Vicente</span></button></li>
         </ul>
         <div class="madeira-popup" id="madeira-popup" hidden>
           <div class="madeira-popup-card" role="dialog" aria-modal="true" aria-labelledby="madeira-popup-name">
-            <button type="button" class="madeira-popup-close" id="madeira-popup-close">Close <span lang="pt">Fechar</span></button>
+            <button type="button" class="madeira-popup-close" id="madeira-popup-close"><span lang="en">Close </span><span lang="pt">Fechar</span></button>
             <img class="madeira-popup-flag" id="madeira-popup-flag" alt="" width="160" height="212">
-            <p class="madeira-popup-name" id="madeira-popup-name" lang="pt"></p>
-            <p class="madeira-popup-note" id="madeira-popup-note-en" hidden></p>
+            <p class="madeira-popup-name pt-keep" id="madeira-popup-name" lang="pt"></p>
+            <p class="madeira-popup-note" id="madeira-popup-note-en" hidden lang="en"></p>
             <p class="madeira-popup-note" id="madeira-popup-note-pt" lang="pt" hidden></p>
           </div>
         </div>
@@ -454,19 +477,19 @@
       </div>
 
       <div class="village-invite" id="village">
-        <h3>What village is your family from? <span class="h2-alt" lang="pt">De que freguesia é a sua família?</span></h3>
-        <p>Tell us your family's village. Chances are someone at the hall knows it, or is related.</p>
-        <p lang="pt">Diga-nos a freguesia da sua família. É bem possível que alguém no salão a conheça, ou seja da família.</p>
+        <h3><span lang="en">What village is your family from? </span><span class="h2-alt" lang="pt">De que freguesia é a sua família?</span></h3>
+        <p lang="en">Tell us your family's village. Someone at the hall may know it.</p>
+        <p lang="pt">Diga-nos a freguesia da sua família. Pode ser que alguém no salão a conheça.</p>
         <div class="roots-actions">
-          <a class="btn btn-primary btn-huge" href="mailto:bjmhall@outlook.com?subject=My%20family's%20roots&amp;body=Name%3A%0D%0AFamily%20names%3A%0D%0AVillage%20or%20town%3A%0D%0AWhen%20they%20came%3A%0D%0A%0D%0ANome%3A%0D%0AApelidos%20da%20fam%C3%ADlia%3A%0D%0AFreguesia%20ou%20terra%3A%0D%0AQuando%20chegaram%3A"><span class="btn-label"><span class="btn-en">Tap here to tell us your family's story</span><span class="btn-pt" lang="pt">Toque aqui para nos contar a história da sua família</span></span></a>
-          <a class="btn btn-call btn-huge" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Tap here to call</span><span class="btn-pt" lang="pt">Toque aqui para ligar</span></span><small class="btn-phone">(510) 581-4034</small></a>
+          <a class="btn btn-primary btn-huge" href="mailto:bjmhall@outlook.com?subject=My%20family's%20roots&amp;body=Name%3A%0D%0AFamily%20names%3A%0D%0AVillage%20or%20town%3A%0D%0AWhen%20they%20came%3A%0D%0A%0D%0ANome%3A%0D%0AApelidos%20da%20fam%C3%ADlia%3A%0D%0AFreguesia%20ou%20terra%3A%0D%0AQuando%20chegaram%3A"><span class="btn-label"><span class="btn-en" lang="en">Tap here to tell us your family's story</span><span class="btn-pt" lang="pt">Toque aqui para nos contar a história da sua família</span></span></a>
+          <a class="btn btn-call btn-huge" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Tap here to call</span><span class="btn-pt" lang="pt">Toque aqui para ligar</span></span><small class="btn-phone">(510) 581-4034</small></a>
         </div>
       </div>
 
       <div class="elder-stories" id="elder-stories">
-        <h3>Stories from Our Elders <span class="h2-alt" lang="pt">Histórias dos Nossos Mais Velhos</span></h3>
-        <p>The people who built this hall came from Madeira with little more than their faith and their families. We're collecting their stories so our children and grandchildren never forget.</p>
-        <p lang="pt">As pessoas que construíram este salão vieram da Madeira com pouco mais do que a fé e as famílias. Estamos a recolher as suas histórias para que os nossos filhos e netos nunca as esqueçam.</p>
+        <h3><span lang="en">Stories from Our Elders </span><span class="h2-alt" lang="pt">Histórias dos Nossos Mais Velhos</span></h3>
+        <p lang="en">We are collecting elders' stories so the next generation remembers.</p>
+        <p lang="pt">Estamos a recolher as histórias dos mais velhos para a próxima geração se lembrar.</p>
         <!--
           STORY CARD TEMPLATE. Copy one card, fill it in, and remove the coming-soon card it replaces.
           Do not invent names, photos, villages, years, or quotes.
@@ -474,8 +497,8 @@
             <img class="elder-photo" src="images/elders/example.jpg" alt="Portrait of [Name]" width="400" height="400">
             <h4 class="elder-name">[Name]</h4>
             <p class="elder-village" lang="pt">[Village / Freguesia]</p>
-            <p class="elder-year">Arrived [year] <span lang="pt">Chegou em [ano]</span></p>
-            <p class="elder-story">[A few lines, in their words or as told by family.]</p>
+            <p class="elder-year"><span lang="en">Arrived [year] </span><span lang="pt">Chegou em [ano]</span></p>
+            <p class="elder-story" lang="en">[A few lines, in their words or as told by family.]</p>
             <p class="elder-story" lang="pt">[Algumas linhas.]</p>
           </article>
         -->
@@ -488,24 +511,24 @@
               <a class="elder-card elder-card-link" href="memories.html#memory-wall">
                 <img class="elder-photo elder-photo-henry" src="images/memories/henry-santos-sr.jpg" alt="Henry Santos Sr." width="1067" height="1600">
                 <h4 class="elder-name">Henry Santos Sr.</h4>
-                <p class="elder-story">Volunteer and auctioneer who loved to sing and dance with his wife, Mary.</p>
+                <p class="elder-story" lang="en">Volunteer and auctioneer who loved to sing and dance with his wife, Mary.</p>
                 <p class="elder-story" lang="pt">Voluntário e leiloeiro, que adorava cantar e dançar com a sua mulher, a Mary.</p>
-                <p class="elder-shared">Shared by his son, Briano <span lang="pt">Partilhado pelo seu filho, Briano</span></p>
+                <p class="elder-shared"><span lang="en">Shared by his son, Briano </span><span lang="pt">Partilhado pelo seu filho, Briano</span></p>
               </a>
               <a class="elder-card elder-card-add" href="memories.html#share-memory">
                 <span class="elder-add-icon" aria-hidden="true">+</span>
-                <p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>
-                <p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
+                <p class="elder-soon"><span lang="en">Add your family story here </span><span lang="pt">Adicione aqui a história da sua família</span></p>
+                <p class="elder-add-tap"><span lang="en">Tap here to share a photo and a memory </span><span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
               </a>
               <a class="elder-card elder-card-add" href="memories.html#share-memory">
                 <span class="elder-add-icon" aria-hidden="true">+</span>
-                <p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>
-                <p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
+                <p class="elder-soon"><span lang="en">Add your family story here </span><span lang="pt">Adicione aqui a história da sua família</span></p>
+                <p class="elder-add-tap"><span lang="en">Tap here to share a photo and a memory </span><span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
               </a>
               <a class="elder-card elder-card-add" href="memories.html#share-memory">
                 <span class="elder-add-icon" aria-hidden="true">+</span>
-                <p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>
-                <p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
+                <p class="elder-soon"><span lang="en">Add your family story here </span><span lang="pt">Adicione aqui a história da sua família</span></p>
+                <p class="elder-add-tap"><span lang="en">Tap here to share a photo and a memory </span><span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>
               </a>
             </div>
           </div>
@@ -513,66 +536,65 @@
             <span aria-hidden="true">&#8250;</span>
           </button>
         </div>
-        <p class="elder-invite">Are you a longtime member? We'd love to record your story. <span lang="pt">É sócio de longa data? Gostaríamos muito de gravar a sua história.</span></p>
+        <p class="elder-invite"><span lang="en">Longtime members, we would love to record your story.</span><span lang="pt">Sócios de longa data, gostaríamos de gravar a sua história.</span></p>
         <div class="roots-actions">
-          <a class="btn btn-secondary btn-huge" href="mailto:bjmhall@outlook.com?subject=Elder%20story&amp;body=Name%3A%0D%0AVillage%20or%20town%3A%0D%0AI%20would%20like%20to%20share%20my%20story.%0D%0A%0D%0ANome%3A%0D%0AFreguesia%20ou%20terra%3A%0D%0AGostaria%20de%20partilhar%20a%20minha%20hist%C3%B3ria."><span class="btn-label"><span class="btn-en">Tap here to share your story</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua história</span></span></a>
-          <a class="btn btn-primary btn-huge" href="memories.html"><span class="btn-label"><span class="btn-en">Tap here to see family memories</span><span class="btn-pt" lang="pt">Toque aqui para ver as memórias de família</span></span></a>
+          <a class="btn btn-secondary btn-huge" href="mailto:bjmhall@outlook.com?subject=Elder%20story&amp;body=Name%3A%0D%0AVillage%20or%20town%3A%0D%0AI%20would%20like%20to%20share%20my%20story.%0D%0A%0D%0ANome%3A%0D%0AFreguesia%20ou%20terra%3A%0D%0AGostaria%20de%20partilhar%20a%20minha%20hist%C3%B3ria."><span class="btn-label"><span class="btn-en" lang="en">Tap here to share your story</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua história</span></span></a>
         </div>
       </div>
 
       <div class="memory-teaser" id="family-memories">
-        <h2>Family Memories <span class="h2-alt" lang="pt">Memórias de Família</span></h2>
-        <p class="memories-kicker">Our digital Madeiran home <span lang="pt">A nossa casa madeirense digital</span></p>
-        <p>Share a photo of the people you love, or a few lines about a festa, a wedding, or an ordinary Sunday at the hall. Every memory is reviewed before it appears.</p>
-        <p lang="pt">Partilhe uma fotografia das pessoas de quem gosta, ou umas linhas sobre uma festa, um casamento, ou um domingo no salão. Cada memória é revista antes de aparecer.</p>
+        <h2><span lang="en">Family Memories </span><span class="h2-alt" lang="pt">Memórias de Família</span></h2>
+        <p class="memories-kicker"><span lang="en">Our digital Madeiran home </span><span lang="pt">A nossa casa madeirense digital</span></p>
+        <p lang="en">Share a photo or a few lines. Every memory is reviewed before it appears.</p>
+        <p lang="pt">Partilhe uma fotografia ou umas linhas. Cada memória é revista antes de aparecer.</p>
         <div class="roots-actions">
-          <a class="btn btn-primary btn-huge" href="memories.html#share-memory"><span class="btn-label"><span class="btn-en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></a>
-          <a class="btn btn-secondary btn-huge" href="memories.html"><span class="btn-label"><span class="btn-en">Tap here to see family memories</span><span class="btn-pt" lang="pt">Toque aqui para ver as memórias de família</span></span></a>
+          <a class="btn btn-primary btn-huge" href="memories.html#share-memory"><span class="btn-label"><span class="btn-en" lang="en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></a>
+          <a class="btn btn-secondary btn-huge" href="memories.html"><span class="btn-label"><span class="btn-en" lang="en">Tap here to see family memories</span><span class="btn-pt" lang="pt">Toque aqui para ver as memórias de família</span></span></a>
         </div>
       </div>
 
       <div class="families-welcome" id="families">
-        <h3>Families &amp; Kids Welcome <span class="h2-alt" lang="pt">Famílias e Crianças Bem-vindas</span></h3>
-        <p>Festas are for the whole family. Children grow up here, as generations before them did, with the food, the music, and the procession. Newcomers are welcomed like family. If your family has Portuguese roots, this is your hall.</p>
-        <p lang="pt">As festas são para toda a família. As crianças crescem aqui, como as gerações anteriores, com a comida, a música e a procissão. Quem chega de novo é recebido como família. Se a sua família tem raízes portuguesas, este salão é seu.</p>
+        <h3><span lang="en">Families &amp; Kids Welcome </span><span class="h2-alt" lang="pt">Famílias e Crianças Bem-vindas</span></h3>
+        <p lang="en">Festas are for the whole family. If your family has Portuguese roots, this is your hall.</p>
+        <p lang="pt">As festas são para toda a família. Se a sua família tem raízes portuguesas, este salão é seu.</p>
         <div class="roots-actions">
-          <a class="btn btn-gold btn-huge" href="#events"><span class="btn-label"><span class="btn-en">Tap here to see upcoming events</span><span class="btn-pt" lang="pt">Toque aqui para ver os próximos eventos</span></span></a>
-          <a class="btn btn-primary btn-huge" href="join/"><span class="btn-label"><span class="btn-en">Tap here to become a member</span><span class="btn-pt" lang="pt">Toque aqui para se tornar sócio</span></span></a>
+          <a class="btn btn-gold btn-huge" href="#events"><span class="btn-label"><span class="btn-en" lang="en">Tap here to see upcoming events</span><span class="btn-pt" lang="pt">Toque aqui para ver os próximos eventos</span></span></a>
+          <a class="btn btn-primary btn-huge" href="join/"><span class="btn-label"><span class="btn-en" lang="en">Tap here to become a member</span><span class="btn-pt" lang="pt">Toque aqui para se tornar sócio</span></span></a>
         </div>
       </div>
 
       <div class="roots">
         <img class="roots-img" src="images/hall-19-bjm-sign.jpg" alt="The BJM sign with the flags of the United States, Madeira, and Portugal" loading="lazy" width="800" height="533">
         <div class="roots-text">
-          <p>For more than 100 years, the <strong lang="pt">Irmandade do Bom Jesus Milagroso</strong> has been a home on the hill for Madeiran Portuguese families in Hayward. It was built by people who worked hard, prayed together, and never missed a chance to celebrate.</p>
+          <p><span lang="en">For more than 100 years, this hall has been a home for Madeiran Portuguese families in Hayward.</span><span lang="pt">Há mais de 100 anos, este salão é uma casa para as famílias portuguesas madeirenses em Hayward.</span></p>
         </div>
         <figure class="history-figure history-lead" id="compare-1939">
           <div class="compare-frame" style="--pos:50%">
             <img class="compare-today" src="images/history/compare-today.webp" srcset="images/history/compare-today-800.webp 800w, images/history/compare-today.webp 1200w" sizes="(min-width: 768px) 1056px, 100vw" width="1200" height="1156" alt="Present-day aerial of the BJM Portuguese Hall block. The hall and its parking lot sit between the streets on the top, left, and right." decoding="async">
             <img class="compare-then" src="images/history/compare-1939.webp" srcset="images/history/compare-1939-800.webp 800w, images/history/compare-1939.webp 1200w" sizes="(min-width: 768px) 1056px, 100vw" width="1200" height="1156" alt="1939 aerial close-up of the same grounds. The roads are unpaved and an orchard stands next door." decoding="async">
             <span class="compare-label compare-label-then">1939</span>
-            <span class="compare-label compare-label-now">Today / <span lang="pt">Hoje</span></span>
+            <span class="compare-label compare-label-now"><span lang="en">Today</span><span lang="pt">Hoje</span></span>
             <span class="compare-handle" aria-hidden="true"></span>
             <label class="visually-hidden" for="compare-range">Drag to compare the BJM Portuguese Hall grounds in 1939 and today</label>
             <input id="compare-range" class="compare-range" type="range" min="0" max="100" value="50" step="1">
           </div>
-          <figcaption>Drag to compare the BJM Portuguese Hall grounds in 1939 and today. In 1939 the roads around the hall were still unpaved, with orchards next door. <span lang="pt">Arraste para comparar o terreno do Salão Português BJM em 1939 e hoje. Em 1939 as estradas à volta ainda eram de terra, com pomares ao lado.</span></figcaption>
+          <figcaption><span lang="en">Drag to compare the hall grounds in 1939 and today.</span><span lang="pt">Arraste para comparar o terreno do salão em 1939 e hoje.</span></figcaption>
           <p class="compare-credit">1939 photo courtesy of the <a href="https://www.haywardareahistory.org/" target="_blank" rel="noopener">Hayward Area Historical Society</a>. Present-day imagery © Google.</p>
         </figure>
         <div class="roots-history">
-          <h3 class="timeline-heading" id="hall-timeline">Hall timeline <span class="h2-alt" lang="pt">Cronologia do salão</span></h3>
+          <h3 class="timeline-heading" id="hall-timeline"><span lang="en">Hall timeline </span><span class="h2-alt" lang="pt">Cronologia do salão</span></h3>
           <ol class="timeline" id="founding-1922">
             <li class="tl-founding" id="journal-1922">
               <article class="featured-clip founding-clip">
-                <p class="featured-tag">Founding of the hall <span lang="pt">Fundação do salão</span></p>
-                <p class="founding-date">April 3, 1922 <span lang="pt">3 de abril de 1922</span></p>
-                <h3 class="founding-title">Sacramento incorporation filing <span lang="pt">Registo de incorporação em Sacramento</span></h3>
+                <p class="featured-tag"><span lang="en">Founding of the hall </span><span lang="pt">Fundação do salão</span></p>
+                <p class="founding-date"><span lang="en">April 3, 1922 </span><span lang="pt">3 de abril de 1922</span></p>
+                <h3 class="founding-title"><span lang="en">Sacramento incorporation filing </span><span lang="pt">Registo de incorporação em Sacramento</span></h3>
                 <p class="founding-source">The San Francisco Journal</p>
                 <div class="founding-split">
                   <div class="founding-copy">
                     <p>1921 — The Irmandade is founded.</p>
                     <p>1922 — Officially incorporated on March 31. The land for our hall is given for a $10 gold coin.</p>
-                    <p>The San Francisco Journal printed the Sacramento notice that articles of incorporation had been filed with the California Secretary of State for <strong>Irmandade Do Bom Jesus Milagroso, Hayward</strong> — “To celebrate feast of Bom Jesus Milagroso; no capital stock.”</p>
+                    <p lang="en">The San Francisco Journal printed the Sacramento notice that articles of incorporation had been filed with the California Secretary of State for <strong>Irmandade Do Bom Jesus Milagroso, Hayward</strong> — “To celebrate feast of Bom Jesus Milagroso; no capital stock.”</p>
                     <p lang="pt">O jornal The San Francisco Journal publicou o aviso de Sacramento de que tinham sido apresentados os estatutos de incorporação junto do Secretário de Estado da Califórnia para a <strong>Irmandade Do Bom Jesus Milagroso, Hayward</strong> — “To celebrate feast of Bom Jesus Milagroso; no capital stock.”</p>
                   </div>
                   <figure>
@@ -580,11 +602,11 @@
                       <img src="images/history/1922-04-03-incorporations.webp" width="1550" height="665" alt="Newspaper clipping headlined INCORPORATIONS. The Sacramento dateline reads April 1. The notice records articles of incorporation for Irmandade Do Bom Jesus Milagroso of Hayward, to celebrate the feast of Bom Jesus Milagroso, with no capital stock." loading="lazy" decoding="async">
                     </button>
                     <figcaption>
-                      <span class="clip-headline">Incorporations</span>
+                      <span class="clip-headline" lang="en">Incorporations</span>
                       <span class="clip-headline-pt" lang="pt">Incorporações</span>
-                      <span class="clip-source">The San Francisco Journal, April 3, 1922</span>
+                      <span class="clip-source" lang="en">The San Francisco Journal, April 3, 1922</span>
                       <span class="clip-source-pt" lang="pt">The San Francisco Journal, 3 de abril de 1922</span>
-                      <span class="history-zoom">Tap or click the clipping to open it larger. <span lang="pt">Toque ou clique no recorte para o ver maior.</span></span>
+                      <span class="history-zoom" lang="en"><span lang="en">Tap or click the clipping to open it larger. </span><span lang="pt">Toque ou clique no recorte para o ver maior.</span></span>
                     </figcaption>
                   </figure>
                 </div>
@@ -592,7 +614,7 @@
             </li>
             <li class="tl-archive">
               <article class="featured-clip" id="tribune-1955">
-                <p class="featured-tag">From the archive <span lang="pt">Do arquivo</span></p>
+                <p class="featured-tag"><span lang="en">From the archive </span><span lang="pt">Do arquivo</span></p>
                 <figure>
                   <button type="button" class="clip-open" data-pdf="assets/history/oakland-tribune-1955-09-02.pdf">
                     <img src="images/history/1955-09-02-expects-5000.webp" width="2000" height="402" alt="Newspaper clipping headlined Hayward Expects 5,000 For Bom Jesus Festival. Oakland Tribune, September 2, 1955. The story is datelined Hayward, Sept. 1, and says more than 5,000 persons are expected." loading="lazy" decoding="async">
@@ -602,29 +624,29 @@
                     <span class="clip-headline-pt" lang="pt">Hayward espera 5.000 pessoas para a festa do Bom Jesus</span>
                     <span class="clip-source">Oakland Tribune, September 2, 1955</span>
                     <span class="clip-source-pt" lang="pt">Oakland Tribune, 2 de setembro de 1955</span>
-                    <a class="clip-pdf" href="assets/history/oakland-tribune-1955-09-02.pdf" target="_blank" rel="noopener">View the Oakland Tribune clipping (PDF) <span lang="pt">Ver o recorte do Oakland Tribune (PDF)</span></a>
-                    <span class="history-zoom">Tap or click the clipping to open it larger. <span lang="pt">Toque ou clique no recorte para o ver maior.</span></span>
+                    <a class="clip-pdf" href="assets/history/oakland-tribune-1955-09-02.pdf" target="_blank" rel="noopener"><span lang="en">View the Oakland Tribune clipping (PDF) </span><span lang="pt">Ver o recorte do Oakland Tribune (PDF)</span></a>
+                    <span class="history-zoom"><span lang="en">Tap or click the clipping to open it larger. </span><span lang="pt">Toque ou clique no recorte para o ver maior.</span></span>
                   </figcaption>
                 </figure>
               </article>
             </li>
             <li id="tribune-1922">
-              <span class="tl-year">July 12, 1922 <span lang="pt">12 de julho de 1922</span></span>
+              <span class="tl-year"><span lang="en">July 12, 1922 </span><span lang="pt">12 de julho de 1922</span></span>
               <article class="county-clip">
-                <p class="featured-tag">County filing <span lang="pt">Registo no condado</span></p>
+                <p class="featured-tag"><span lang="en">County filing </span><span lang="pt">Registo no condado</span></p>
                 <div class="tl-split">
                   <div class="county-copy">
-                    <p>The Oakland Tribune recorded the Alameda County filing for <strong>Irmandade Do Bom Jesus Milagroso of Hayward</strong>. Incorporators named are Antonio Andrade, Antonio Rodrigues, A. S. Dias, F. R. Castanho, and Luiz Camara.</p>
+                    <p lang="en">The Oakland Tribune recorded the Alameda County filing for <strong>Irmandade Do Bom Jesus Milagroso of Hayward</strong>. Incorporators named are Antonio Andrade, Antonio Rodrigues, A. S. Dias, F. R. Castanho, and Luiz Camara.</p>
                     <p lang="pt">O Oakland Tribune registou o pedido no Condado de Alameda da <strong>Irmandade Do Bom Jesus Milagroso de Hayward</strong>. Os incorporadores nomeados são Antonio Andrade, Antonio Rodrigues, A. S. Dias, F. R. Castanho e Luiz Camara.</p>
                   </div>
                   <figure class="history-figure history-clip">
                     <button type="button" class="clip-open">
                       <img src="images/history/1922-07-12-new-incorporations.webp" width="1048" height="898" alt="Newspaper clipping headlined NEW INCORPORATIONS ARE RECORDED. The notice records articles of incorporation for Irmandade Do Bom Jesus Milagroso of Hayward, to celebrate the feast of Bom Jesus Milagroso as it is celebrated on the Island of Madeira, to practice charity and receive gifts. Incorporators named are Antonio Andrade and Antonio Rodrigues of Oakland, and A. S. Dias, F. R. Castanho, and Luiz Camara of Hayward." loading="lazy" decoding="async">
                     </button>
-                    <figcaption>
+                    <figcaption><span lang="en">
                       July 12, 1922. New Incorporations Are Recorded.
-                      <span lang="pt">12 de julho de 1922. Novas incorporações são registadas.</span>
-                      <span class="history-zoom">Tap to enlarge. <span lang="pt">Toque para ampliar.</span></span>
+                      </span><span lang="pt">12 de julho de 1922. Novas incorporações são registadas.</span>
+                      <span class="history-zoom" lang="en"><span lang="en">Tap to enlarge. </span><span lang="pt">Toque para ampliar.</span></span>
                     </figcaption>
                   </figure>
                 </div>
@@ -636,7 +658,7 @@
               <figure class="history-figure history-key" id="aerial-1939">
                 <a href="assets/history/1939-aerial-photo-key.pdf">
                   <img src="images/history/1939-aerial-photo-key.webp" width="1090" height="1360" alt="1939 aerial photo key of the hall block in Hayward. A red oval marks the hall. Street labels read Ash (Sycamore), Foothill, Locust, Oceanview (Prospect), and Grove." loading="lazy" decoding="async">
-                  <span class="visually-hidden">View the full 1939 aerial (PDF). <span lang="pt">Ver a foto aérea completa de 1939 (PDF).</span></span>
+                  <span class="visually-hidden"><span lang="en">View the full 1939 aerial (PDF). </span><span lang="pt">Ver a foto aérea completa de 1939 (PDF).</span></span>
                 </a>
                 <figcaption>
                   1939 aerial photo key. The hall grounds are marked.
@@ -646,45 +668,45 @@
               </figure>
             </li>
             <li>
-              <span class="tl-year">September 11, 1941 <span lang="pt">11 de setembro de 1941</span></span>
+              <span class="tl-year"><span lang="en">September 11, 1941 </span><span lang="pt">11 de setembro de 1941</span></span>
               <div class="tl-split">
-                <p class="tl-prose">The Oakland Tribune reported that Joe J. Montero’s application to conduct dances on September 6 and 7, 1941, at B.J.M. Hall, Homestead Park, Hayward, was presented to the Alameda County Board of Supervisors. <span lang="pt">O Oakland Tribune noticiou que o pedido de Joe J. Montero para realizar bailes a 6 e 7 de setembro de 1941 no B.J.M. Hall, Homestead Park, Hayward, foi apresentado ao Conselho de Supervisores do Condado de Alameda.</span></p>
+                <p class="tl-prose"><span lang="en">The Oakland Tribune reported that Joe J. Montero’s application to conduct dances on September 6 and 7, 1941, at B.J.M. Hall, Homestead Park, Hayward, was presented to the Alameda County Board of Supervisors. </span><span lang="pt">O Oakland Tribune noticiou que o pedido de Joe J. Montero para realizar bailes a 6 e 7 de setembro de 1941 no B.J.M. Hall, Homestead Park, Hayward, foi apresentado ao Conselho de Supervisores do Condado de Alameda.</span></p>
                 <figure class="history-figure history-clip history-clip-wide">
                   <button type="button" class="clip-open">
                     <img src="images/history/1941-09-11-dance-permit.webp" width="1181" height="700" alt="Newspaper clipping headed BOARD OF SUPERVISORS, with the subhead DANCE PERMIT. The notice says an application from Joe J. Montero to conduct dances on September 6th and 7th, 1941, at the B.J.M. Hall, Homestead Park, Hayward, was presented to the board." loading="lazy" decoding="async">
                   </button>
-                  <figcaption>Oakland Tribune, September 11, 1941. Dance Permit. <span lang="pt">Oakland Tribune, 11 de setembro de 1941. Licença de baile.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">Oakland Tribune, September 11, 1941. Dance Permit. </span><span lang="pt">Oakland Tribune, 11 de setembro de 1941. Licença de baile.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
               </div>
             </li>
             <li>
-              <span class="tl-year">September 18, 1943 <span lang="pt">18 de setembro de 1943</span></span>
+              <span class="tl-year"><span lang="en">September 18, 1943 </span><span lang="pt">18 de setembro de 1943</span></span>
               <div class="tl-split">
-                <p class="tl-prose">The Oakland Tribune announced the last of three religious festivals sponsored by the B.J.M. Lodge: a parade, Mass at All Saints Catholic Church, and dancing and an auction at the B.J.M. Hall. <span lang="pt">O Oakland Tribune anunciou o último de três festivais religiosos promovidos pela B.J.M. Lodge: um desfile, missa na All Saints Catholic Church, e baile e leilão no B.J.M. Hall.</span></p>
+                <p class="tl-prose"><span lang="en">The Oakland Tribune announced the last of three religious festivals sponsored by the B.J.M. Lodge: a parade, Mass at All Saints Catholic Church, and dancing and an auction at the B.J.M. Hall. </span><span lang="pt">O Oakland Tribune anunciou o último de três festivais religiosos promovidos pela B.J.M. Lodge: um desfile, missa na All Saints Catholic Church, e baile e leilão no B.J.M. Hall.</span></p>
                 <figure class="history-figure history-clip">
                   <button type="button" class="clip-open">
                     <img src="images/history/1943-09-18-religious-festival.webp" width="842" height="1749" alt="Newspaper clipping headlined Religious Festival Set for Tomorrow. The Hayward dateline reads Sept. 18. The story describes the last of three religious festivals sponsored by the B.J.M. Lodge, with a parade, Mass at All Saints Catholic Church, and dancing and an auction at the B.J.M. Hall." loading="lazy" decoding="async">
                   </button>
-                  <figcaption>Oakland Tribune, September 18, 1943. Religious Festival Set for Tomorrow. <span lang="pt">Oakland Tribune, 18 de setembro de 1943. Festival religioso marcado para amanhã.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">Oakland Tribune, September 18, 1943. Religious Festival Set for Tomorrow. </span><span lang="pt">Oakland Tribune, 18 de setembro de 1943. Festival religioso marcado para amanhã.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
               </div>
             </li>
             <li>
-              <span class="tl-year">September 13, 1944 <span lang="pt">13 de setembro de 1944</span></span>
+              <span class="tl-year"><span lang="en">September 13, 1944 </span><span lang="pt">13 de setembro de 1944</span></span>
               <div class="tl-split">
-                <p class="tl-prose">A newspaper notice dated Wednesday, September 13, 1944, announced the final celebration for Our Lady of Loretta, with high mass at All Saints’ Catholic Church and a barbecue, lunch, dance, and auction at the B.J.M. hall in the Homestead district. It said the organization would celebrate its 25th silver anniversary the next year. <span lang="pt">Um aviso de jornal datado de quarta-feira, 13 de setembro de 1944, anunciou a celebração final de Nossa Senhora de Loreto, com missa solene na All Saints’ Catholic Church e churrasco, almoço, baile e leilão no B.J.M. hall, no distrito de Homestead. Dizia que no ano seguinte a organização celebraria o 25.º aniversário de prata.</span></p>
+                <p class="tl-prose"><span lang="en">A newspaper notice dated Wednesday, September 13, 1944, announced the final celebration for Our Lady of Loretta, with high mass at All Saints’ Catholic Church and a barbecue, lunch, dance, and auction at the B.J.M. hall in the Homestead district. It said the organization would celebrate its 25th silver anniversary the next year. </span><span lang="pt">Um aviso de jornal datado de quarta-feira, 13 de setembro de 1944, anunciou a celebração final de Nossa Senhora de Loreto, com missa solene na All Saints’ Catholic Church e churrasco, almoço, baile e leilão no B.J.M. hall, no distrito de Homestead. Dizia que no ano seguinte a organização celebraria o 25.º aniversário de prata.</span></p>
                 <figure class="history-figure history-clip">
                   <button type="button" class="clip-open">
                     <img src="images/history/1944-09-13-our-lady-of-loretta.webp" width="1166" height="1470" alt="Newspaper clipping dated Wednesday, September 13, 1944, headlined Final Celebration For Our Lady of Loretta. The story says the celebration will be held Sunday, Sept. 17, with high mass at All Saints' Catholic Church and a barbecue, lunch, dance, and auction at the B.J.M. hall in the Homestead district. It notes that next year the organization will celebrate its 25th silver anniversary." loading="lazy" decoding="async">
                   </button>
-                  <figcaption>September 13, 1944. Final Celebration For Our Lady of Loretta. <span lang="pt">13 de setembro de 1944. Celebração final de Nossa Senhora de Loreto.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">September 13, 1944. Final Celebration For Our Lady of Loretta. </span><span lang="pt">13 de setembro de 1944. Celebração final de Nossa Senhora de Loreto.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
               </div>
             </li>
             <li>
               <span class="tl-year">1950s</span>
               <div class="tl-split">
-                <p class="tl-prose">The Bom Jesus festa draws thousands. Newspapers estimate 2,000 to 5,000 people. Processions go from the IDES Hall on C Street to All Saints Church, then to Bom Jesus Park at Ash and Prospect for <em lang="pt">sopas</em> and <em lang="pt">carne</em>, a barbecue, a dance, and an auction. In 1953 the papers describe a shrine to the Bom Jesus on the grounds.</p>
+                <p class="tl-prose">The Bom Jesus festa draws thousands. Newspapers estimate 2,000 to 5,000 people. Processions go from the IDES Hall on C Street to All Saints Church, then to Bom Jesus Park at Ash and Prospect for <em class="pt-keep" lang="pt">sopas</em> and <em class="pt-keep" lang="pt">carne</em>, a barbecue, a dance, and an auction. In 1953 the papers describe a shrine to the Bom Jesus on the grounds.</p>
                 <figure class="history-figure history-clip">
                   <a href="images/history/1953-09-03-feast-of-madeira.webp">
                     <img src="images/history/1953-09-03-feast-of-madeira.webp" width="484" height="352" alt="Newspaper clipping dated September 3, 1953, headlined Traditional Feast Of Madeira Isles To Be Held Sunday. The opening lines say an estimated 3,000 people will gather in Hayward for the 36th annual Bom Jesus festival." loading="lazy" decoding="async">
@@ -696,13 +718,13 @@
             </li>
             <li>
               <span class="tl-year">1958</span>
-              <p class="tl-prose">A county property map labels the corner lot <span lang="pt">Irmandade do Bom Jesus Milagroso&nbsp;Corp.</span></p>
+              <p class="tl-prose">A county property map labels the corner lot <span class="pt-keep" lang="pt">Irmandade do Bom Jesus Milagroso&nbsp;Corp.</span></p>
               <figure class="history-figure history-map">
                 <a href="images/history/1958-plat-hall-lot.webp">
                   <img src="images/history/1958-plat-hall-lot.webp" width="1400" height="688" alt="1958 county property map close-up. The corner lot is lettered Irmandade do Bom Jesus Milagroso Corp., with Sycamore along the top." loading="lazy" decoding="async">
                   <span class="visually-hidden">Opens full size.</span>
                 </a>
-                <figcaption>1958 property map. The corner lot is labeled <span lang="pt">Irmandade do Bom Jesus Milagroso Corp.</span> <span class="history-zoom">Tap or click to open full size.</span></figcaption>
+                <figcaption>1958 property map. The corner lot is labeled <span class="pt-keep" lang="pt">Irmandade do Bom Jesus Milagroso Corp.</span> <span class="history-zoom">Tap or click to open full size.</span></figcaption>
               </figure>
             </li>
             <li><span class="tl-year">1959</span> <p class="tl-prose">Prospect Street becomes Ocean View Drive. Besides the Bom Jesus festa, the society also holds Our Lady of the Monte and Our Lady of Loretto festivals.</p></li>
@@ -712,7 +734,7 @@
               <figure class="history-figure history-clip">
                 <a href="assets/history/portuguese-hall-fire.pdf">
                   <img src="images/history/1978-portuguese-hall-fire.webp" width="640" height="1118" alt="Newspaper clipping headlined Portuguese Hall fire laid to arson. The story says a blaze gutted the Portuguese Hall in the 21100 block of Ocean View Drive." loading="lazy" decoding="async">
-                  <span class="visually-hidden">View the clipping (PDF). <span lang="pt">Ver o recorte (PDF).</span></span>
+                  <span class="visually-hidden"><span lang="en">View the clipping (PDF). </span><span lang="pt">Ver o recorte (PDF).</span></span>
                 </a>
                 <figcaption>
                   Portuguese Hall fire laid to arson.
@@ -740,16 +762,16 @@
               <button type="button" class="centennial-thumb" data-photo-index="68" aria-label="Open photo 69 of 76. Abrir a foto 69 de 76."><img src="assets/centennial/photos/thumb/photo-69.jpg" width="400" height="400" alt="A man in a red vest clapping." loading="lazy" decoding="async"></button>
               <button type="button" class="centennial-thumb" data-photo-index="8" aria-label="Open photo 9 of 76. Abrir a foto 9 de 76."><img src="assets/centennial/photos/thumb/photo-09.jpg" width="400" height="400" alt="The hall grounds at night, lit with strings of lights and red flowers." loading="lazy" decoding="async"></button>
                 </div>
-                <a class="btn btn-primary btn-huge" href="centennial.html"><span class="btn-label"><span class="btn-en">Tap here to see all 76 photos and videos</span><span class="btn-pt" lang="pt">Toque aqui para ver as 76 fotos e os vídeos</span></span></a>
-                <p class="centennial-credit">Photos and videos from the Bom Jesus Milagroso Hall Facebook album, September 2022. <span lang="pt">Fotos e vídeos do álbum do Facebook do Salão Bom Jesus Milagroso, setembro de 2022.</span></p>
+                <a class="btn btn-primary btn-huge" href="centennial.html"><span class="btn-label"><span class="btn-en" lang="en">Tap here to see all 76 photos and videos</span><span class="btn-pt" lang="pt">Toque aqui para ver as 76 fotos e os vídeos</span></span></a>
+                <p class="centennial-credit"><span lang="en">Photos and videos from the Bom Jesus Milagroso Hall Facebook album, September 2022. </span><span lang="pt">Fotos e vídeos do álbum do Facebook do Salão Bom Jesus Milagroso, setembro de 2022.</span></p>
               </div>
             </li>
           </ol>
 
           <div class="clip-archive" id="clip-archive">
-            <h3>Newspaper clippings <span class="h2-alt" lang="pt">Recortes de jornais</span></h3>
-            <p class="clip-note clip-still-note">Swipe sideways to see each clipping. Tap one to read it. <span lang="pt">Deslize para o lado para ver cada recorte. Toque num para o ler.</span></p>
-            <p class="clip-note clip-motion-note">The row keeps moving. Rest on it, tab to it, or touch it, and it pauses. Tap a clipping to read it. <span lang="pt">A faixa continua a andar. Pouse o rato, use Tab ou toque para a pausar. Toque num recorte para o ler.</span></p>
+            <h3><span lang="en">Newspaper clippings </span><span class="h2-alt" lang="pt">Recortes de jornais</span></h3>
+            <p class="clip-note clip-still-note"><span lang="en">Swipe to see each clipping. Tap one to read it.</span><span lang="pt">Deslize para ver cada recorte. Toque num para o ler.</span></p>
+            <p class="clip-note clip-motion-note"><span lang="en">The row pauses when you touch it. Tap a clipping to read it.</span><span lang="pt">A faixa pausa quando lhe toca. Toque num recorte para o ler.</span></p>
             <div class="clip-scroller" role="region" aria-label="Newspaper clippings. Recortes de jornais.">
               <div class="clip-track">
                 <figure class="history-figure clip-card">
@@ -758,7 +780,7 @@
                       <img src="images/history/1940s-bon-jesus-day-fete.webp" width="524" height="1781" alt="Newspaper clipping headlined Bon Jesus Day Fete Is Planned. The story says the festivities are Sunday, September 1, with a parade from the IDES hall to All Saints Catholic church and on to the BJM hall at Bridge and Prospect streets for barbecued meat, soupas, a dance, a band concert, and an auction. The year and newspaper name are not shown on this clipping." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>Sunday, September 1. Bon Jesus Day Fete Is Planned. The year is not shown on this clipping. <span lang="pt">Domingo, 1 de setembro. Festa do dia do Bom Jesus está planeada. O ano não aparece neste recorte.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">Sunday, September 1. Bon Jesus Day Fete Is Planned. The year is not shown on this clipping. </span><span lang="pt">Domingo, 1 de setembro. Festa do dia do Bom Jesus está planeada. O ano não aparece neste recorte.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -766,7 +788,7 @@
                       <img src="images/history/1940s-our-lady-of-mount.webp" width="1016" height="1670" alt="Newspaper clipping headlined Celebration Honors Our Lady of Mount Sunday at Church. The story describes high mass at All Saints' church, with Father Julio Martins preaching in Portuguese, followed by a barbecue, concert, dance, and auction at B.J.M. park on Prospect street, Hayward. The year and newspaper name are not shown on this clipping." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>Celebration Honors Our Lady of Mount Sunday at Church. The year is not shown on this clipping. <span lang="pt">Celebração honra Nossa Senhora do Monte no domingo na igreja. O ano não aparece neste recorte.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">Celebration Honors Our Lady of Mount Sunday at Church. The year is not shown on this clipping. </span><span lang="pt">Celebração honra Nossa Senhora do Monte no domingo na igreja. O ano não aparece neste recorte.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -774,7 +796,7 @@
                       <img src="images/history/1948-49-haywards-park-plat.webp" width="1800" height="2432" alt="1948-49 plat map titled Map of the Land of Haywards Park Homestead Union. The sheet says New Page 1948-49. Ash (Sycamore) Street, Prospect, and Locust are labeled, and the corner lot is lettered for the Bom Jesus society." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>1948–49 plat map. Map of the Land of Haywards Park Homestead Union. <span lang="pt">Mapa de 1948–49. Mapa das terras da Haywards Park Homestead Union.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">1948–49 plat map. Map of the Land of Haywards Park Homestead Union. </span><span lang="pt">Mapa de 1948–49. Mapa das terras da Haywards Park Homestead Union.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -782,7 +804,7 @@
                       <img src="images/history/1951-08-30-2500-to-attend.webp" width="447" height="1756" alt="Newspaper clipping headlined 2500 to Attend Religious Fete. The dateline reads Hayward, Aug. 30, and a stamp on the headline reads AUG 30 1951." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>August 30, 1951. 2500 to Attend Religious Fete. <span lang="pt">30 de agosto de 1951. 2.500 pessoas esperadas na festa religiosa.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">August 30, 1951. 2500 to Attend Religious Fete. </span><span lang="pt">30 de agosto de 1951. 2.500 pessoas esperadas na festa religiosa.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -790,7 +812,7 @@
                       <img src="images/history/1952-09-03-fete-set-next-weekend.webp" width="510" height="2044" alt="Newspaper clipping headlined Bom Jesus Fete Set Next Week-end, with the subhead Hayward Prepares To Host 2500 for Religious Festival. The dateline reads Hayward, Sept. 3, and a stamp reads SEP 3 1952." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>September 3, 1952. Bom Jesus Fete Set Next Week-end. <span lang="pt">3 de setembro de 1952. Festa do Bom Jesus marcada para o próximo fim de semana.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">September 3, 1952. Bom Jesus Fete Set Next Week-end. </span><span lang="pt">3 de setembro de 1952. Festa do Bom Jesus marcada para o próximo fim de semana.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -798,7 +820,7 @@
                       <img src="images/history/1953-09-03-traditional-feast.webp" width="467" height="1062" alt="Newspaper clipping headlined Traditional Feast Of Madeira Isles To Be Held Sunday. The dateline reads Hayward, Sept. 3, and a stamp reads SEP 3 1953." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>September 3, 1953. Traditional Feast Of Madeira Isles To Be Held Sunday. <span lang="pt">3 de setembro de 1953. Festa tradicional das Ilhas da Madeira no domingo.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">September 3, 1953. Traditional Feast Of Madeira Isles To Be Held Sunday. </span><span lang="pt">3 de setembro de 1953. Festa tradicional das Ilhas da Madeira no domingo.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -806,7 +828,7 @@
                       <img src="images/history/1956-08-29-3000-expected.webp" width="1665" height="410" alt="Oakland Tribune clipping, Wednesday, Aug. 29, 1956, headlined 3,000 Expected to Attend Bom Jesus Fete in Hayward." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>Oakland Tribune, August 29, 1956. 3,000 Expected to Attend Bom Jesus Fete in Hayward. <span lang="pt">Oakland Tribune, 29 de agosto de 1956. 3.000 pessoas esperadas na festa do Bom Jesus em Hayward.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">Oakland Tribune, August 29, 1956. 3,000 Expected to Attend Bom Jesus Fete in Hayward. </span><span lang="pt">Oakland Tribune, 29 de agosto de 1956. 3.000 pessoas esperadas na festa do Bom Jesus em Hayward.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -814,7 +836,7 @@
                       <img src="images/history/1957-08-29-3000-to-join.webp" width="823" height="1239" alt="Newspaper clipping headlined 3,000 to Join Hayward Bom Jesus Celebration. The dateline reads Hayward, Aug. 29, and a stamp reads AUG 29 1957." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>August 29, 1957. 3,000 to Join Hayward Bom Jesus Celebration. <span lang="pt">29 de agosto de 1957. 3.000 pessoas na celebração do Bom Jesus em Hayward.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">August 29, 1957. 3,000 to Join Hayward Bom Jesus Celebration. </span><span lang="pt">29 de agosto de 1957. 3.000 pessoas na celebração do Bom Jesus em Hayward.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -822,7 +844,7 @@
                       <img src="images/history/1958-09-02-weekend-festival-slated.webp" width="750" height="1063" alt="Newspaper clipping headlined Weekend Festival Slated at Hayward. The dateline reads Hayward, Sept. 2, and a stamp reads SEP 2 1958." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>September 2, 1958. Weekend Festival Slated at Hayward. <span lang="pt">2 de setembro de 1958. Festival de fim de semana marcado para Hayward.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">September 2, 1958. Weekend Festival Slated at Hayward. </span><span lang="pt">2 de setembro de 1958. Festival de fim de semana marcado para Hayward.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -830,7 +852,7 @@
                       <img src="images/history/1959-08-12-2000-due-sunday-fete.webp" width="435" height="1020" alt="Newspaper clipping headlined 2,000 Due at Sunday Fete in Hayward. The dateline reads Hayward, Aug. 12, and a stamp reads AUG 12 1959." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>August 12, 1959. 2,000 Due at Sunday Fete in Hayward. <span lang="pt">12 de agosto de 1959. 2.000 pessoas esperadas na festa de domingo em Hayward.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">August 12, 1959. 2,000 Due at Sunday Fete in Hayward. </span><span lang="pt">12 de agosto de 1959. 2.000 pessoas esperadas na festa de domingo em Hayward.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
                 <figure class="history-figure clip-card">
                   <div class="clip-frame">
@@ -838,14 +860,14 @@
                       <img src="images/history/1959-08-31-festival-to-draw-3000.webp" width="429" height="892" alt="Newspaper clipping headlined Portuguese Festival to Draw 3,000. The dateline reads Hayward, Aug. 31, and a stamp reads AUG 31 1959." loading="lazy" decoding="async">
                     </button>
                   </div>
-                  <figcaption>August 31, 1959. Portuguese Festival to Draw 3,000. <span lang="pt">31 de agosto de 1959. Festa portuguesa deverá atrair 3.000 pessoas.</span> <span class="history-zoom">Tap or click to open full size. <span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
+                  <figcaption><span lang="en">August 31, 1959. Portuguese Festival to Draw 3,000. </span><span lang="pt">31 de agosto de 1959. Festa portuguesa deverá atrair 3.000 pessoas.</span> <span class="history-zoom"><span lang="en">Tap or click to open full size. </span><span lang="pt">Toque ou clique para ver em tamanho grande.</span></span></figcaption>
                 </figure>
               </div>
             </div>
           </div>
 
-          <p class="roots-invite">Now it's our children's turn. <em lang="pt">A próxima geração</em> is the future of the hall. Bring your kids and grandkids to a festa, help set up, and make the same happy memories we did.</p>
-          <a class="btn btn-primary btn-huge" href="join/"><span aria-hidden="true">🙋</span> Join us &amp; help out</a>
+          <p class="roots-invite"><span lang="en">Bring your children and grandchildren to a festa.</span><span lang="pt">Traga os seus filhos e netos a uma festa.</span></p>
+          <a class="btn btn-primary btn-huge" href="join/"><span aria-hidden="true">🙋</span> <span lang="en">Join us &amp; help out</span><span lang="pt">Junte-se a nós e ajude</span></a>
           <p class="history-credit">1939 aerial photograph, 1958 property map, and newspaper clippings from 1951 onward courtesy of the <a href="https://www.haywardareahistory.org/" target="_blank" rel="noopener">Hayward Area Historical Society</a>.</p>
         </div>
       </div>
@@ -854,11 +876,11 @@
 
   <section class="section-alt">
     <div class="container">
-      <h2>A Hall for Everyone</h2>
+      <h2><span lang="en">A Hall for Everyone</span><span lang="pt">Um salão para todos</span></h2>
       <div class="card">
-        <p>Families of every background celebrate here: weddings, birthdays, quinceañeras, receptions, and church services. We proudly fly the flags of Portugal and the United States, and everyone is welcome. <span lang="pt"><em>Todos são bem-vindos.</em></span></p>
-        <p>Maximum capacity: 250 guests. <span lang="pt">Capacidade máxima: 250 pessoas.</span></p>
-        <p><a class="btn btn-secondary" href="rent.html">Rent the hall for your event</a></p>
+        <p><span lang="en">Families of every background celebrate weddings, birthdays, and other gatherings here. Everyone is welcome.</span><span lang="pt">Famílias de todas as origens celebram aqui casamentos, aniversários e outras festas. Todos são bem-vindos.</span></p>
+        <p><span lang="en">Maximum capacity: 250 guests.</span><span lang="pt">Capacidade máxima: 250 pessoas.</span></p>
+        <p><a class="btn btn-secondary" href="rent.html"><span lang="en">Rent the hall for your event</span><span lang="pt">Alugue o salão para o seu evento</span></a></p>
       </div>
     </div>
   </section>
@@ -866,16 +888,16 @@
   <section id="signup" class="section-alt">
     <div class="container two-col">
       <div>
-        <h2>Get Event Alerts</h2>
-        <p class="section-intro">Never miss a festa, dinner, or dance. We'll send you a short message before Portuguese BJM events. You can choose email, text message, or both, and let us know if you'd like to help out.</p>
-        <p class="section-intro" lang="pt"><em>Receba avisos dos nossos eventos.</em></p>
-        <p class="small-print">We will only use your information for BJM Portuguese Hall event news. You can stop at any time (reply STOP to texts, or use the unsubscribe link in emails).</p>
+        <h2><span lang="en">Get Event Alerts</span><span lang="pt">Receber avisos</span></h2>
+        <p class="section-intro" lang="en">Get a short message before Portuguese BJM events, by email, text, or both.</p>
+        <p class="section-intro" lang="pt">Receba uma mensagem curta antes dos eventos portugueses do BJM, por email, SMS, ou ambos.</p>
+        <p class="small-print"><span lang="en">We use your information only for hall event news. You can stop at any time.</span><span lang="pt">Usamos os seus dados só para notícias dos eventos do salão. Pode parar a qualquer momento.</span></p>
       </div>
       <div class="card">
         <!-- MICROSOFT FORMS EMBED (Join): see README > FORMS-SETUP. The button below is the fallback link to the same form. -->
         <div class="form-embed">
-          <a class="btn btn-primary btn-huge" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOU02TlFFQjRBWkc4U1RZVFo4VkIzN0M1Qy4u" target="_blank" rel="noopener">Open the signup form</a>
-          <p class="small-print form-embed-help">Opens the form full screen with bigger text. Or fill it in right here:</p>
+          <a class="btn btn-primary btn-huge" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOU02TlFFQjRBWkc4U1RZVFo4VkIzN0M1Qy4u" target="_blank" rel="noopener"><span lang="en">Open the signup form</span><span lang="pt">Abrir o formulário</span></a>
+          <p class="small-print form-embed-help"><span lang="en">Opens full screen with bigger text.</span><span lang="pt">Abre em ecrã inteiro, com letra maior.</span></p>
           <iframe class="form-join" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOU02TlFFQjRBWkc4U1RZVFo4VkIzN0M1Qy4u&amp;embed=true" title="BJM Portuguese Hall signup: event updates and volunteering" loading="lazy" allowfullscreen></iframe>
         </div>
       </div>
@@ -888,37 +910,37 @@
       <div>
         <h2>BJM Portuguese Hall</h2>
         <p>21160 Ocean View Dr<br>Hayward, CA 94541</p>
-        <p><a class="btn btn-footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> Get directions</a></p>
+        <p><a class="btn btn-footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> <span lang="en">Get directions</span><span lang="pt">Como chegar</span></a></p>
       </div>
       <div>
-        <h2>Contact</h2>
+        <h2><span lang="en">Contact</span><span lang="pt">Contacto</span></h2>
         <p><a class="btn btn-footer" href="tel:+15105814034"><span aria-hidden="true">📞</span> (510) 581-4034</a></p>
         <p><a class="btn btn-footer" href="mailto:bjmhall@outlook.com"><span aria-hidden="true">✉️</span> bjmhall@outlook.com</a></p>
       </div>
       <div>
-        <h2>Follow us</h2>
+        <h2><span lang="en">Follow us</span><span lang="pt">Siga-nos</span></h2>
         <p><a class="btn btn-footer" href="https://www.instagram.com/bomjesusmilagroso" target="_blank" rel="noopener"><span aria-hidden="true">📷</span> Instagram @BomJesusMilagroso</a></p>
         <p><a class="btn btn-footer" href="https://www.facebook.com/BomJesusMilagroso" target="_blank" rel="noopener"><span aria-hidden="true">👍</span> Facebook @BomJesusMilagroso</a></p>
-        <p class="small-print footer-note"><strong>BJM</strong> = <span lang="pt">Irmandade do Bom Jesus Milagroso</span>. Madeiran Portuguese American, and proud to be part of Hayward. <em lang="pt">Todos são bem-vindos.</em></p>
+        <p class="small-print footer-note"><strong>BJM</strong> = <span class="pt-keep" lang="pt">Irmandade do Bom Jesus Milagroso</span>. <span lang="en">Madeiran Portuguese American, and proud to be part of Hayward.</span><span lang="pt">Portugueses madeirenses americanos, com orgulho em Hayward.</span></p>
       </div>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span id="year">2026</span> BJM Portuguese Hall &middot; Hayward, CA &middot; bjmhall.org</p>
-      <p class="footer-attrib"><a href="memories.html">Family Memories</a> · <span lang="pt">Memórias de Família</span></p>
+      <p class="footer-attrib"><a href="memories.html"><span lang="en">Family Memories</span><span lang="pt">Memórias de Família</span></a></p>
       <p class="footer-attrib">Madeira municipality flags via <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
-      <p class="footer-attrib">We count visits with GoatCounter, which uses no cookies and collects no personal data. <span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
+      <p class="footer-attrib"><span lang="en">We count visits with GoatCounter, which uses no cookies and collects no personal data. </span><span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
     </div>
   </div>
 </footer>
 <dialog class="clip-dialog" id="clip-dialog" aria-labelledby="clip-dialog-cap">
   <div class="clip-dialog-panel">
-    <button type="button" class="clip-dialog-close">Close <span lang="pt">Fechar</span></button>
+    <button type="button" class="clip-dialog-close"><span lang="en">Close </span><span lang="pt">Fechar</span></button>
     <figure>
       <img id="clip-dialog-img" alt="">
       <figcaption id="clip-dialog-cap"></figcaption>
     </figure>
     <p class="clip-dialog-pdf" id="clip-dialog-pdf" hidden>
-      <a id="clip-dialog-link" href="" target="_blank" rel="noopener">View the source page (PDF) <span lang="pt">Ver a página original (PDF)</span></a>
+      <a id="clip-dialog-link" href="" target="_blank" rel="noopener"><span lang="en">View the source page (PDF) </span><span lang="pt">Ver a página original (PDF)</span></a>
     </p>
   </div>
 </dialog>
@@ -944,4 +966,5 @@
 <script src="js/madeira-map.js"></script>
 <script src="js/elder-stories.js"></script>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/language.js"></script>
 </body></html>

@@ -34,10 +34,28 @@
   })();
 </script>
 <meta http-equiv="refresh" content="0; url=./">
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("bjm-lang"); } catch (e) {}
+    if (q === "pt" || q === "en") lang = q;
+    else if (saved === "pt" || saved === "en") lang = saved;
+    else if (String(navigator.language || "").toLowerCase().indexOf("pt") === 0) lang = "pt";
+    if (q === "pt" || q === "en") {
+      try { localStorage.setItem("bjm-lang", lang); } catch (e) {}
+    }
+  } catch (e) {}
+  document.documentElement.classList.add("lang-" + lang);
+  document.documentElement.lang = lang;
+})();
+</script>
 <link rel="icon" href="images/flag-pt.svg" type="image/svg+xml">
 </head>
 <body>
-<p>Events are on the home page. <a href="./">Continue to Events</a>.</p>
+<p lang="en">Events are on the home page. <a href="./">Continue to Events</a>.</p>
 <p lang="pt">Os eventos estão na página inicial. <a href="./">Continuar</a>.</p>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

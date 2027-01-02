@@ -7,10 +7,28 @@
 <meta name="description" content="Share a family photo or a fond memory of the BJM Portuguese Hall in Hayward. Every memory is reviewed before it appears.">
 <link rel="canonical" href="https://bjmhall.org/memories.html">
 <link rel="icon" href="images/flag-pt.svg" type="image/svg+xml">
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("bjm-lang"); } catch (e) {}
+    if (q === "pt" || q === "en") lang = q;
+    else if (saved === "pt" || saved === "en") lang = saved;
+    else if (String(navigator.language || "").toLowerCase().indexOf("pt") === 0) lang = "pt";
+    if (q === "pt" || q === "en") {
+      try { localStorage.setItem("bjm-lang", lang); } catch (e) {}
+    }
+  } catch (e) {}
+  document.documentElement.classList.add("lang-" + lang);
+  document.documentElement.lang = lang;
+})();
+</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main"><span lang="en">Skip to main content</span><span lang="pt">Saltar para o conteúdo</span></a>
 <header class="site-header">
   <div class="header-inner">
     <div class="header-top">
@@ -18,14 +36,19 @@
         <span class="brand-flags"><img src="images/flag-pt.svg" alt="" width="36" height="24"><img src="images/flag-madeira.svg" alt="" width="36" height="24"><img src="images/flag-us.svg" alt="" width="36" height="24"></span>
         <span class="brand-name"><span class="brand-title"><span class="brand-line">BJM Portuguese</span> <span class="brand-line">Hall</span></span><small>Hayward, California</small></span>
       </a>
-      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> Call</a>
+    <button type="button" class="lang-switch" role="switch" aria-checked="false" aria-label="Language / Idioma">
+      <span class="lang-switch-label lang-switch-en">EN</span>
+      <span class="lang-switch-track" aria-hidden="true"><span class="lang-switch-knob"></span></span>
+      <span class="lang-switch-label lang-switch-pt">PT</span>
+    </button>
+      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> <span lang="en">Call</span><span lang="pt">Ligar</span></a>
     </div>
     <nav class="main-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html">Events</a></li>
-        <li><a href="index.html#find-roots">Roots</a></li>
-        <li><a href="rent.html">Rent the Hall</a></li>
-        <li><a href="join/">Join</a></li>
+        <li><a href="index.html"><span lang="en">Events</span><span lang="pt">Eventos</span></a></li>
+        <li><a href="index.html#find-roots"><span lang="en">Roots</span><span lang="pt">Raízes</span></a></li>
+        <li><a href="rent.html"><span lang="en">Rent the Hall</span><span lang="pt">Alugar</span></a></li>
+        <li><a href="join/"><span lang="en">Join</span><span lang="pt">Sócios</span></a></li>
       </ul>
     </nav>
   </div>
@@ -33,17 +56,17 @@
 <main id="main" class="memories-page">
   <section>
     <div class="container">
-      <p class="memories-kicker">Our digital Madeiran home <span lang="pt">A nossa casa madeirense digital</span></p>
-      <h1>Family Memories <span class="h2-alt" lang="pt">Memórias de Família</span></h1>
-      <p class="section-intro">A photo of mom and dad, grandpa, a cousin, a friend, or a festa from years ago. A few lines about a day you still carry with you. This wall is for the people who love the hall.</p>
-      <p class="section-intro" lang="pt">Uma fotografia da mãe e do pai, do avô, de um primo, de um amigo, ou de uma festa de há muitos anos. Umas linhas sobre um dia que ainda guarda consigo. Este mural é para quem ama o salão.</p>
+      <p class="memories-kicker"><span lang="en">Our digital Madeiran home </span><span lang="pt">A nossa casa madeirense digital</span></p>
+      <h1><span lang="en">Family Memories </span><span class="h2-alt" lang="pt">Memórias de Família</span></h1>
+      <p class="section-intro" lang="en">Share a photo or a few lines about a day at the hall.</p>
+      <p class="section-intro" lang="pt">Partilhe uma fotografia ou umas linhas sobre um dia no salão.</p>
 
       <div class="memory-filters" id="memory-filters" hidden></div>
       <div class="memory-empty" id="memory-empty" hidden>
-        <h2>Be the first to share a memory <span class="h2-alt" lang="pt">Seja a primeira pessoa a partilhar uma memória</span></h2>
-        <p>The wall is ready, and it is waiting for your family's stories. A photo, a few sentences, or both are welcome.</p>
-        <p lang="pt">O mural está pronto e à espera das histórias da sua família. Uma fotografia, umas frases, ou as duas coisas, são bem-vindas.</p>
-        <p><a class="btn btn-primary btn-huge" href="#share-memory"><span class="btn-label"><span class="btn-en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></a></p>
+        <h2><span lang="en">Be the first to share a memory </span><span class="h2-alt" lang="pt">Seja a primeira pessoa a partilhar uma memória</span></h2>
+        <p lang="en">The wall is ready for your family's stories.</p>
+        <p lang="pt">O mural está pronto para as histórias da sua família.</p>
+        <p><a class="btn btn-primary btn-huge" href="#share-memory"><span class="btn-label"><span class="btn-en" lang="en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></a></p>
       </div>
       <div class="memory-wall" id="memory-wall"></div>
     </div>
@@ -51,13 +74,13 @@
 
   <section class="section-alt" id="share-memory">
     <div class="container">
-      <h2>Share a memory <span class="h2-alt" lang="pt">Partilhe uma memória</span></h2>
-      <p class="section-intro">Every memory is read before it appears. Your email or phone stays private. It is not shown on the wall and it is not placed in the public review.</p>
-      <p class="section-intro" lang="pt">Cada memória é lida antes de aparecer. O seu email ou telefone fica privado. Não aparece no mural nem na revisão pública.</p>
+      <h2><span lang="en">Share a memory </span><span class="h2-alt" lang="pt">Partilhe uma memória</span></h2>
+      <p class="section-intro" lang="en">Every memory is read before it appears. Your email or phone stays private.</p>
+      <p class="section-intro" lang="pt">Cada memória é lida antes de aparecer. O seu email ou telefone fica privado.</p>
 
       <div class="memory-thanks" id="memory-thanks" hidden tabindex="-1">
-        <h3>Thank you <span class="h2-alt" lang="pt">Obrigado</span></h3>
-        <p>We received your memory. It will appear on this wall after someone at the hall reviews it.</p>
+        <h3><span lang="en">Thank you </span><span class="h2-alt" lang="pt">Obrigado</span></h3>
+        <p lang="en">We received your memory. It will appear on this wall after someone at the hall reviews it.</p>
         <p lang="pt">Recebemos a sua memória. Ela aparecerá neste mural depois de alguém do salão a rever.</p>
       </div>
 
@@ -65,36 +88,36 @@
         <p class="memory-honey" aria-hidden="true">
           <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
         </p>
-        <label class="memory-field">Photos <span class="memory-optional">optional if you write a memory</span> <span lang="pt">Fotografias, opcional se escrever uma memória</span>
+        <label class="memory-field"><span lang="en">Photos </span><span class="memory-optional" lang="en">optional if you write a memory</span> <span lang="pt">Fotografias, opcional se escrever uma memória</span>
           <input type="file" name="photos" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" multiple>
         </label>
-        <p class="memory-hint">Up to 3 photos, 10 MB each. <span lang="pt">Até 3 fotografias, 10 MB cada.</span></p>
-        <label class="memory-field">Who is in the photo <span lang="pt">Quem está na fotografia</span>
+        <p class="memory-hint"><span lang="en">Up to 3 photos, 10 MB each. </span><span lang="pt">Até 3 fotografias, 10 MB cada.</span></p>
+        <label class="memory-field"><span lang="en">Who is in the photo </span><span lang="pt">Quem está na fotografia</span>
           <input type="text" name="names" maxlength="120" autocomplete="off">
         </label>
-        <label class="memory-field">About what year or decade <span lang="pt">Mais ou menos o ano ou a década</span>
+        <label class="memory-field"><span lang="en">About what year or decade </span><span lang="pt">Mais ou menos o ano ou a década</span>
           <input type="text" name="year" maxlength="40" placeholder="1978 or 1970s" autocomplete="off">
         </label>
-        <label class="memory-field">The occasion <span class="memory-optional">optional</span> <span lang="pt">A ocasião, opcional</span>
+        <label class="memory-field"><span lang="en">The occasion </span><span class="memory-optional" lang="en">optional</span> <span lang="pt">A ocasião, opcional</span>
           <input type="text" name="occasion" maxlength="120" placeholder="Festa, wedding, dance…" autocomplete="off">
         </label>
-        <label class="memory-field">The memory <span lang="pt">A memória</span>
+        <label class="memory-field"><span lang="en">The memory </span><span lang="pt">A memória</span>
           <textarea name="memory" maxlength="2000" rows="6"></textarea>
         </label>
-        <label class="memory-field">Your name <span lang="pt">O seu nome</span>
+        <label class="memory-field"><span lang="en">Your name </span><span lang="pt">O seu nome</span>
           <input type="text" name="submitter" maxlength="80" autocomplete="name" required>
         </label>
-        <label class="memory-field">Your email or phone <span class="memory-optional">private, never shown</span> <span lang="pt">O seu email ou telefone, privado, nunca aparece</span>
+        <label class="memory-field"><span lang="en">Your email or phone </span><span class="memory-optional" lang="en">private, never shown</span> <span lang="pt">O seu email ou telefone, privado, nunca aparece</span>
           <input type="text" name="contact" maxlength="120" autocomplete="email" required>
         </label>
-        <label class="memory-check"><input type="checkbox" name="rights" value="yes" required> I have the right to share this photo. <span lang="pt">Tenho o direito de partilhar esta fotografia.</span></label>
-        <label class="memory-check"><input type="checkbox" name="happy" value="yes" required> The people pictured, or their families, would be happy to see it here. <span lang="pt">As pessoas fotografadas, ou as suas famílias, ficariam felizes por a ver aqui.</span></label>
+        <label class="memory-check"><input type="checkbox" name="rights" value="yes" required> <span lang="en">I have the right to share this photo. </span><span lang="pt">Tenho o direito de partilhar esta fotografia.</span></label>
+        <label class="memory-check"><input type="checkbox" name="happy" value="yes" required> <span lang="en">The people pictured, or their families, would be happy to see it here. </span><span lang="pt">As pessoas fotografadas, ou as suas famílias, ficariam felizes por a ver aqui.</span></label>
         <p class="memory-form-status" id="memory-form-status" hidden></p>
-        <button class="btn btn-primary btn-huge" type="submit"><span class="btn-label"><span class="btn-en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></button>
+        <button class="btn btn-primary btn-huge" type="submit"><span class="btn-label"><span class="btn-en" lang="en">Tap here to share your memory</span><span class="btn-pt" lang="pt">Toque aqui para partilhar a sua memória</span></span></button>
       </form>
 
-      <p class="memory-privacy">Submissions are reviewed before posting. Contact information is kept privately and is never shown. To have a photo removed, email <a href="mailto:bjmhall@outlook.com">bjmhall@outlook.com</a>. <span lang="pt">As memórias são revistas antes de serem publicadas. Os contactos ficam guardados em privado e nunca aparecem. Para retirar uma fotografia, envie um email para bjmhall@outlook.com.</span></p>
-      <p class="memory-privacy">We count visits with GoatCounter, which uses no cookies and collects no personal data. <span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
+      <p class="memory-privacy"><span lang="en">Memories are reviewed before posting. To remove a photo, email <a href="mailto:bjmhall@outlook.com">bjmhall@outlook.com</a>.</span><span lang="pt">As memórias são revistas antes de serem publicadas. Para retirar uma fotografia, envie um email para bjmhall@outlook.com.</span></p>
+      <p class="memory-privacy"><span lang="en">We count visits with GoatCounter, which uses no cookies and collects no personal data. </span><span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
     </div>
   </section>
 </main>
@@ -102,7 +125,7 @@
   <div class="container">
     <div class="footer-bottom">
       <p>&copy; BJM Portuguese Hall &middot; Hayward, CA &middot; <a href="index.html">bjmhall.org</a></p>
-      <p class="footer-attrib"><a href="index.html#find-roots">Back to Roots</a> · <a href="index.html">Events</a></p>
+      <p class="footer-attrib"><a href="index.html#find-roots"><span lang="en">Back to Roots</span><span lang="pt">Voltar às Raízes</span></a> · <a href="index.html"><span lang="en">Events</span><span lang="pt">Eventos</span></a></p>
     </div>
   </div>
 </footer>
@@ -124,5 +147,6 @@
 <script src="js/memories-config.js"></script>
 <script src="js/memories.js"></script>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/language.js"></script>
 </body>
 </html>

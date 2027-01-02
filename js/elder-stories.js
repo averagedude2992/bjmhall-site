@@ -28,8 +28,8 @@
   function addCardHtml() {
     return '<a class="elder-card elder-card-add" href="memories.html#share-memory">' +
       '<span class="elder-add-icon" aria-hidden="true">+</span>' +
-      '<p class="elder-soon">Add your family story here <span lang="pt">Adicione aqui a história da sua família</span></p>' +
-      '<p class="elder-add-tap">Tap here to share a photo and a memory <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>' +
+      '<p class="elder-soon"><span lang="en">Add your family story here</span> <span lang="pt">Adicione aqui a história da sua família</span></p>' +
+      '<p class="elder-add-tap"><span lang="en">Tap here to share a photo and a memory</span> <span lang="pt">Toque aqui para partilhar uma fotografia e uma memória</span></p>' +
       "</a>";
   }
 
@@ -49,9 +49,9 @@
     return '<a class="elder-card elder-card-link" href="memories.html#memory-wall">' +
       (photo ? '<img class="elder-photo' + (henry ? " elder-photo-henry" : "") + '" src="' + escapeHtml(photo) + '" alt="' + escapeHtml(name) + '" loading="lazy">' : "") +
       '<h4 class="elder-name">' + escapeHtml(name) + "</h4>" +
-      (caption ? '<p class="elder-story">' + escapeHtml(caption) + "</p>" : "") +
+      (caption ? '<p class="elder-story" lang="en">' + escapeHtml(caption) + "</p>" : "") +
       (captionPt ? '<p class="elder-story" lang="pt">' + escapeHtml(captionPt) + "</p>" : "") +
-      '<p class="elder-shared">' + escapeHtml(sharedEn) + ' <span lang="pt">' + escapeHtml(sharedPt) + "</span></p>" +
+      '<p class="elder-shared"><span lang="en">' + escapeHtml(sharedEn) + '</span> <span lang="pt">' + escapeHtml(sharedPt) + "</span></p>" +
       "</a>";
   }
 

@@ -53,16 +53,16 @@
       card.innerHTML = photoHtml +
         (item.names ? '<h3 class="memory-names">' + escapeHtml(item.names) + "</h3>" : "") +
         (item.year ? '<p class="memory-year">' + escapeHtml(item.year) + "</p>" : "") +
-        (item.occasion ? '<p class="memory-occasion">' + escapeHtml(item.occasion) +
+        (item.occasion ? '<p class="memory-occasion"><span lang="en">' + escapeHtml(item.occasion) + "</span>" +
           (item.occasionPt ? ' <span lang="pt">' + escapeHtml(item.occasionPt) + "</span>" : "") + "</p>" : "") +
-        (item.memory ? '<p class="memory-text">' + escapeHtml(item.memory) + "</p>" : "") +
+        (item.memory ? '<p class="memory-text" lang="en">' + escapeHtml(item.memory) + "</p>" : "") +
         (item.memoryPt ? '<p class="memory-text" lang="pt">' + escapeHtml(item.memoryPt) + "</p>" : "") +
-        '<p class="memory-by">Shared by ' + escapeHtml(item.sharedBy || "a friend") +
-        ' <span lang="pt">Partilhado por ' + escapeHtml(item.sharedByPt || item.sharedBy || "um amigo") + "</span></p>";
+        '<p class="memory-by"><span lang="en">Shared by ' + escapeHtml(item.sharedBy || "a friend") +
+        '</span> <span lang="pt">Partilhado por ' + escapeHtml(item.sharedByPt || item.sharedBy || "um amigo") + "</span></p>";
       wall.appendChild(card);
     });
     if (!list.length) {
-      wall.innerHTML = '<p class="memory-none">No memories from that decade yet. <span lang="pt">Ainda não há memórias dessa década.</span></p>';
+      wall.innerHTML = '<p class="memory-none"><span lang="en">No memories from that decade yet.</span> <span lang="pt">Ainda não há memórias dessa década.</span></p>';
     }
   }
 
@@ -78,7 +78,7 @@
       return;
     }
     filters.hidden = false;
-    filters.innerHTML = '<button type="button" class="memory-filter is-on" data-decade="">All <span lang="pt">Todas</span></button>';
+    filters.innerHTML = '<button type="button" class="memory-filter is-on" data-decade=""><span lang="en">All</span> <span lang="pt">Todas</span></button>';
     decades.forEach(function (decade) {
       filters.innerHTML += '<button type="button" class="memory-filter" data-decade="' + escapeHtml(decade) + '">' + escapeHtml(decade) + "</button>";
     });
@@ -160,13 +160,13 @@
     var api = window.BJM_MEMORY_API;
     if (!api) {
       statusEl.hidden = false;
-      statusEl.textContent = "The memory form is not connected yet. Please email bjmhall@outlook.com. O formulário ainda não está ligado. Envie um email para bjmhall@outlook.com.";
+      statusEl.innerHTML = '<span lang="en">The memory form is not connected yet. Please email bjmhall@outlook.com.</span><span lang="pt">O formulário ainda não está ligado. Envie um email para bjmhall@outlook.com.</span>';
       return;
     }
     var photosInput = form.querySelector('input[name="photos"]');
     if (photosInput.files.length > 3) {
       statusEl.hidden = false;
-      statusEl.textContent = "Please choose no more than 3 photos. Escolha no máximo 3 fotografias.";
+      statusEl.innerHTML = '<span lang="en">Please choose no more than 3 photos.</span><span lang="pt">Escolha no máximo 3 fotografias.</span>';
       return;
     }
     var data = new FormData(form);
@@ -178,7 +178,7 @@
         button.disabled = false;
         if (!result.ok || !result.body.ok) {
           statusEl.hidden = false;
-          statusEl.textContent = (result.body && result.body.error) || "The memory could not be sent. Please try again.";
+          statusEl.textContent = (result.body && result.body.error) || (document.documentElement.lang === "pt" ? "Não foi possível enviar a memória. Tente outra vez." : "The memory could not be sent. Please try again.");
           return;
         }
         form.hidden = true;
@@ -188,7 +188,7 @@
       .catch(function () {
         button.disabled = false;
         statusEl.hidden = false;
-        statusEl.textContent = "The memory could not be sent. Please try again or email bjmhall@outlook.com.";
+        statusEl.textContent = document.documentElement.lang === "pt" ? "Não foi possível enviar a memória. Tente outra vez ou envie um email para bjmhall@outlook.com." : "The memory could not be sent. Please try again or email bjmhall@outlook.com.";
       });
   });
 })();

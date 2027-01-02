@@ -19,10 +19,28 @@
 <meta name="twitter:title" content="100 Years: Celebration, September 2022 – BJM Portuguese Hall">
 <meta name="twitter:image" content="https://bjmhall.org/images/og-bjm-sign.jpg">
 <link rel="icon" href="images/flag-pt.svg" type="image/svg+xml">
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("bjm-lang"); } catch (e) {}
+    if (q === "pt" || q === "en") lang = q;
+    else if (saved === "pt" || saved === "en") lang = saved;
+    else if (String(navigator.language || "").toLowerCase().indexOf("pt") === 0) lang = "pt";
+    if (q === "pt" || q === "en") {
+      try { localStorage.setItem("bjm-lang", lang); } catch (e) {}
+    }
+  } catch (e) {}
+  document.documentElement.classList.add("lang-" + lang);
+  document.documentElement.lang = lang;
+})();
+</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main"><span lang="en">Skip to main content</span><span lang="pt">Saltar para o conteúdo</span></a>
 <header class="site-header">
   <div class="header-inner">
     <div class="header-top">
@@ -30,14 +48,19 @@
         <span class="brand-flags"><img src="images/flag-pt.svg" alt="" width="36" height="24"><img src="images/flag-madeira.svg" alt="" width="36" height="24"><img src="images/flag-us.svg" alt="" width="36" height="24"></span>
         <span class="brand-name"><span class="brand-title"><span class="brand-line">BJM Portuguese</span> <span class="brand-line">Hall</span></span><small>Hayward, California</small></span>
       </a>
-      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> Call</a>
+    <button type="button" class="lang-switch" role="switch" aria-checked="false" aria-label="Language / Idioma">
+      <span class="lang-switch-label lang-switch-en">EN</span>
+      <span class="lang-switch-track" aria-hidden="true"><span class="lang-switch-knob"></span></span>
+      <span class="lang-switch-label lang-switch-pt">PT</span>
+    </button>
+      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> <span lang="en">Call</span><span lang="pt">Ligar</span></a>
     </div>
     <nav class="main-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html">Events</a></li>
-        <li><a href="index.html#find-roots">Roots</a></li>
-        <li><a href="rent.html">Rent the Hall</a></li>
-        <li><a href="join/">Join</a></li>
+        <li><a href="index.html"><span lang="en">Events</span><span lang="pt">Eventos</span></a></li>
+        <li><a href="index.html#find-roots"><span lang="en">Roots</span><span lang="pt">Raízes</span></a></li>
+        <li><a href="rent.html"><span lang="en">Rent the Hall</span><span lang="pt">Alugar</span></a></li>
+        <li><a href="join/"><span lang="en">Join</span><span lang="pt">Sócios</span></a></li>
       </ul>
     </nav>
   </div>
@@ -45,19 +68,19 @@
 <main id="main">
   <section class="centennial-page">
     <div class="container">
-      <p class="centennial-back"><a class="btn btn-secondary btn-huge" href="index.html#roots"><span class="btn-label"><span class="btn-en">Back to Our Roots</span><span class="btn-pt" lang="pt">Voltar às Nossas Raízes</span></span></a></p>
-      <h1>100 Years: Celebration, September 2022 <span class="h2-alt" lang="pt">100 Anos: Celebração, setembro de 2022</span></h1>
-      <p class="section-intro">Videos first, then all 76 photos. Tap a photo to see it larger.</p>
-      <p class="section-intro" lang="pt">Primeiro os vídeos, depois as 76 fotos. Toque numa foto para a ver maior.</p>
+      <p class="centennial-back"><a class="btn btn-secondary btn-huge" href="index.html#roots"><span class="btn-label"><span class="btn-en" lang="en">Back to Our Roots</span><span class="btn-pt" lang="pt">Voltar às Nossas Raízes</span></span></a></p>
+      <h1><span lang="en">100 Years: Celebration, September 2022 </span><span class="h2-alt" lang="pt">100 Anos: Celebração, setembro de 2022</span></h1>
+      <p class="section-intro" lang="en">Videos first, then the photos. Tap a photo to see it larger.</p>
+      <p class="section-intro" lang="pt">Primeiro os vídeos, depois as fotos. Toque numa foto para a ver maior.</p>
 
-      <h2 id="centennial-videos">Videos <span class="h2-alt" lang="pt">Vídeos</span></h2>
+      <h2 id="centennial-videos"><span lang="en">Videos </span><span class="h2-alt" lang="pt">Vídeos</span></h2>
       <div class="centennial-videos">
         <figure class="centennial-video">
           <video controls preload="none" playsinline poster="assets/centennial/videos/poster/video-01.jpg" width="1280" height="720" title="Bar is stocked and loaded">
             <source src="assets/centennial/videos/video-01.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 1 of 16 <span lang="pt">Vídeo 1 de 16</span></span>
+            <span class="centennial-video-num" lang="en"><span lang="en">Video 1 of 16 </span><span lang="pt">Vídeo 1 de 16</span></span>
             Bar is stocked and loaded · August 31, 2022 · 0:22
             <span lang="pt">O bar está abastecido e pronto · 31 de agosto de 2022 · 0:22</span>
           </figcaption>
@@ -67,7 +90,7 @@
             <source src="assets/centennial/videos/video-02.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 2 of 16 <span lang="pt">Vídeo 2 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 2 of 16 </span><span lang="pt">Vídeo 2 de 16</span></span>
             Preparations continue · September 1, 2022 · 0:14
             <span lang="pt">Os preparativos continuam · 1 de setembro de 2022 · 0:14</span>
           </figcaption>
@@ -77,7 +100,7 @@
             <source src="assets/centennial/videos/video-03.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 3 of 16 <span lang="pt">Vídeo 3 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 3 of 16 </span><span lang="pt">Vídeo 3 de 16</span></span>
             Warm bread with garlic butter · September 2, 2022 · 0:24
             <span lang="pt">Pão quente com manteiga de alho · 2 de setembro de 2022 · 0:24</span>
           </figcaption>
@@ -87,7 +110,7 @@
             <source src="assets/centennial/videos/video-04.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 4 of 16 <span lang="pt">Vídeo 4 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 4 of 16 </span><span lang="pt">Vídeo 4 de 16</span></span>
             Night 1 of our next 100 years · September 2, 2022 · 1:02
             <span lang="pt">Noite 1 dos nossos próximos 100 anos · 2 de setembro de 2022 · 1:02</span>
           </figcaption>
@@ -97,7 +120,7 @@
             <source src="assets/centennial/videos/video-05.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 5 of 16 <span lang="pt">Vídeo 5 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 5 of 16 </span><span lang="pt">Vídeo 5 de 16</span></span>
             Day 2 of our next 100 years · September 4, 2022 · 0:48
             <span lang="pt">Dia 2 dos nossos próximos 100 anos · 4 de setembro de 2022 · 0:48</span>
           </figcaption>
@@ -107,7 +130,7 @@
             <source src="assets/centennial/videos/video-06.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 6 of 16 <span lang="pt">Vídeo 6 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 6 of 16 </span><span lang="pt">Vídeo 6 de 16</span></span>
             Day 3, conclusion · September 5, 2022 · 2:27
             <span lang="pt">Dia 3, conclusão · 5 de setembro de 2022 · 2:27</span>
           </figcaption>
@@ -117,7 +140,7 @@
             <source src="assets/centennial/videos/video-07.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 7 of 16 <span lang="pt">Vídeo 7 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 7 of 16 </span><span lang="pt">Vídeo 7 de 16</span></span>
             From the 2022 album · 1:31
             <span lang="pt">Do álbum de 2022 · 1:31</span>
           </figcaption>
@@ -127,7 +150,7 @@
             <source src="assets/centennial/videos/video-08.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 8 of 16 <span lang="pt">Vídeo 8 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 8 of 16 </span><span lang="pt">Vídeo 8 de 16</span></span>
             From the 2022 album · 1:11
             <span lang="pt">Do álbum de 2022 · 1:11</span>
           </figcaption>
@@ -137,7 +160,7 @@
             <source src="assets/centennial/videos/video-09.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 9 of 16 <span lang="pt">Vídeo 9 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 9 of 16 </span><span lang="pt">Vídeo 9 de 16</span></span>
             From the 2022 album · 0:53
             <span lang="pt">Do álbum de 2022 · 0:53</span>
           </figcaption>
@@ -147,7 +170,7 @@
             <source src="assets/centennial/videos/video-10.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 10 of 16 <span lang="pt">Vídeo 10 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 10 of 16 </span><span lang="pt">Vídeo 10 de 16</span></span>
             From the 2022 album · 0:15
             <span lang="pt">Do álbum de 2022 · 0:15</span>
           </figcaption>
@@ -157,7 +180,7 @@
             <source src="assets/centennial/videos/video-11.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 11 of 16 <span lang="pt">Vídeo 11 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 11 of 16 </span><span lang="pt">Vídeo 11 de 16</span></span>
             From the 2022 album · 2:32
             <span lang="pt">Do álbum de 2022 · 2:32</span>
           </figcaption>
@@ -167,7 +190,7 @@
             <source src="assets/centennial/videos/video-12.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 12 of 16 <span lang="pt">Vídeo 12 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 12 of 16 </span><span lang="pt">Vídeo 12 de 16</span></span>
             From the 2022 album · 0:10
             <span lang="pt">Do álbum de 2022 · 0:10</span>
           </figcaption>
@@ -177,7 +200,7 @@
             <source src="assets/centennial/videos/video-13.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 13 of 16 <span lang="pt">Vídeo 13 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 13 of 16 </span><span lang="pt">Vídeo 13 de 16</span></span>
             From the 2022 album · 0:12
             <span lang="pt">Do álbum de 2022 · 0:12</span>
           </figcaption>
@@ -187,7 +210,7 @@
             <source src="assets/centennial/videos/video-14.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 14 of 16 <span lang="pt">Vídeo 14 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 14 of 16 </span><span lang="pt">Vídeo 14 de 16</span></span>
             From the 2022 album · 0:13
             <span lang="pt">Do álbum de 2022 · 0:13</span>
           </figcaption>
@@ -197,7 +220,7 @@
             <source src="assets/centennial/videos/video-15.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 15 of 16 <span lang="pt">Vídeo 15 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 15 of 16 </span><span lang="pt">Vídeo 15 de 16</span></span>
             From the 2022 album · 0:06
             <span lang="pt">Do álbum de 2022 · 0:06</span>
           </figcaption>
@@ -207,15 +230,15 @@
             <source src="assets/centennial/videos/video-16.mp4" type="video/mp4">
           </video>
           <figcaption>
-            <span class="centennial-video-num">Video 16 of 16 <span lang="pt">Vídeo 16 de 16</span></span>
+            <span class="centennial-video-num"><span lang="en">Video 16 of 16 </span><span lang="pt">Vídeo 16 de 16</span></span>
             From the 2022 album · 0:12
             <span lang="pt">Do álbum de 2022 · 0:12</span>
           </figcaption>
         </figure>
       </div>
 
-      <h2 id="centennial-photos">Photos <span class="h2-alt" lang="pt">Fotos</span></h2>
-      <p class="centennial-hint">Tap a photo to open it. Use the arrows, or swipe, to see the next one. <span lang="pt">Toque numa foto para a abrir. Use as setas, ou deslize, para ver a seguinte.</span></p>
+      <h2 id="centennial-photos"><span lang="en">Photos </span><span class="h2-alt" lang="pt">Fotos</span></h2>
+      <p class="centennial-hint"><span lang="en">Tap a photo to open it.</span><span lang="pt">Toque numa foto para a abrir.</span></p>
       <div class="centennial-thumbs">
           <button type="button" class="centennial-thumb" data-photo-index="0" aria-label="Open photo 1 of 76. Abrir a foto 1 de 76."><img src="assets/centennial/photos/thumb/photo-01.jpg" width="400" height="400" alt="" loading="lazy" decoding="async"></button>
           <button type="button" class="centennial-thumb" data-photo-index="1" aria-label="Open photo 2 of 76. Abrir a foto 2 de 76."><img src="assets/centennial/photos/thumb/photo-02.jpg" width="400" height="400" alt="" loading="lazy" decoding="async"></button>
@@ -294,8 +317,8 @@
           <button type="button" class="centennial-thumb" data-photo-index="74" aria-label="Open photo 75 of 76. Abrir a foto 75 de 76."><img src="assets/centennial/photos/thumb/photo-75.jpg" width="400" height="400" alt="" loading="lazy" decoding="async"></button>
           <button type="button" class="centennial-thumb" data-photo-index="75" aria-label="Open photo 76 of 76. Abrir a foto 76 de 76."><img src="assets/centennial/photos/thumb/photo-76.jpg" width="400" height="400" alt="" loading="lazy" decoding="async"></button>
       </div>
-      <p class="centennial-credit">Photos and videos from the Bom Jesus Milagroso Hall Facebook album, September 2022. <span lang="pt">Fotos e vídeos do álbum do Facebook do Salão Bom Jesus Milagroso, setembro de 2022.</span></p>
-      <p class="centennial-back"><a class="btn btn-secondary btn-huge" href="index.html#roots"><span class="btn-label"><span class="btn-en">Back to Our Roots</span><span class="btn-pt" lang="pt">Voltar às Nossas Raízes</span></span></a></p>
+      <p class="centennial-credit"><span lang="en">Photos and videos from the Bom Jesus Milagroso Hall Facebook album, September 2022. </span><span lang="pt">Fotos e vídeos do álbum do Facebook do Salão Bom Jesus Milagroso, setembro de 2022.</span></p>
+      <p class="centennial-back"><a class="btn btn-secondary btn-huge" href="index.html#roots"><span class="btn-label"><span class="btn-en" lang="en">Back to Our Roots</span><span class="btn-pt" lang="pt">Voltar às Nossas Raízes</span></span></a></p>
     </div>
   </section>
 </main>
@@ -305,24 +328,24 @@
       <div>
         <h2>BJM Portuguese Hall</h2>
         <p>21160 Ocean View Dr<br>Hayward, CA 94541</p>
-        <p><a class="btn btn-footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> Get directions</a></p>
+        <p><a class="btn btn-footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> <span lang="en">Get directions</span><span lang="pt">Como chegar</span></a></p>
       </div>
       <div>
-        <h2>Contact</h2>
+        <h2><span lang="en">Contact</span><span lang="pt">Contacto</span></h2>
         <p><a class="btn btn-footer" href="tel:+15105814034"><span aria-hidden="true">📞</span> (510) 581-4034</a></p>
         <p><a class="btn btn-footer" href="mailto:bjmhall@outlook.com"><span aria-hidden="true">✉️</span> bjmhall@outlook.com</a></p>
       </div>
       <div>
-        <h2>Follow us</h2>
+        <h2><span lang="en">Follow us</span><span lang="pt">Siga-nos</span></h2>
         <p><a class="btn btn-footer" href="https://www.instagram.com/bomjesusmilagroso" target="_blank" rel="noopener"><span aria-hidden="true">📷</span> Instagram @BomJesusMilagroso</a></p>
         <p><a class="btn btn-footer" href="https://www.facebook.com/BomJesusMilagroso" target="_blank" rel="noopener"><span aria-hidden="true">👍</span> Facebook @BomJesusMilagroso</a></p>
-        <p class="small-print footer-note"><strong>BJM</strong> = <span lang="pt">Irmandade do Bom Jesus Milagroso</span>. Madeiran Portuguese American, and proud to be part of Hayward. <em lang="pt">Todos são bem-vindos.</em></p>
+        <p class="small-print footer-note"><strong>BJM</strong> = <span class="pt-keep" lang="pt">Irmandade do Bom Jesus Milagroso</span>. <span lang="en">Madeiran Portuguese American, and proud to be part of Hayward.</span><span lang="pt">Portugueses madeirenses americanos, com orgulho em Hayward.</span></p>
       </div>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span id="year">2026</span> BJM Portuguese Hall &middot; Hayward, CA &middot; bjmhall.org</p>
       <p class="footer-attrib">Madeira municipality flags via <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
-      <p class="footer-attrib">We count visits with GoatCounter, which uses no cookies and collects no personal data. <span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
+      <p class="footer-attrib"><span lang="en">We count visits with GoatCounter, which uses no cookies and collects no personal data. </span><span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
     </div>
   </div>
 </footer>
@@ -344,5 +367,6 @@
 <script type="application/json" id="centennial-photo-data">[{"full":"assets/centennial/photos/full/photo-01.jpg","thumb":"assets/centennial/photos/thumb/photo-01.jpg","width":1600,"height":1066,"n":1},{"full":"assets/centennial/photos/full/photo-02.jpg","thumb":"assets/centennial/photos/thumb/photo-02.jpg","width":1600,"height":1066,"n":2},{"full":"assets/centennial/photos/full/photo-03.jpg","thumb":"assets/centennial/photos/thumb/photo-03.jpg","width":1600,"height":1200,"n":3},{"full":"assets/centennial/photos/full/photo-04.jpg","thumb":"assets/centennial/photos/thumb/photo-04.jpg","width":1600,"height":1056,"n":4},{"full":"assets/centennial/photos/full/photo-05.jpg","thumb":"assets/centennial/photos/thumb/photo-05.jpg","width":1600,"height":1066,"n":5},{"full":"assets/centennial/photos/full/photo-06.jpg","thumb":"assets/centennial/photos/thumb/photo-06.jpg","width":1600,"height":1016,"n":6},{"full":"assets/centennial/photos/full/photo-07.jpg","thumb":"assets/centennial/photos/thumb/photo-07.jpg","width":1600,"height":1066,"n":7},{"full":"assets/centennial/photos/full/photo-08.jpg","thumb":"assets/centennial/photos/thumb/photo-08.jpg","width":1600,"height":1200,"n":8},{"full":"assets/centennial/photos/full/photo-09.jpg","thumb":"assets/centennial/photos/thumb/photo-09.jpg","width":1600,"height":1200,"n":9},{"full":"assets/centennial/photos/full/photo-10.jpg","thumb":"assets/centennial/photos/thumb/photo-10.jpg","width":1600,"height":1200,"n":10},{"full":"assets/centennial/photos/full/photo-11.jpg","thumb":"assets/centennial/photos/thumb/photo-11.jpg","width":1600,"height":1066,"n":11},{"full":"assets/centennial/photos/full/photo-12.jpg","thumb":"assets/centennial/photos/thumb/photo-12.jpg","width":1600,"height":1200,"n":12},{"full":"assets/centennial/photos/full/photo-13.jpg","thumb":"assets/centennial/photos/thumb/photo-13.jpg","width":1200,"height":1600,"n":13},{"full":"assets/centennial/photos/full/photo-14.jpg","thumb":"assets/centennial/photos/thumb/photo-14.jpg","width":1600,"height":1200,"n":14},{"full":"assets/centennial/photos/full/photo-15.jpg","thumb":"assets/centennial/photos/thumb/photo-15.jpg","width":1600,"height":1200,"n":15},{"full":"assets/centennial/photos/full/photo-16.jpg","thumb":"assets/centennial/photos/thumb/photo-16.jpg","width":1600,"height":1200,"n":16},{"full":"assets/centennial/photos/full/photo-17.jpg","thumb":"assets/centennial/photos/thumb/photo-17.jpg","width":1600,"height":1200,"n":17},{"full":"assets/centennial/photos/full/photo-18.jpg","thumb":"assets/centennial/photos/thumb/photo-18.jpg","width":1600,"height":1200,"n":18},{"full":"assets/centennial/photos/full/photo-19.jpg","thumb":"assets/centennial/photos/thumb/photo-19.jpg","width":1600,"height":1200,"n":19},{"full":"assets/centennial/photos/full/photo-20.jpg","thumb":"assets/centennial/photos/thumb/photo-20.jpg","width":1600,"height":1200,"n":20},{"full":"assets/centennial/photos/full/photo-21.jpg","thumb":"assets/centennial/photos/thumb/photo-21.jpg","width":1600,"height":1200,"n":21},{"full":"assets/centennial/photos/full/photo-22.jpg","thumb":"assets/centennial/photos/thumb/photo-22.jpg","width":1600,"height":1200,"n":22},{"full":"assets/centennial/photos/full/photo-23.jpg","thumb":"assets/centennial/photos/thumb/photo-23.jpg","width":1600,"height":1200,"n":23},{"full":"assets/centennial/photos/full/photo-24.jpg","thumb":"assets/centennial/photos/thumb/photo-24.jpg","width":1600,"height":1200,"n":24},{"full":"assets/centennial/photos/full/photo-25.jpg","thumb":"assets/centennial/photos/thumb/photo-25.jpg","width":1600,"height":1200,"n":25},{"full":"assets/centennial/photos/full/photo-26.jpg","thumb":"assets/centennial/photos/thumb/photo-26.jpg","width":1600,"height":1200,"n":26},{"full":"assets/centennial/photos/full/photo-27.jpg","thumb":"assets/centennial/photos/thumb/photo-27.jpg","width":1600,"height":1200,"n":27},{"full":"assets/centennial/photos/full/photo-28.jpg","thumb":"assets/centennial/photos/thumb/photo-28.jpg","width":1200,"height":1600,"n":28},{"full":"assets/centennial/photos/full/photo-29.jpg","thumb":"assets/centennial/photos/thumb/photo-29.jpg","width":1600,"height":1200,"n":29},{"full":"assets/centennial/photos/full/photo-30.jpg","thumb":"assets/centennial/photos/thumb/photo-30.jpg","width":1200,"height":1600,"n":30},{"full":"assets/centennial/photos/full/photo-31.jpg","thumb":"assets/centennial/photos/thumb/photo-31.jpg","width":1600,"height":1200,"n":31},{"full":"assets/centennial/photos/full/photo-32.jpg","thumb":"assets/centennial/photos/thumb/photo-32.jpg","width":1200,"height":1600,"n":32},{"full":"assets/centennial/photos/full/photo-33.jpg","thumb":"assets/centennial/photos/thumb/photo-33.jpg","width":1600,"height":1066,"n":33},{"full":"assets/centennial/photos/full/photo-34.jpg","thumb":"assets/centennial/photos/thumb/photo-34.jpg","width":1600,"height":1200,"n":34},{"full":"assets/centennial/photos/full/photo-35.jpg","thumb":"assets/centennial/photos/thumb/photo-35.jpg","width":1066,"height":1600,"n":35},{"full":"assets/centennial/photos/full/photo-36.jpg","thumb":"assets/centennial/photos/thumb/photo-36.jpg","width":1066,"height":1600,"n":36},{"full":"assets/centennial/photos/full/photo-37.jpg","thumb":"assets/centennial/photos/thumb/photo-37.jpg","width":1600,"height":1200,"n":37},{"full":"assets/centennial/photos/full/photo-38.jpg","thumb":"assets/centennial/photos/thumb/photo-38.jpg","width":1600,"height":1200,"n":38},{"full":"assets/centennial/photos/full/photo-39.jpg","thumb":"assets/centennial/photos/thumb/photo-39.jpg","width":1600,"height":1066,"n":39},{"full":"assets/centennial/photos/full/photo-40.jpg","thumb":"assets/centennial/photos/thumb/photo-40.jpg","width":1112,"height":1600,"n":40},{"full":"assets/centennial/photos/full/photo-41.jpg","thumb":"assets/centennial/photos/thumb/photo-41.jpg","width":1600,"height":1066,"n":41},{"full":"assets/centennial/photos/full/photo-42.jpg","thumb":"assets/centennial/photos/thumb/photo-42.jpg","width":1600,"height":1066,"n":42},{"full":"assets/centennial/photos/full/photo-43.jpg","thumb":"assets/centennial/photos/thumb/photo-43.jpg","width":1600,"height":1066,"n":43},{"full":"assets/centennial/photos/full/photo-44.jpg","thumb":"assets/centennial/photos/thumb/photo-44.jpg","width":1600,"height":1066,"n":44},{"full":"assets/centennial/photos/full/photo-45.jpg","thumb":"assets/centennial/photos/thumb/photo-45.jpg","width":1600,"height":1066,"n":45},{"full":"assets/centennial/photos/full/photo-46.jpg","thumb":"assets/centennial/photos/thumb/photo-46.jpg","width":1066,"height":1600,"n":46},{"full":"assets/centennial/photos/full/photo-47.jpg","thumb":"assets/centennial/photos/thumb/photo-47.jpg","width":1066,"height":1600,"n":47},{"full":"assets/centennial/photos/full/photo-48.jpg","thumb":"assets/centennial/photos/thumb/photo-48.jpg","width":1066,"height":1600,"n":48},{"full":"assets/centennial/photos/full/photo-49.jpg","thumb":"assets/centennial/photos/thumb/photo-49.jpg","width":1600,"height":1066,"n":49},{"full":"assets/centennial/photos/full/photo-50.jpg","thumb":"assets/centennial/photos/thumb/photo-50.jpg","width":1600,"height":1066,"n":50},{"full":"assets/centennial/photos/full/photo-51.jpg","thumb":"assets/centennial/photos/thumb/photo-51.jpg","width":1600,"height":1020,"n":51},{"full":"assets/centennial/photos/full/photo-52.jpg","thumb":"assets/centennial/photos/thumb/photo-52.jpg","width":1600,"height":1130,"n":52},{"full":"assets/centennial/photos/full/photo-53.jpg","thumb":"assets/centennial/photos/thumb/photo-53.jpg","width":1600,"height":1376,"n":53},{"full":"assets/centennial/photos/full/photo-54.jpg","thumb":"assets/centennial/photos/thumb/photo-54.jpg","width":1200,"height":1600,"n":54},{"full":"assets/centennial/photos/full/photo-55.jpg","thumb":"assets/centennial/photos/thumb/photo-55.jpg","width":1600,"height":1066,"n":55},{"full":"assets/centennial/photos/full/photo-56.jpg","thumb":"assets/centennial/photos/thumb/photo-56.jpg","width":1600,"height":1066,"n":56},{"full":"assets/centennial/photos/full/photo-57.jpg","thumb":"assets/centennial/photos/thumb/photo-57.jpg","width":1600,"height":1066,"n":57},{"full":"assets/centennial/photos/full/photo-58.jpg","thumb":"assets/centennial/photos/thumb/photo-58.jpg","width":1600,"height":985,"n":58},{"full":"assets/centennial/photos/full/photo-59.jpg","thumb":"assets/centennial/photos/thumb/photo-59.jpg","width":1600,"height":963,"n":59},{"full":"assets/centennial/photos/full/photo-60.jpg","thumb":"assets/centennial/photos/thumb/photo-60.jpg","width":1600,"height":970,"n":60},{"full":"assets/centennial/photos/full/photo-61.jpg","thumb":"assets/centennial/photos/thumb/photo-61.jpg","width":1600,"height":1188,"n":61},{"full":"assets/centennial/photos/full/photo-62.jpg","thumb":"assets/centennial/photos/thumb/photo-62.jpg","width":1600,"height":1295,"n":62},{"full":"assets/centennial/photos/full/photo-63.jpg","thumb":"assets/centennial/photos/thumb/photo-63.jpg","width":1600,"height":1128,"n":63},{"full":"assets/centennial/photos/full/photo-64.jpg","thumb":"assets/centennial/photos/thumb/photo-64.jpg","width":1600,"height":1052,"n":64},{"full":"assets/centennial/photos/full/photo-65.jpg","thumb":"assets/centennial/photos/thumb/photo-65.jpg","width":1066,"height":1600,"n":65},{"full":"assets/centennial/photos/full/photo-66.jpg","thumb":"assets/centennial/photos/thumb/photo-66.jpg","width":1600,"height":1066,"n":66},{"full":"assets/centennial/photos/full/photo-67.jpg","thumb":"assets/centennial/photos/thumb/photo-67.jpg","width":1600,"height":1066,"n":67},{"full":"assets/centennial/photos/full/photo-68.jpg","thumb":"assets/centennial/photos/thumb/photo-68.jpg","width":1600,"height":1066,"n":68},{"full":"assets/centennial/photos/full/photo-69.jpg","thumb":"assets/centennial/photos/thumb/photo-69.jpg","width":1600,"height":1377,"n":69},{"full":"assets/centennial/photos/full/photo-70.jpg","thumb":"assets/centennial/photos/thumb/photo-70.jpg","width":1600,"height":1066,"n":70},{"full":"assets/centennial/photos/full/photo-71.jpg","thumb":"assets/centennial/photos/thumb/photo-71.jpg","width":1600,"height":1066,"n":71},{"full":"assets/centennial/photos/full/photo-72.jpg","thumb":"assets/centennial/photos/thumb/photo-72.jpg","width":1600,"height":1066,"n":72},{"full":"assets/centennial/photos/full/photo-73.jpg","thumb":"assets/centennial/photos/thumb/photo-73.jpg","width":1600,"height":1173,"n":73},{"full":"assets/centennial/photos/full/photo-74.jpg","thumb":"assets/centennial/photos/thumb/photo-74.jpg","width":1600,"height":1002,"n":74},{"full":"assets/centennial/photos/full/photo-75.jpg","thumb":"assets/centennial/photos/thumb/photo-75.jpg","width":1600,"height":1066,"n":75},{"full":"assets/centennial/photos/full/photo-76.jpg","thumb":"assets/centennial/photos/thumb/photo-76.jpg","width":1600,"height":1200,"n":76}]</script>
 <script src="js/centennial-gallery.js"></script>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/language.js"></script>
 </body>
 </html>

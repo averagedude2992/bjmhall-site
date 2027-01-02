@@ -19,10 +19,28 @@
 <meta name="twitter:title" content="Rent the BJM Portuguese Hall – Hayward, CA | Weddings, Quinceañeras, Parties">
 <meta name="twitter:image" content="https://bjmhall.org/images/og-bjm-sign.jpg">
 <link rel="icon" href="images/flag-pt.svg" type="image/svg+xml">
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("bjm-lang"); } catch (e) {}
+    if (q === "pt" || q === "en") lang = q;
+    else if (saved === "pt" || saved === "en") lang = saved;
+    else if (String(navigator.language || "").toLowerCase().indexOf("pt") === 0) lang = "pt";
+    if (q === "pt" || q === "en") {
+      try { localStorage.setItem("bjm-lang", lang); } catch (e) {}
+    }
+  } catch (e) {}
+  document.documentElement.classList.add("lang-" + lang);
+  document.documentElement.lang = lang;
+})();
+</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main"><span lang="en">Skip to main content</span><span lang="pt">Saltar para o conteúdo</span></a>
 <header class="site-header">
   <div class="header-inner">
     <div class="header-top">
@@ -30,14 +48,19 @@
         <span class="brand-flags"><img src="images/flag-pt.svg" alt="" width="36" height="24"><img src="images/flag-madeira.svg" alt="" width="36" height="24"><img src="images/flag-us.svg" alt="" width="36" height="24"></span>
         <span class="brand-name"><span class="brand-title"><span class="brand-line">BJM Portuguese</span> <span class="brand-line">Hall</span></span><small>Hayward, California</small></span>
       </a>
-      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> Call</a>
+    <button type="button" class="lang-switch" role="switch" aria-checked="false" aria-label="Language / Idioma">
+      <span class="lang-switch-label lang-switch-en">EN</span>
+      <span class="lang-switch-track" aria-hidden="true"><span class="lang-switch-knob"></span></span>
+      <span class="lang-switch-label lang-switch-pt">PT</span>
+    </button>
+      <a class="header-call" href="tel:+15105814034" aria-label="Call the BJM Portuguese Hall at (510) 581-4034"><span aria-hidden="true">📞</span> <span lang="en">Call</span><span lang="pt">Ligar</span></a>
     </div>
     <nav class="main-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html">Events</a></li>
-        <li><a href="index.html#find-roots">Roots</a></li>
-        <li><a href="rent.html" aria-current="page">Rent the Hall</a></li>
-        <li><a href="join/">Join</a></li>
+        <li><a href="index.html"><span lang="en">Events</span><span lang="pt">Eventos</span></a></li>
+        <li><a href="index.html#find-roots"><span lang="en">Roots</span><span lang="pt">Raízes</span></a></li>
+        <li><a href="rent.html" aria-current="page"><span lang="en">Rent the Hall</span><span lang="pt">Alugar</span></a></li>
+        <li><a href="join/"><span lang="en">Join</span><span lang="pt">Sócios</span></a></li>
       </ul>
     </nav>
   </div>
@@ -45,52 +68,52 @@
 <main id="main">
   <section id="rent" class="hero hero-photo" style="background-image:linear-gradient(135deg,rgba(2,63,33,.88) 0%,rgba(2,63,33,.78) 50%,rgba(124,11,19,.85) 100%),url('images/hall-12-stage.jpg')">
     <div class="container">
-      <p class="welcome"><span lang="pt">Celebre connosco</span> &middot; Celebrate with us</p>
-      <h1>Rent the BJM Portuguese Hall</h1>
-      <p class="lead">A welcoming hall in Hayward for your family's biggest days.</p>
+      <p class="welcome"><span lang="en">Celebrate with us</span><span lang="pt">Celebre connosco</span></p>
+      <h1><span lang="en">Rent the BJM Portuguese Hall</span><span lang="pt">Alugue o Salão Português BJM</span></h1>
+      <p class="lead"><span lang="en">A welcoming hall in Hayward for weddings, birthdays, and family gatherings.</span><span lang="pt">Um salão acolhedor em Hayward para casamentos, aniversários e festas de família.</span></p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#request">Request a date</a>
-        <a class="btn btn-secondary" href="#availability">Check dates</a>
-        <a class="btn btn-secondary" href="#photos">See photos</a>
+        <a class="btn btn-gold" href="#request"><span lang="en">Request a date</span><span lang="pt">Pedir uma data</span></a>
+        <a class="btn btn-secondary" href="#availability"><span lang="en">Check dates</span><span lang="pt">Ver datas</span></a>
+        <a class="btn btn-secondary" href="#photos"><span lang="en">See photos</span><span lang="pt">Ver fotos</span></a>
       </div>
     </div>
   </section>
   <div class="quick-actions container" aria-label="Call or get directions">
-    <a class="btn btn-call btn-stack" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Tap here <span class="btn-break">to call</span></span><span class="btn-pt" lang="pt">Toque aqui <span class="btn-break">para ligar</span></span></span><small class="btn-phone">(510) 581-4034</small></a>
-    <a class="btn btn-secondary btn-stack" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span><span aria-hidden="true">📍</span> Directions</span><small>Ocean View Dr</small></a>
+    <a class="btn btn-call btn-stack" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Tap here <span class="btn-break">to call</span></span><span class="btn-pt" lang="pt">Toque aqui <span class="btn-break">para ligar</span></span></span><small class="btn-phone">(510) 581-4034</small></a>
+    <a class="btn btn-secondary btn-stack" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span><span aria-hidden="true">📍</span> <span lang="en">Directions</span><span lang="pt">Direções</span></span><small>Ocean View Dr</small></a>
   </div>
 
   <section id="grounds" aria-labelledby="grounds-title">
     <div class="container">
       <div class="grounds-callout">
-        <p class="grounds-tag">Now at the hall <span lang="pt">Agora no salão</span></p>
-        <h2 id="grounds-title">Newly paved, ADA accessible &amp; fiber Wi-Fi <span class="h2-alt" lang="pt">Pavimento novo, acessível (ADA) e Wi-Fi de fibra</span></h2>
+        <p class="grounds-tag"><span lang="en">Now at the hall </span><span lang="pt">Agora no salão</span></p>
+        <h2 id="grounds-title"><span lang="en">Newly paved, ADA accessible &amp; fiber Wi-Fi </span><span class="h2-alt" lang="pt">Pavimento novo, acessível (ADA) e Wi-Fi de fibra</span></h2>
         <ul class="grounds-list">
           <li>
             <span class="grounds-icon" aria-hidden="true">🅿️</span>
             <div>
-              <strong>Newly paved parking</strong>
+              <strong><span lang="en">Newly paved parking</span><span lang="pt">Estacionamento recém-pavimentado</span></strong>
               <span class="grounds-pt" lang="pt">Estacionamento recém-pavimentado</span>
-              <p>The grounds and parking lot have new pavement.</p>
+              <p lang="en">The grounds and parking lot have new pavement.</p>
               <p lang="pt">O recinto e o estacionamento têm pavimento novo.</p>
             </div>
           </li>
           <li>
             <span class="grounds-icon" aria-hidden="true">♿</span>
             <div>
-              <strong>ADA accessible</strong>
+              <strong><span lang="en">ADA accessible</span><span lang="pt">Acessível (ADA)</span></strong>
               <span class="grounds-pt" lang="pt">Acessível (ADA)</span>
-              <p>The property is ADA accessible.</p>
+              <p lang="en">The property is ADA accessible.</p>
               <p lang="pt">O espaço é acessível (ADA).</p>
             </div>
           </li>
           <li>
             <span class="grounds-icon" aria-hidden="true">📶</span>
             <div>
-              <strong>Free high-speed fiber Wi-Fi</strong>
+              <strong><span lang="en">Free high-speed fiber Wi-Fi</span><span lang="pt">Wi-Fi gratuito de fibra</span></strong>
               <span class="grounds-pt" lang="pt">Wi-Fi gratuito de fibra de alta velocidade</span>
-              <p>Fast, reliable internet for streaming, DJs, slideshows, and live video.</p>
-              <p lang="pt">Internet rápida e fiável para streaming, DJs, apresentações e vídeo ao vivo.</p>
+              <p lang="en">Fast internet for streaming, DJs, and slideshows.</p>
+              <p lang="pt">Internet rápida para streaming, DJs e apresentações.</p>
             </div>
           </li>
         </ul>
@@ -100,22 +123,22 @@
 
   <section id="types">
     <div class="container">
-      <h2>Perfect for</h2>
+      <h2><span lang="en">Perfect for</span><span lang="pt">Ideal para</span></h2>
       <ul class="type-grid">
-        <li><span class="icon" aria-hidden="true">💍</span><strong>Weddings</strong><span class="alt" lang="pt">Casamentos</span></li>
-        <li><span class="icon" aria-hidden="true">🎂</span><strong>Birthdays</strong><span class="alt" lang="pt">Aniversários</span></li>
-        <li><span class="icon" aria-hidden="true">👑</span><strong>Quinceañeras</strong></li>
-        <li><span class="icon" aria-hidden="true">🍽️</span><strong>Receptions</strong><span class="alt" lang="pt">Receções</span></li>
-        <li><span class="icon" aria-hidden="true">⛪</span><strong>Church Services</strong></li>
-        <li><span class="icon" aria-hidden="true">🥂</span><strong>Anniversaries</strong></li>
+        <li><span class="icon" aria-hidden="true">💍</span><strong><span lang="en">Weddings</span><span lang="pt">Casamentos</span></strong></li>
+        <li><span class="icon" aria-hidden="true">🎂</span><strong><span lang="en">Birthdays</span><span lang="pt">Aniversários</span></strong></li>
+        <li><span class="icon" aria-hidden="true">👑</span><strong><span lang="en">Quinceañeras</span><span lang="pt">Quinceañeras</span></strong></li>
+        <li><span class="icon" aria-hidden="true">🍽️</span><strong><span lang="en">Receptions</span><span lang="pt">Receções</span></strong></li>
+        <li><span class="icon" aria-hidden="true">⛪</span><strong><span lang="en">Church Services</span><span lang="pt">Cerimónias religiosas</span></strong></li>
+        <li><span class="icon" aria-hidden="true">🥂</span><strong><span lang="en">Anniversaries</span><span lang="pt">Aniversários de casamento</span></strong></li>
       </ul>
     </div>
   </section>
 
   <section id="photos" class="section-alt">
     <div class="container">
-      <h2>Photos of the Hall</h2>
-      <p class="section-intro">A look inside and around the BJM Portuguese Hall.</p>
+      <h2><span lang="en">Photos of the Hall</span><span lang="pt">Fotos do salão</span></h2>
+      <p class="section-intro"><span lang="en">Inside and around the hall.</span><span lang="pt">O interior e os arredores do salão.</span></p>
       <!-- PHOTOS: files live in images/ as hall-NN-name.jpg (resized to max 1600px).
            To add or swap one, copy a JPG into images/ and add/edit a <figure> below (src, alt text, caption).
            The grid adjusts automatically. -->
@@ -124,102 +147,99 @@
           <video controls playsinline muted preload="metadata" poster="images/flythrough-poster.jpg" width="1024" height="768" title="Fly-through tour of the hall">
             <source src="assets/flythrough.mp4" type="video/mp4">
           </video>
-          <figcaption>Fly-through tour of the hall <span lang="pt">Visita virtual do salão</span></figcaption>
+          <figcaption><span lang="en">Fly-through tour of the hall </span><span lang="pt">Visita virtual do salão</span></figcaption>
         </figure>
-        <figure><img src="images/hall-02-bar.jpg" alt="The hall's bar with refrigerated drink cases" loading="lazy" width="800" height="600"><figcaption>Bar</figcaption></figure>
-        <figure><img src="images/hall-06-kitchen-counter.jpg" alt="The hall's bar and service counter, with a wood bar top, glass-door refrigerators, and a TV / Bar e balcão com frigoríficos de porta de vidro e uma televisão" loading="lazy" width="800" height="600"><figcaption>Bar &amp; service counter <span lang="pt">Bar e balcão</span></figcaption></figure>
-        <figure><img src="images/hall-01-main-hall.jpg" alt="The main hall set for a banquet, with chandeliers and round tables" loading="lazy" width="800" height="600"><figcaption>Main hall</figcaption></figure>
-        <figure><img src="images/hall-04-entrance-parking.jpg" alt="Wide view of the entrance gate and the newly paved parking lot" loading="lazy" width="800" height="600"><figcaption>Entrance &amp; newly paved parking <span lang="pt">Entrada e estacionamento recém-pavimentado</span></figcaption></figure>
-        <figure><img src="images/hall-07-aerial-view.jpg" alt="Aerial view of the hall and its parking lot" loading="lazy" width="800" height="600"><figcaption>Aerial view</figcaption></figure>
-        <figure><img src="images/hall-12-stage.jpg" alt="Stage with sound speakers and a drum set" loading="lazy" width="800" height="600"><figcaption>Stage</figcaption></figure>
-        <figure><img src="images/hall-13-outdoor-patio.jpg" alt="Covered outdoor patio with tables under a canopy" loading="lazy" width="800" height="600"><figcaption>Outdoor patio</figcaption></figure>
-        <figure><img src="images/hall-18-live-music.jpg" alt="Live music performance at the hall" loading="lazy" width="800" height="600"><figcaption>Live music</figcaption></figure>
-        <figure><img src="images/hall-19-bjm-sign.jpg" alt="The BJM sign with the flags of the United States, Madeira, and Portugal" loading="lazy" width="800" height="600"><figcaption>The BJM sign</figcaption></figure>
-        <figure><img src="images/hall-05-open-fire-grill.jpg" alt="Meat grilling over an open fire" loading="lazy" width="800" height="600"><figcaption>Open-fire grill</figcaption></figure>
-        <figure><img src="images/hall-11-festa-decoration.jpg" alt="Fruit decoration hanging from a tree at a festa" loading="lazy" width="800" height="600"><figcaption>Festa decoration</figcaption></figure>
+        <figure><img src="images/hall-02-bar.jpg" alt="The hall's bar with refrigerated drink cases" loading="lazy" width="800" height="600"><figcaption><span lang="en">Bar</span><span lang="pt">Bar</span></figcaption></figure>
+        <figure><img src="images/hall-06-kitchen-counter.jpg" alt="The hall's bar and service counter, with a wood bar top, glass-door refrigerators, and a TV / Bar e balcão com frigoríficos de porta de vidro e uma televisão" loading="lazy" width="800" height="600"><figcaption><span lang="en">Bar &amp; service counter </span><span lang="pt">Bar e balcão</span></figcaption></figure>
+        <figure><img src="images/hall-01-main-hall.jpg" alt="The main hall set for a banquet, with chandeliers and round tables" loading="lazy" width="800" height="600"><figcaption><span lang="en">Main hall</span><span lang="pt">Salão principal</span></figcaption></figure>
+        <figure><img src="images/hall-04-entrance-parking.jpg" alt="Wide view of the entrance gate and the newly paved parking lot" loading="lazy" width="800" height="600"><figcaption><span lang="en">Entrance &amp; newly paved parking </span><span lang="pt">Entrada e estacionamento recém-pavimentado</span></figcaption></figure>
+        <figure><img src="images/hall-07-aerial-view.jpg" alt="Aerial view of the hall and its parking lot" loading="lazy" width="800" height="600"><figcaption><span lang="en">Aerial view</span><span lang="pt">Vista aérea</span></figcaption></figure>
+        <figure><img src="images/hall-12-stage.jpg" alt="Stage with sound speakers and a drum set" loading="lazy" width="800" height="600"><figcaption><span lang="en">Stage</span><span lang="pt">Palco</span></figcaption></figure>
+        <figure><img src="images/hall-13-outdoor-patio.jpg" alt="Covered outdoor patio with tables under a canopy" loading="lazy" width="800" height="600"><figcaption><span lang="en">Outdoor patio</span><span lang="pt">Pátio exterior</span></figcaption></figure>
+        <figure><img src="images/hall-18-live-music.jpg" alt="Live music performance at the hall" loading="lazy" width="800" height="600"><figcaption><span lang="en">Live music</span><span lang="pt">Música ao vivo</span></figcaption></figure>
+        <figure><img src="images/hall-19-bjm-sign.jpg" alt="The BJM sign with the flags of the United States, Madeira, and Portugal" loading="lazy" width="800" height="600"><figcaption><span lang="en">The BJM sign</span><span lang="pt">O letreiro do BJM</span></figcaption></figure>
+        <figure><img src="images/hall-05-open-fire-grill.jpg" alt="Meat grilling over an open fire" loading="lazy" width="800" height="600"><figcaption><span lang="en">Open-fire grill</span><span lang="pt">Grelhador a lenha</span></figcaption></figure>
+        <figure><img src="images/hall-11-festa-decoration.jpg" alt="Fruit decoration hanging from a tree at a festa" loading="lazy" width="800" height="600"><figcaption><span lang="en">Festa decoration</span><span lang="pt">Decoração da festa</span></figcaption></figure>
       </div>
     </div>
   </section>
 
   <section id="details">
     <div class="container">
-      <h2>Hall Details <span class="h2-alt" lang="pt">Detalhes</span></h2>
+      <h2><span lang="en">Hall Details </span><span class="h2-alt" lang="pt">Detalhes</span></h2>
 
       <div class="card rates-card">
-        <h3>Rates <span class="h2-alt" lang="pt">Preços</span></h3>
+        <h3><span lang="en">Rates </span><span class="h2-alt" lang="pt">Preços</span></h3>
         <ul class="rate-list">
           <li>
-            <p class="rate-when">Sunday through Friday</p>
+            <p class="rate-when" lang="en">Sunday through Friday</p>
             <p class="rate-alt" lang="pt">Domingo a sexta-feira</p>
             <p class="rate-price">$3,500</p>
-            <p class="rate-split">$800 deposit + $2,700 due before the event<span class="rate-alt-inline" lang="pt">Depósito de $800 + $2,700 antes do evento</span></p>
+            <p class="rate-split"><span lang="en">$800 deposit + $2,700 due before the event</span><span class="rate-alt-inline" lang="pt">Depósito de $800 + $2,700 antes do evento</span></p>
           </li>
           <li>
-            <p class="rate-when">Saturday</p>
+            <p class="rate-when" lang="en">Saturday</p>
             <p class="rate-alt" lang="pt">Sábado</p>
             <p class="rate-price">$4,000</p>
-            <p class="rate-split">$800 deposit + $3,200 due before the event<span class="rate-alt-inline" lang="pt">Depósito de $800 + $3,200 antes do evento</span></p>
+            <p class="rate-split"><span lang="en">$800 deposit + $3,200 due before the event</span><span class="rate-alt-inline" lang="pt">Depósito de $800 + $3,200 antes do evento</span></p>
           </li>
         </ul>
-        <p class="rate-deposit">The $800 deposit is due when your date is confirmed. <span class="rate-alt-inline" lang="pt">O depósito de $800 é pago quando a data for confirmada.</span></p>
-        <p class="rate-balance">The balance is due before your event.</p>
+        <p class="rate-deposit"><span lang="en">The $800 deposit is due when your date is confirmed. </span><span class="rate-alt-inline" lang="pt">O depósito de $800 é pago quando a data for confirmada.</span></p>
+        <p class="rate-balance"><span lang="en">The balance is due before your event.</span><span lang="pt">O restante é pago antes do evento.</span></p>
       </div>
 
       <div class="rental-info">
         <div class="card">
-          <h3>Ways to pay <span class="h2-alt" lang="pt">Formas de pagamento</span></h3>
+          <h3><span lang="en">Ways to pay </span><span class="h2-alt" lang="pt">Formas de pagamento</span></h3>
           <ul class="pay-list">
             <li>
-              <strong>Cash</strong>
-              <p class="pay-note" lang="pt">Dinheiro</p>
+              <strong><span lang="en">Cash</span><span lang="pt">Dinheiro</span></strong>
             </li>
             <li>
-              <strong>Check</strong>
-              <p class="pay-note">Payable to Bom Jesus Milagroso.</p>
-              <p class="pay-note" lang="pt">Cheque</p>
+              <strong><span lang="en">Check</span><span lang="pt">Cheque</span></strong>
+              <p class="pay-note"><span lang="en">Payable to Bom Jesus Milagroso.</span><span lang="pt">À ordem de Bom Jesus Milagroso.</span></p>
             </li>
             <li>
               <!-- ZELLE PLACEHOLDER: add hall Zelle email/phone -->
-              <strong>Zelle</strong> <span class="pay-free">(free)</span>
-              <p class="pay-note pay-soon">Zelle details coming soon</p>
+              <strong>Zelle</strong> <span class="pay-free"><span lang="en">(free)</span><span lang="pt">(gratuito)</span></span>
+              <p class="pay-note pay-soon"><span lang="en">Zelle details coming soon</span><span lang="pt">Dados do Zelle em breve</span></p>
             </li>
             <li>
-              <strong>Card</strong> through Square (coming soon)
-              <p class="pay-note" lang="pt">Cartão pela Square (em breve)</p>
-              <p class="pay-note">Card payments through Square add a processing fee of about 3% (around $100 on a $3,500 rental), paid by the renter. To avoid the fee, pay by Zelle, check, or cash.</p>
+              <strong><span lang="en">Card through Square (coming soon)</span><span lang="pt">Cartão pela Square (em breve)</span></strong>
+              <p class="pay-note" lang="en">Card payments through Square add a processing fee of about 3% (around $100 on a $3,500 rental), paid by the renter. To avoid the fee, pay by Zelle, check, or cash.</p>
               <p class="pay-note" lang="pt">Pagamentos com cartão pela Square têm uma taxa de cerca de 3% (cerca de $100 num aluguel de $3,500), paga pelo locatário. Para evitar a taxa, pague por Zelle, cheque ou dinheiro.</p>
             </li>
           </ul>
         </div>
         <div class="card">
-          <h3>How booking works <span class="h2-alt" lang="pt">Como reservar</span></h3>
+          <h3><span lang="en">How booking works </span><span class="h2-alt" lang="pt">Como reservar</span></h3>
           <ol class="booking-steps">
-            <li>Send the rental request form below.</li>
-            <li>We'll call or text you to confirm the date.</li>
-            <li><span>Sign the rental agreement and pay the $800 deposit to confirm your date. <span class="rate-alt-inline" lang="pt">Assine o contrato de aluguel e pague o depósito de $800 para confirmar a sua data.</span></span></li>
-            <li>Pay the balance before your event.</li>
+            <li><span lang="en">Send the rental request form below.</span><span lang="pt">Envie o formulário de pedido abaixo.</span></li>
+            <li><span lang="en">We'll call or text you to confirm the date.</span><span lang="pt">Ligamos ou enviamos uma mensagem para confirmar a data.</span></li>
+            <li><span lang="en">Sign the rental agreement and pay the $800 deposit to confirm your date.</span><span class="rate-alt-inline" lang="pt">Assine o contrato de aluguel e pague o depósito de $800 para confirmar a sua data.</span></li>
+            <li><span lang="en">Pay the balance before your event.</span><span lang="pt">Pague o restante antes do evento.</span></li>
           </ol>
-          <p><a class="btn btn-call btn-stack" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Prefer to call? Tap here</span><span class="btn-pt" lang="pt">Prefere ligar? Toque aqui</span></span><small class="btn-phone">(510) 581-4034</small></a></p>
+          <p><a class="btn btn-call btn-stack" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Prefer to call? Tap here</span><span class="btn-pt" lang="pt">Prefere ligar? Toque aqui</span></span><small class="btn-phone">(510) 581-4034</small></a></p>
         </div>
       </div>
 
       <div class="details-tbd">
-        <div class="card"><h3>Capacity</h3><p>Maximum capacity: 250 guests</p><p class="rate-alt" lang="pt">Capacidade máxima: 250 pessoas</p></div>
-        <div class="card"><h3>Included</h3><p>The rental fee includes security guards, round or cafeteria-style tables, chairs, and janitorial service.</p><p class="rate-alt" lang="pt">O aluguel inclui seguranças, mesas redondas ou retangulares (estilo cafeteria), cadeiras e serviço de limpeza.</p></div>
+        <div class="card"><h3><span lang="en">Capacity</span><span lang="pt">Capacidade</span></h3><p lang="en">Maximum capacity: 250 guests</p><p class="rate-alt" lang="pt">Capacidade máxima: 250 pessoas</p></div>
+        <div class="card"><h3><span lang="en">Included</span><span lang="pt">Incluído</span></h3><p lang="en">The rental fee includes security guards, round or cafeteria-style tables, chairs, and janitorial service.</p><p class="rate-alt" lang="pt">O aluguel inclui seguranças, mesas redondas ou retangulares (estilo cafeteria), cadeiras e serviço de limpeza.</p></div>
       </div>
     </div>
   </section>
 
   <section id="availability">
     <div class="container">
-      <h2>Check Availability <span class="h2-alt" lang="pt">Ver disponibilidade</span></h2>
-      <p class="section-intro">Dates marked booked are already taken. Dates shown as available still need to be confirmed by phone.</p>
+      <h2><span lang="en">Check Availability </span><span class="h2-alt" lang="pt">Ver disponibilidade</span></h2>
+      <p class="section-intro"><span lang="en">Booked dates are taken. Available dates still need a phone confirmation.</span><span lang="pt">As datas reservadas já estão ocupadas. As datas disponíveis ainda precisam de confirmação por telefone.</span></p>
       <div class="card avail-card">
         <div id="availability-calendar">
-          <p class="avail-status">Loading availability… <span lang="pt">A carregar disponibilidade…</span></p>
+          <p class="avail-status"><span lang="en">Loading availability… </span><span lang="pt">A carregar disponibilidade…</span></p>
         </div>
-        <p class="avail-note">Dates shown as available still need to be confirmed by phone. <span lang="pt">As datas indicadas como disponíveis ainda precisam de ser confirmadas por telefone.</span> Call <a class="avail-phone" href="tel:+15105814034">(510) 581-4034</a>.</p>
-        <p><a class="btn btn-gold" href="#request">Request a date</a></p>
+        <p class="avail-note"><span lang="en">Dates shown as available still need to be confirmed by phone. </span><span lang="pt">As datas indicadas como disponíveis ainda precisam de ser confirmadas por telefone.</span> <span lang="en">Call</span><span lang="pt">Ligue</span> <a class="avail-phone" href="tel:+15105814034">(510) 581-4034</a>.</p>
+        <p><a class="btn btn-gold" href="#request"><span lang="en">Request a date</span><span lang="pt">Pedir uma data</span></a></p>
       </div>
     </div>
   </section>
@@ -227,15 +247,15 @@
   <section id="request" class="section-alt">
     <div class="container two-col">
       <div>
-        <h2>Request a Date</h2>
-        <p class="section-intro">Fill out the short form and a member of the hall will contact you to talk about availability and pricing. This is a request only; your date is not reserved until we confirm with you.</p>
-        <p><a class="btn btn-call" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Prefer to talk?<br>Tap here to call <span class="btn-phone">(510) 581-4034</span></span><span class="btn-pt" lang="pt">Prefere falar?<br>Toque aqui para ligar para <span class="btn-phone">(510) 581-4034</span></span></span></a></p>
+        <h2><span lang="en">Request a Date</span><span lang="pt">Pedir uma data</span></h2>
+        <p class="section-intro"><span lang="en">Send the form and we will contact you. Your date is not reserved until we confirm it.</span><span lang="pt">Envie o formulário e entraremos em contacto. A data só fica reservada depois de a confirmarmos.</span></p>
+        <p><a class="btn btn-call" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Prefer to talk?<br>Tap here to call <span class="btn-phone">(510) 581-4034</span></span><span class="btn-pt" lang="pt">Prefere falar?<br>Toque aqui para ligar para <span class="btn-phone">(510) 581-4034</span></span></span></a></p>
       </div>
       <div class="card">
         <!-- MICROSOFT FORMS EMBED (Rental): see README > FORMS-SETUP. The button below is the fallback link to the same form. -->
         <div class="form-embed">
-          <a class="btn btn-primary btn-huge" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOENYTU9RWDAzQ0w1RTVJSUhCM05DTjRIWS4u" target="_blank" rel="noopener">Open the rental request form</a>
-          <p class="small-print form-embed-help">Opens the form full screen with bigger text. Or fill it in right here:</p>
+          <a class="btn btn-primary btn-huge" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOENYTU9RWDAzQ0w1RTVJSUhCM05DTjRIWS4u" target="_blank" rel="noopener"><span lang="en">Open the rental request form</span><span lang="pt">Abrir o formulário de aluguer</span></a>
+          <p class="small-print form-embed-help"><span lang="en">Opens full screen with bigger text.</span><span lang="pt">Abre em ecrã inteiro, com letra maior.</span></p>
           <iframe class="form-rental" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOENYTU9RWDAzQ0w1RTVJSUhCM05DTjRIWS4u&amp;embed=true" title="BJM Portuguese Hall rental request form" loading="lazy" allowfullscreen></iframe>
         </div>
       </div>
@@ -243,11 +263,11 @@
   </section>
   <section id="location">
     <div class="container">
-      <h2>Find Us <span class="h2-alt" lang="pt">Onde estamos</span></h2>
+      <h2><span lang="en">Find Us </span><span class="h2-alt" lang="pt">Onde estamos</span></h2>
       <p class="address-big">21160 Ocean View Dr<br>Hayward, CA 94541</p>
       <div class="quick-actions quick-actions-inline">
-        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> Get directions</a>
-        <a class="btn btn-call" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Tap here to call <span class="btn-phone">(510) 581-4034</span></span><span class="btn-pt" lang="pt">Toque aqui para ligar para <span class="btn-phone">(510) 581-4034</span></span></span></a>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> <span lang="en">Get directions</span><span lang="pt">Como chegar</span></a>
+        <a class="btn btn-call" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Tap here to call <span class="btn-phone">(510) 581-4034</span></span><span class="btn-pt" lang="pt">Toque aqui para ligar para <span class="btn-phone">(510) 581-4034</span></span></span></a>
       </div>
       <div class="map-embed">
         <iframe loading="lazy" src="https://maps.google.com/maps?q=21160%20Ocean%20View%20Dr%2C%20Hayward%2C%20CA%2094541&amp;z=15&amp;output=embed" title="Map showing BJM Portuguese Hall at 21160 Ocean View Dr, Hayward, CA" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
@@ -261,26 +281,27 @@
       <div>
         <h2>BJM Portuguese Hall</h2>
         <p>21160 Ocean View Dr<br>Hayward, CA 94541</p>
-        <p><a class="btn btn-footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> Get directions</a></p>
+        <p><a class="btn btn-footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=21160+Ocean+View+Dr,+Hayward,+CA+94541"><span aria-hidden="true">📍</span> <span lang="en">Get directions</span><span lang="pt">Como chegar</span></a></p>
       </div>
       <div>
-        <h2>Contact</h2>
+        <h2><span lang="en">Contact</span><span lang="pt">Contacto</span></h2>
         <p><a class="btn btn-footer" href="tel:+15105814034"><span aria-hidden="true">📞</span> (510) 581-4034</a></p>
         <p><a class="btn btn-footer" href="mailto:bjmhall@outlook.com"><span aria-hidden="true">✉️</span> bjmhall@outlook.com</a></p>
       </div>
       <div>
-        <h2>Follow us</h2>
+        <h2><span lang="en">Follow us</span><span lang="pt">Siga-nos</span></h2>
         <p><a class="btn btn-footer" href="https://www.instagram.com/bomjesusmilagroso" target="_blank" rel="noopener"><span aria-hidden="true">📷</span> Instagram @BomJesusMilagroso</a></p>
         <p><a class="btn btn-footer" href="https://www.facebook.com/BomJesusMilagroso" target="_blank" rel="noopener"><span aria-hidden="true">👍</span> Facebook @BomJesusMilagroso</a></p>
-        <p class="small-print footer-note"><strong>BJM</strong> = <span lang="pt">Irmandade do Bom Jesus Milagroso</span>. Madeiran Portuguese American, and proud to be part of Hayward. <em lang="pt">Todos são bem-vindos.</em></p>
+        <p class="small-print footer-note"><strong>BJM</strong> = <span class="pt-keep" lang="pt">Irmandade do Bom Jesus Milagroso</span>. <span lang="en">Madeiran Portuguese American, and proud to be part of Hayward.</span><span lang="pt">Portugueses madeirenses americanos, com orgulho em Hayward.</span></p>
       </div>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span id="year">2026</span> BJM Portuguese Hall &middot; Hayward, CA &middot; bjmhall.org</p>
-      <p class="footer-attrib">We count visits with GoatCounter, which uses no cookies and collects no personal data. <span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
+      <p class="footer-attrib"><span lang="en">We count visits with GoatCounter, which uses no cookies and collects no personal data. </span><span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
     </div>
   </div>
 </footer>
 <script src="js/availability-calendar.js" defer></script>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/language.js"></script>
 </body></html>
