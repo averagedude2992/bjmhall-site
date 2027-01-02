@@ -89,16 +89,16 @@
 
   function longDate(y, m, d) {
     var wd = weekdayName(y, m, d);
-    return wd.label.split(" / ")[0] + ", " + MONTHS_EN[m - 1] + " " + d + ", " + y +
-      " / " + wd.label.split(" / ")[1] + ", " + d + " de " + MONTHS_PT[m - 1] + " de " + y;
+    return '<span lang="en">' + wd.label.split(" / ")[0] + ", " + MONTHS_EN[m - 1] + " " + d + ", " + y +
+      '</span><span lang="pt">' + wd.label.split(" / ")[1] + ", " + d + " de " + MONTHS_PT[m - 1] + " de " + y + "</span>";
   }
 
   function showError() {
     root.innerHTML =
       '<div class="avail-error" role="alert">' +
-        "<p>Sorry, the calendar could not be loaded. Please call to check available dates.</p>" +
+        '<p lang="en">Sorry, the calendar could not be loaded. Please call to check available dates.</p>' +
         '<p lang="pt">Não foi possível carregar o calendário. Por favor ligue para confirmar as datas disponíveis.</p>' +
-        '<p><a class="btn btn-call" href="' + PHONE_TEL + '"><span aria-hidden="true">📞</span> Call ' + PHONE_LABEL + "</a></p>" +
+        '<p><a class="btn btn-call" href="' + PHONE_TEL + '"><span aria-hidden="true">📞</span> <span lang="en">Call</span><span lang="pt">Ligar</span> ' + PHONE_LABEL + "</a></p>" +
       "</div>";
   }
 
@@ -111,15 +111,15 @@
     var html = "";
     html += '<div class="avail-nav">';
     html += '<button type="button" class="btn btn-secondary avail-prev"' + (atMin ? " disabled" : "") + ' aria-label="Previous month / Mês anterior">‹ <span>Prev</span></button>';
-    html += '<div class="avail-month" aria-live="polite"><strong>' + monthLabelEn + '</strong><span lang="pt">' + monthLabelPt + "</span></div>";
+    html += '<div class="avail-month" aria-live="polite"><strong lang="en">' + monthLabelEn + '</strong><span lang="pt">' + monthLabelPt + "</span></div>";
     html += '<button type="button" class="btn btn-secondary avail-next"' + (atMax ? " disabled" : "") + ' aria-label="Next month / Próximo mês"><span>Next</span> ›</button>';
     html += "</div>";
 
     html += '<table class="avail-grid">';
-    html += "<caption>" + monthLabelEn + " / " + monthLabelPt + "</caption>";
+    html += '<caption><span lang="en">' + monthLabelEn + '</span><span lang="pt">' + monthLabelPt + "</span></caption>";
     html += "<thead><tr>";
     WEEKDAYS.forEach(function (day) {
-      html += '<th scope="col"><abbr title="' + day.label + '"><span>' + day.en + '</span><span lang="pt">' + day.pt + "</span></abbr></th>";
+      html += '<th scope="col"><abbr title="' + day.label + '"><span lang="en">' + day.en + '</span><span lang="pt">' + day.pt + "</span></abbr></th>";
     });
     html += "</tr></thead><tbody>";
 
@@ -175,8 +175,8 @@
     html += "</tr></tbody></table>";
 
     html += '<ul class="avail-legend">';
-    html += '<li><span class="avail-swatch is-booked" aria-hidden="true">X</span> Booked / <span lang="pt">Reservado</span></li>';
-    html += '<li><span class="avail-swatch is-open" aria-hidden="true"></span> Available / <span lang="pt">Disponível</span></li>';
+    html += '<li><span class="avail-swatch is-booked" aria-hidden="true">X</span> <span lang="en">Booked</span> <span lang="pt">Reservado</span></li>';
+    html += '<li><span class="avail-swatch is-open" aria-hidden="true"></span> <span lang="en">Available</span> <span lang="pt">Disponível</span></li>';
     html += "</ul>";
     html += '<div class="avail-detail" id="avail-detail" aria-live="polite"></div>';
 
@@ -193,7 +193,7 @@
     var box = root.querySelector("#avail-detail");
     if (!box) return;
     if (!selected) {
-      box.innerHTML = '<p class="avail-detail-hint">Tap a date for details. <span lang="pt">Toque numa data para ver os detalhes.</span></p>';
+      box.innerHTML = '<p class="avail-detail-hint"><span lang="en">Tap a date for details.</span> <span lang="pt">Toque numa data para ver os detalhes.</span></p>';
       return;
     }
     var parts = parseIso(selected);
@@ -203,15 +203,15 @@
     var body;
     if (past && !booked) {
       body = "<p><strong>" + label + "</strong></p>" +
-        "<p>This date has already passed. / <span lang=\"pt\">Esta data já passou.</span></p>";
+        '<p><span lang="en">This date has already passed.</span> <span lang="pt">Esta data já passou.</span></p>';
     } else if (booked) {
       body = "<p><strong>" + label + "</strong></p>" +
-        "<p class=\"avail-detail-booked\">Booked / <span lang=\"pt\">Reservado</span></p>";
+        '<p class="avail-detail-booked"><span lang="en">Booked</span> <span lang="pt">Reservado</span></p>';
     } else {
       body = "<p><strong>" + label + "</strong></p>" +
-        "<p>This date looks available, but it still needs to be confirmed by phone.</p>" +
+        '<p lang="en">This date looks available, but it still needs to be confirmed by phone.</p>' +
         '<p lang="pt">Esta data parece disponível, mas ainda precisa de ser confirmada por telefone.</p>' +
-        '<p><a class="btn btn-call" href="' + PHONE_TEL + '"><span aria-hidden="true">📞</span> Call ' + PHONE_LABEL + "</a></p>";
+        '<p><a class="btn btn-call" href="' + PHONE_TEL + '"><span aria-hidden="true">📞</span> <span lang="en">Call</span><span lang="pt">Ligar</span> ' + PHONE_LABEL + "</a></p>";
     }
     box.innerHTML = body;
   }
@@ -249,6 +249,10 @@
   var max = addMonths(minYear, minMonth, MONTHS_AHEAD);
   maxYear = max.y;
   maxMonth = max.m;
+
+  document.addEventListener("bjm:lang", function () {
+    if (root.querySelector(".avail-grid")) render();
+  });
 
   fetch(DATA_URL, { cache: "no-store" })
     .then(function (response) {

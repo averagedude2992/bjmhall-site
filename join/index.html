@@ -6,37 +6,62 @@
 <title>Stay Connected with BJM Portuguese Hall</title>
 <meta name="description" content="Sign up for BJM Portuguese Hall event updates by text or email, and volunteer to help.">
 <link rel="icon" href="../images/flag-pt.svg" type="image/svg+xml">
+<script>
+(function () {
+  var lang = "en";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("bjm-lang"); } catch (e) {}
+    if (q === "pt" || q === "en") lang = q;
+    else if (saved === "pt" || saved === "en") lang = saved;
+    else if (String(navigator.language || "").toLowerCase().indexOf("pt") === 0) lang = "pt";
+    if (q === "pt" || q === "en") {
+      try { localStorage.setItem("bjm-lang", lang); } catch (e) {}
+    }
+  } catch (e) {}
+  document.documentElement.classList.add("lang-" + lang);
+  document.documentElement.lang = lang;
+})();
+</script>
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="join-page">
 <div class="flag-stripe" aria-hidden="true"></div>
 <main id="main" class="join-wrap">
+    <div class="lang-switch" role="group" aria-label="Language. Idioma.">
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+      <span class="lang-switch-sep" aria-hidden="true">|</span>
+      <button type="button" class="pt-keep" data-set-lang="pt" aria-pressed="false" lang="pt">Português</button>
+    </div>
+
   <div class="join-flags">
     <img src="../images/flag-pt.svg" alt="Flag of Portugal">
     <img src="../images/flag-us.svg" alt="Flag of the United States">
   </div>
-  <p class="join-welcome"><span lang="pt">Bem-vindos!</span></p>
-  <h1>Stay connected with BJM Portuguese Hall</h1>
-  <p class="join-lead">Get news about our Portuguese events, and lend a hand if you can.</p>
+  <p class="join-welcome"><span lang="en">Welcome</span><span lang="pt">Bem-vindos!</span></p>
+  <h1><span lang="en">Stay connected with BJM Portuguese Hall</span><span lang="pt">Fique ligado ao Salão Português BJM</span></h1>
+  <p class="join-lead"><span lang="en">Get news about our Portuguese events, and lend a hand if you can.</span><span lang="pt">Receba notícias dos nossos eventos portugueses e ajude se puder.</span></p>
 
   <ul class="join-points">
-    <li>📱 Text or email alerts about Portuguese events</li>
-    <li>🙋 Help set up for events: lights, banners, flags, tables</li>
+    <li><span lang="en">📱 Text or email alerts about Portuguese events</span><span lang="pt">📱 Avisos por SMS ou email sobre eventos portugueses</span></li>
+    <li><span lang="en">🙋 Help set up for events: lights, banners, flags, tables</span><span lang="pt">🙋 Ajude a preparar os eventos: luzes, faixas, bandeiras, mesas</span></li>
   </ul>
 
   <!-- MICROSOFT FORMS EMBED (Join): see README > FORMS-SETUP. The button below is the fallback link to the same form. -->
         <div class="form-embed">
-          <a class="btn btn-primary btn-huge" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOU02TlFFQjRBWkc4U1RZVFo4VkIzN0M1Qy4u" target="_blank" rel="noopener">Open the signup form</a>
-          <p class="small-print form-embed-help">Opens the form full screen with bigger text. Or fill it in right here:</p>
+          <a class="btn btn-primary btn-huge" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOU02TlFFQjRBWkc4U1RZVFo4VkIzN0M1Qy4u" target="_blank" rel="noopener"><span lang="en">Open the signup form</span><span lang="pt">Abrir o formulário</span></a>
+          <p class="small-print form-embed-help"><span lang="en">Opens full screen with bigger text.</span><span lang="pt">Abre em ecrã inteiro, com letra maior.</span></p>
           <iframe class="form-join" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAATeEOQFUOU02TlFFQjRBWkc4U1RZVFo4VkIzN0M1Qy4u&amp;embed=true" title="BJM Portuguese Hall signup: event updates and volunteering" loading="lazy" allowfullscreen></iframe>
         </div>
   <div class="join-more">
-    <a class="btn btn-call" href="tel:+15105814034"><span class="btn-label"><span class="btn-en"><span aria-hidden="true">📞</span> Tap here to call <span class="btn-phone">(510) 581-4034</span></span><span class="btn-pt" lang="pt">Toque aqui para ligar para <span class="btn-phone">(510) 581-4034</span></span></span></a>
-    <a class="btn btn-secondary" href="../index.html"><span aria-hidden="true">🏠</span> BJM Portuguese Hall website</a>
+    <a class="btn btn-call" href="tel:+15105814034"><span class="btn-label"><span class="btn-en" lang="en"><span aria-hidden="true">📞</span> Tap here to call <span class="btn-phone">(510) 581-4034</span></span><span class="btn-pt" lang="pt">Toque aqui para ligar para <span class="btn-phone">(510) 581-4034</span></span></span></a>
+    <a class="btn btn-secondary" href="../index.html"><span aria-hidden="true">🏠</span> <span lang="en">BJM Portuguese Hall website</span><span lang="pt">Sítio do Salão Português BJM</span></a>
   </div>
   <p class="join-foot">BJM Portuguese Hall &middot; 21160 Ocean View Dr, Hayward, CA 94541<br><a href="mailto:bjmhall@outlook.com">bjmhall@outlook.com</a><br>Instagram &amp; Facebook: <a href="https://www.instagram.com/bomjesusmilagroso">@BomJesusMilagroso</a></p>
-  <p class="join-foot">We count visits with GoatCounter, which uses no cookies and collects no personal data. <span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
+  <p class="join-foot"><span lang="en">We count visits with GoatCounter, which uses no cookies and collects no personal data. </span><span lang="pt">Contamos as visitas com o GoatCounter, que não usa cookies e não recolhe dados pessoais.</span></p>
 </main>
 <script data-goatcounter="https://bjmhall.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="../js/language.js"></script>
 </body>
 </html>
