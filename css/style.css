@@ -1,6 +1,8 @@
 /* BJM Portuguese Hall – MOBILE-FIRST styles.
    Base = phones (~320-480px). min-width queries enhance for tablet (640px+) and desktop (960px+).
-   Elderly-friendly: large text, high contrast, tap targets >= 52px. */
+   Elderly-friendly: large text, high contrast, tap targets >= 52px.
+   Asset version: 20270102a. When this file or any JS file changes, bump the
+   shared ?v= query on every local CSS and JS include. See README. */
 :root{
   --green:#035A2F; --green-dark:#023F21; --red:#A8101A; --red-dark:#7C0B13;
   --gold:#C9971C; --gold-light:#F2C14E; --cream:#FDF8EC; --ink:#1A1A1A; --muted:#3D3D3D;
